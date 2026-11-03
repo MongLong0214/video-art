@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "52f2497917ae98128ac7d6a90aed378007f9048e93f2ed1137c0fb45e50f42c8"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "이제 최종 프로덕션 레디 리뷰해줘 최종적으로 다듬어줘 완결지어 + '/Users/isaac/Downloads/Altruism - Limbic Resonance.wav' 이거 2분 40초~41초 사이에 사운드 비는 구간부터 넣어줘",
+    "at": "2026-11-03T06:34:58.852Z"
+  }
+}

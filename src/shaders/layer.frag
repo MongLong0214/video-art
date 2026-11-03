@@ -221,6 +221,10 @@ uniform float uSourcePrismPhaseFlowCycles;
 uniform float uSourcePrismPhaseMix;
 uniform float uSourcePrismDetailBoost;
 uniform float uSourcePrismPhaseScale;
+uniform float uSourcePrismSurfaceSwing;
+uniform float uSourcePrismSurfaceSwingCenter;
+uniform float uSourcePrismSurfaceHueAnchor;
+uniform float uSourcePrismSurfaceHuePull;
 uniform float uSourceColorMaxDrift;
 uniform vec3 uPaletteA;
 uniform vec3 uPaletteB;
@@ -1548,10 +1552,14 @@ void main() {
   }
   float hueShift = fract(time / safePeriod * uColorCycleSpeed + lumPhase + huePhase + fieldPhase + uPhaseOffset / 360.0);
   if (uColorCycleDesyncAmount > 0.0001) {
-    float desyncField = flowFieldPhase(sampleUv);
+    // Periodic in the doubled flow angle: fract(angle) cut a seam along one ray of every radial flow and at every
+    // sign flip of an orientation field — the "broken glass" cracks in palette fields (r385 · r386 · r398 · r399).
+    vec3 desyncFlow = texture2D(uFlowFieldTex, sampleUv).rgb;
+    vec2 desyncDir = desyncFlow.rg * 2.0 - 1.0;
+    float desyncAngle = 2.0 * atan2Safe(desyncDir.y, desyncDir.x) + TAU * desyncFlow.b * 0.37;
     float desyncCycles = max(1.0, uColorCycleDesyncCycles);
-    float localA = desyncField - 0.5;
-    float localB = fract(desyncField * 1.61803398875 + 0.2113248654) - 0.5;
+    float localA = 0.5 * sin(desyncAngle);
+    float localB = 0.5 * cos(2.0 * desyncAngle + 1.3277);
     // Desync is phase-only and closes exactly because uTime is normalized loop time and cycles are schema-integer.
     float colorCycleDesync = uColorCycleDesyncAmount * (
       localA * sin(TAU * uTime * desyncCycles) +
@@ -1662,9 +1670,20 @@ void main() {
     );
     float sourcePrismPhase = mix(sourcePhasePrimary, sourcePhaseSecondary, sourcePhaseMorph) * uSourcePrismPhaseScale;
     float surfaceAngle = TAU * (uTime * uSourcePrismSurfaceCycles + sourcePrismPhase);
+    // swing: a pendulum of ±deg around the source hue, so a rainbow never passes through green or white
+    // centre: the pendulum swings around source hue + centre, so a part can sit in another colour family (r409 p29)
+    if (uSourcePrismSurfaceSwing > 0.0001) surfaceAngle = radians(uSourcePrismSurfaceSwing) * sin(surfaceAngle) + radians(uSourcePrismSurfaceSwingCenter);
     mat2 surfaceRotation = mat2(cos(surfaceAngle), sin(surfaceAngle), -sin(surfaceAngle), cos(surfaceAngle));
     if (abs(uSourcePrismSurfaceCycles) > 0.5) {
       sourceLab.yz = surfaceRotation * sourceLab.yz * max(0.0, uSaturationBoost);
+      // pull: a rotation keeps the source's hue spread (r409 p31: the orange apex of a purple mushroom turned green);
+      // drawing each hue toward one anchor ± swing makes the whole part one colour family
+      if (uSourcePrismSurfaceHuePull > 0.0001) {
+        float pullTarget = radians(uSourcePrismSurfaceHueAnchor) + radians(uSourcePrismSurfaceSwing) * sin(TAU * (uTime * uSourcePrismSurfaceCycles + sourcePrismPhase));
+        float pullGap = pullTarget - atan2Safe(sourceLab.z, sourceLab.y);
+        float pullAngle = clamp(uSourcePrismSurfaceHuePull, 0.0, 1.0) * atan(sin(pullGap), cos(pullGap));
+        sourceLab.yz = mat2(cos(pullAngle), sin(pullAngle), -sin(pullAngle), cos(pullAngle)) * sourceLab.yz;
+      }
     }
     float prismAngle = TAU * (uTime * uSourcePrismChromaCycles + sourcePrismPhase);
     mat2 prismRotation = mat2(cos(prismAngle), sin(prismAngle), -sin(prismAngle), cos(prismAngle));

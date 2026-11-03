@@ -239,6 +239,16 @@ describe("layered-psychedelic.ts — in-place source prism", () => {
     expect(rendererSrc).toMatch(/uSourcePrismPhaseMix:\s*\{\s*value:\s*anim\.sourcePrism\.phaseMix\s*\}/);
     expect(rendererSrc).toMatch(/uSourcePrismDetailBoost:\s*\{\s*value:\s*anim\.sourcePrism\.detailBoost\s*\}/);
     expect(rendererSrc).toMatch(/uSourcePrismPhaseScale:\s*\{\s*value:\s*anim\.sourcePrism\.phaseScale\s*\}/);
+    expect(rendererSrc).toMatch(/uSourcePrismSurfaceSwing:\s*\{\s*value:\s*anim\.sourcePrism\.surfaceSwingDeg\s*\}/);
+    expect(rendererSrc).toMatch(/uSourcePrismSurfaceSwingCenter:\s*\{\s*value:\s*anim\.sourcePrism\.surfaceSwingCenterDeg\s*\}/);
+    expect(rendererSrc).toMatch(/uSourcePrismSurfaceHueAnchor:\s*\{\s*value:\s*anim\.sourcePrism\.surfaceHueAnchorDeg\s*\}/);
+    expect(rendererSrc).toMatch(/uSourcePrismSurfaceHuePull:\s*\{\s*value:\s*anim\.sourcePrism\.surfaceHuePull\s*\}/);
+  });
+});
+
+describe("layered-psychedelic.ts — sharp sampling", () => {
+  it("drops mipmaps on the layer texture only when the layer opts in", () => {
+    expect(rendererSrc).toMatch(/if \(layerConfig\.animation\.sharpSampling\) \{\s*texture\.generateMipmaps = false;\s*texture\.minFilter = THREE\.LinearFilter;/);
   });
 });
 

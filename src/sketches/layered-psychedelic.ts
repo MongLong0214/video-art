@@ -77,6 +77,10 @@ export async function createLayeredPsychedelic(
     texture.colorSpace = THREE.NoColorSpace;
     texture.wrapS = THREE.ClampToEdgeWrapping;
     texture.wrapT = THREE.ClampToEdgeWrapping;
+    if (layerConfig.animation.sharpSampling) {
+      texture.generateMipmaps = false;
+      texture.minFilter = THREE.LinearFilter;
+    }
 
     const anim = layerConfig.animation;
     const greenBand = GREEN_BANDS_BY_HUE_SPACE[anim.hueSpace];
@@ -248,6 +252,10 @@ export async function createLayeredPsychedelic(
         uSourcePrismPhaseMix: { value: anim.sourcePrism.phaseMix },
         uSourcePrismDetailBoost: { value: anim.sourcePrism.detailBoost },
         uSourcePrismPhaseScale: { value: anim.sourcePrism.phaseScale },
+        uSourcePrismSurfaceSwing: { value: anim.sourcePrism.surfaceSwingDeg },
+        uSourcePrismSurfaceSwingCenter: { value: anim.sourcePrism.surfaceSwingCenterDeg },
+        uSourcePrismSurfaceHueAnchor: { value: anim.sourcePrism.surfaceHueAnchorDeg },
+        uSourcePrismSurfaceHuePull: { value: anim.sourcePrism.surfaceHuePull },
         uSourceColorMaxDrift: { value: anim.sourceColorClamp.maxDrift },
         uPaletteA: { value: new THREE.Vector3(...(anim.paletteA ?? [0.5, 0.5, 0.5])) },
         uPaletteB: { value: new THREE.Vector3(...(anim.paletteB ?? [0.5, 0.5, 0.5])) },

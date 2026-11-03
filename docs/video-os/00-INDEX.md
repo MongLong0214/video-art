@@ -117,8 +117,12 @@ Killed axes (`01` §5) stay killed **in the region class and source type where t
 | `<Track> @m:ss` | audio | mux with that `-ss` | guessing a start · muxing without it |
 | 알아서 다듬어 · 알아서 최종본 | keep the picked map; polish = **defects only** (seam, wall, olive) | no language change · no denoise sweep | reading it as “reduce everything” (r346 v6) |
 | 배경이 심심해 · 배경에 패턴 | the dark field carries no colour | lift the field + bg-only palette layer anchored on the source bg hue + integer `paletteC` contour bands (r385, `01` §3.2) | prism on a dark field (OKLab keeps L → olive) |
+| 배경 맘에 들어 · 배경 좋아 (on a field) | the field look is picked | freeze that field layer + its plates; write the recipe into `01` §3.2 (r405 night-field marble) | re-tuning the palette or marble while polishing the figure |
 | 인위적이고 저급해 (on a light / flow) | the effect reads as a filter laid over the image (whole-frame glow rings crossing faces) | confine it to the source’s own glow path on a masked clone layer (r386) | deleting the motion (r386: “흐름을 아예 없애지는 말고”) |
 | 은은해서 잘 안보여 | the band is wider than its path, so it pulses instead of travelling | one defined band: `fieldCycles` ↑ and strength ↑ (r386 v7) | speed ↑ |
+| 스티커처럼 · 이질적 · 정적 · 멈춰있는거같아 (on a hero layer) | the hero moves slower than its field and/or ends in a die-cut edge — both read as “pasted on” | the hero’s own tempo ≥ the field’s (r409: hue 32/loop + shimmer 30 vs field 26/27) · edge = inward fade (~40 px) over a hold that carries the **real** rim, never over an inpaint (r409 p37) | a wide fade over an inpainted hold (teal halo, r409 p34) · an outward feather (mixes into the surround, r409 p13) |
+| 숨쉬는 · 혼자만의 템포 | a slow swell on the hero’s own beat | one glowWave swell (5/loop = 4 s) on a rim→core depth plate, **under** the fast inner motion | replacing the fast motion with the breath (r409 p32–p35 “멈춰있는거같아”) |
+| 붉은 계통 · ○○ 계통 (one part) | the part reads as one colour family | `sourcePrism.surfaceHuePull` toward `surfaceHueAnchorDeg` (± swing), centre 0 | a hue rotation alone (keeps the source spread: orange apex → green) · centre + pull together (wraps at anchor+180°) · saturation behind `sourceColorClamp.maxDrift` (no-op) |
 | 눈이 아퍼 · 쨍 | neon (channel max + high sat), not brightness | `saturationBoost` ↓ · feedback ↓ (r366) | contrast/sCurve ↓ too (“쨍+밋밋” = two axes) |
 | 단조로워 (colour) | one colour moves as a block | L3 `phaseScale` ≈ 2 (more bands) (r381) | sat ↑ |
 | 너무 극단적 (colour) | full-frame palette repaint | in-place prism + luma detail bands (r383) | — |

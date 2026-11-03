@@ -226,6 +226,12 @@ describe("layer.frag — D-3-6 glow wave", () => {
     expect(fragSrc).toMatch(/hueShift\s*=\s*fract\(\s*hueShift\s*\+\s*colorCycleDesync\s*\)/);
   });
 
+  it("drives desync from the doubled flow angle so radial flows and orientation flips leave no seam", () => {
+    expect(fragSrc).toMatch(/float\s+desyncAngle\s*=\s*2\.0\s*\*\s*atan2Safe\(\s*desyncDir\.y\s*,\s*desyncDir\.x\s*\)/);
+    expect(fragSrc).toMatch(/float\s+localA\s*=\s*0\.5\s*\*\s*sin\(\s*desyncAngle\s*\)/);
+    expect(fragSrc).not.toMatch(/desyncField\s*-\s*0\.5/);
+  });
+
   it("applies glow wave after palette blend and before rim lighting", () => {
     const paletteIdx = fragSrc.indexOf("// IQ cosine palette blend");
     const glowWaveIdx = fragSrc.indexOf("// D-3-6/r18 glow waves");
@@ -718,6 +724,24 @@ describe("layer.frag — in-place source prism", () => {
     expect(fragSrc).toMatch(/float\s+sourcePhasePrimary\s*=\s*texture2D\(\s*uPhaseTex2,/);
     expect(fragSrc).toMatch(/float\s+sourcePhaseSecondary\s*=\s*texture2D\(\s*uPhaseTex,/);
     expect(fragSrc).toMatch(/float\s+sourcePrismPhase\s*=\s*mix\(sourcePhasePrimary,\s*sourcePhaseSecondary,\s*sourcePhaseMorph\)\s*\*\s*uSourcePrismPhaseScale/);
+  });
+
+  it("swings the surface hue ±deg around the source when surfaceSwing is set, full turn otherwise", () => {
+    expect(fragSrc).toContain("uniform float uSourcePrismSurfaceSwing;");
+    expect(fragSrc).toMatch(/if\s*\(uSourcePrismSurfaceSwing\s*>\s*0\.0001\)\s*surfaceAngle\s*=\s*radians\(uSourcePrismSurfaceSwing\)\s*\*\s*sin\(surfaceAngle\)/);
+  });
+
+  it("offsets the swing's centre by surfaceSwingCenter (0 = around the source hue)", () => {
+    expect(fragSrc).toContain("uniform float uSourcePrismSurfaceSwingCenter;");
+    expect(fragSrc).toMatch(/radians\(uSourcePrismSurfaceSwing\)\s*\*\s*sin\(surfaceAngle\)\s*\+\s*radians\(uSourcePrismSurfaceSwingCenter\)/);
+  });
+
+  it("pulls the swung hue toward an absolute anchor ± swing only when surfaceHuePull is set", () => {
+    expect(fragSrc).toContain("uniform float uSourcePrismSurfaceHueAnchor;");
+    expect(fragSrc).toContain("uniform float uSourcePrismSurfaceHuePull;");
+    expect(fragSrc).toMatch(/if \(uSourcePrismSurfaceHuePull > 0\.0001\) \{/);
+    expect(fragSrc).toMatch(/float pullTarget = radians\(uSourcePrismSurfaceHueAnchor\) \+ radians\(uSourcePrismSurfaceSwing\) \* sin\(TAU \* \(uTime \* uSourcePrismSurfaceCycles \+ sourcePrismPhase\)\);/);
+    expect(fragSrc).toMatch(/clamp\(uSourcePrismSurfaceHuePull, 0\.0, 1\.0\) \* atan\(sin\(pullGap\), cos\(pullGap\)\)/);
   });
 
   it("compresses the source-prism green arc before gamut mapping", () => {

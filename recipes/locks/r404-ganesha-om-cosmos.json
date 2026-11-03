@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "source": "layers/source.png",
+  "resolution": [
+    1632,
+    2912
+  ],
+  "duration": 20,
+  "fps": 30,
+  "layers": [
+    {
+      "id": "source-phase-advect-peak",
+      "file": "layers/source.png",
+      "zIndex": 0,
+      "opacity": 1,
+      "blending": "normal",
+      "role": "subject",
+      "animation": {
+        "colorCycle": {
+          "speed": 0,
+          "period": 20,
+          "phaseOffset": 0
+        },
+        "hueSpace": "oklch",
+        "greenCompress": 1,
+        "saturationBoost": 1.65,
+        "valueLift": 0.02,
+        "luminanceKey": 0,
+        "hueKey": 0,
+        "hueSpeed": 0,
+        "satInjectionMul": 0.01,
+        "satBlendLow": 0.05,
+        "satBlendHigh": 0.6,
+        "paletteAmount": 0,
+        "noiseAmount": 0,
+        "bicubicFilter": true,
+        "phaseField": "layers/eq-phase-halo.png",
+        "phaseField2": "layers/phase-mix-soft.png",
+        "flowField": "layers/flow-halo-counter.png",
+        "phaseAmount": 0,
+        "phaseWarpAmount": 0.2,
+        "glowWave": {
+          "strength": 0.66,
+          "speed": 9,
+          "sharpness": 0.5,
+          "fieldCycles": 2
+        },
+        "glowWave2": {
+          "strength": 0.38,
+          "speed": 14,
+          "sharpness": 0.4,
+          "fieldCycles": 1.9
+        },
+        "structureFlow": {
+          "strength": 0,
+          "cycles": 3
+        },
+        "adaptiveFlow": {
+          "strength": 0,
+          "scale": 5,
+          "cycles": 3,
+          "luminanceWeight": 0,
+          "saturationWeight": 0,
+          "edgeWeight": 0,
+          "maxDisplacementPx": 0,
+          "edgePreserve": 1
+        },
+        "sourcePrism": {
+          "amount": 0.85,
+          "radiusPx": 0,
+          "directionCycles": 1,
+          "chromaCycles": 2,
+          "surfaceCycles": 25,
+          "phaseFlowPx": 48,
+          "phaseFlowCycles": 5,
+          "phaseMix": 0.82,
+          "detailBoost": 1.35,
+          "phaseScale": 2.7
+        },
+        "sourceColorClamp": {
+          "maxDrift": 0.26
+        },
+        "breath": {
+          "amplitude": 0.032,
+          "frequency": 2,
+          "period": 20
+        },
+        "sourceFlowAdvection": {
+          "amount": 1,
+          "maxDisplacementPx": 32,
+          "cycles": 3,
+          "phaseScale": 2.31,
+          "normalMix": 0.24,
+          "edgePreserve": 0.1,
+          "detailGain": 6,
+          "forwardBias": 0.1,
+          "fieldAlign": 0.68
+        },
+        "sourceFlowTransport": {
+          "amount": 0.35,
+          "macroDisplacementPx": 34,
+          "macroCycles": 3,
+          "microDisplacementPx": 4,
+          "microCycles": 5,
+          "phaseScale": 1.15,
+          "normalMix": 0.22,
+          "edgePreserve": 0.08,
+          "colorAmount": 0.28,
+          "forwardBias": 0.08
+        },
+        "sourceMaterialDissolve": {
+          "amount": 0,
+          "maxDisplacementPx": 22,
+          "cycles": 3,
+          "wavelengthPx": 72,
+          "edgePreserve": 0.5,
+          "streamPhase": false
+        },
+        "sourceSpectralFlow": {
+          "amount": 0.3,
+          "radiusPx": 3,
+          "cycles": 3,
+          "phaseScale": 1.15,
+          "normalMix": 0.18
+        },
+        "sourceChromaFlow": {
+          "amount": 0.5,
+          "maxDisplacementPx": 3,
+          "cycles": 5,
+          "phaseScale": 1.2,
+          "normalMix": 0.18,
+          "detailGain": 2
+        }
+      }
+    },
+    {
+      "id": "figure-hold",
+      "file": "layers/deity-hold.png",
+      "zIndex": 1,
+      "opacity": 1,
+      "blending": "normal",
+      "role": "subject",
+      "animation": {
+        "colorCycle": {
+          "speed": 0,
+          "period": 20,
+          "phaseOffset": 0
+        },
+        "hueSpace": "oklch",
+        "greenCompress": 1,
+        "saturationBoost": 1.45,
+        "valueLift": 0,
+        "luminanceKey": 0,
+        "hueKey": 0,
+        "hueSpeed": 0,
+        "satInjectionMul": 0.001,
+        "satBlendLow": 0.08,
+        "satBlendHigh": 0.58,
+        "paletteAmount": 0,
+        "noiseAmount": 0,
+        "bicubicFilter": true,
+        "phaseField": "layers/phase-deity.png",
+        "phaseField2": "layers/phase-deity.png",
+        "flowField": "layers/flow-field.png",
+        "phaseAmount": 0,
+        "phaseWarpAmount": 0,
+        "glowWavePhaseSource": "phaseField",
+        "glowWave": {
+          "strength": 0.42,
+          "speed": 9,
+          "sharpness": 0.16,
+          "fieldCycles": 1.2
+        },
+        "glowWave2": {
+          "strength": 0.22,
+          "speed": 17,
+          "sharpness": 0.13,
+          "fieldCycles": 1.55
+        },
+        "structureFlow": {
+          "strength": 0,
+          "cycles": 1
+        },
+        "sourcePrism": {
+          "amount": 1,
+          "radiusPx": 0,
+          "directionCycles": 0,
+          "chromaCycles": 0,
+          "surfaceCycles": 10,
+          "phaseFlowPx": 0,
+          "phaseFlowCycles": 2,
+          "phaseMix": 0.22,
+          "detailBoost": 0.95,
+          "phaseScale": 2.5,
+          "surfaceSwingDeg": 40
+        },
+        "sourceColorClamp": {
+          "maxDrift": 0.15
+        },
+        "breath": {
+          "amplitude": 0.004,
+          "frequency": 0.8,
+          "period": 20
+        },
+        "colorMotionMask": {
+          "floor": 0.08,
+          "luminanceWeight": 0.75,
+          "saturationWeight": 0.7,
+          "edgeWeight": 0.55,
+          "power": 1.25
+        }
+      }
+    },
+    {
+      "id": "star-core",
+      "file": "layers/star-core.png",
+      "zIndex": 2,
+      "opacity": 1,
+      "blending": "normal",
+      "role": "subject",
+      "animation": {
+        "colorCycle": {
+          "speed": 0,
+          "period": 20,
+          "phaseOffset": 0
+        },
+        "hueSpace": "oklch",
+        "greenCompress": 1,
+        "saturationBoost": 1.65,
+        "valueLift": 0.02,
+        "luminanceKey": 0,
+        "hueKey": 0,
+        "hueSpeed": 0,
+        "satInjectionMul": 0.01,
+        "satBlendLow": 0.05,
+        "satBlendHigh": 0.6,
+        "paletteAmount": 0,
+        "noiseAmount": 0,
+        "bicubicFilter": true,
+        "phaseField": "layers/eq-phase-halo.png",
+        "phaseField2": "layers/phase-mix-soft.png",
+        "flowField": "layers/flow-halo-counter.png",
+        "phaseAmount": 0,
+        "phaseWarpAmount": 0.2,
+        "glowWave": {
+          "strength": 0.66,
+          "speed": 9,
+          "sharpness": 0.5,
+          "fieldCycles": 2
+        },
+        "glowWave2": {
+          "strength": 0.38,
+          "speed": 14,
+          "sharpness": 0.4,
+          "fieldCycles": 1.9
+        },
+        "structureFlow": {
+          "strength": 0,
+          "cycles": 3
+        },
+        "adaptiveFlow": {
+          "strength": 0,
+          "scale": 5,
+          "cycles": 3,
+          "luminanceWeight": 0,
+          "saturationWeight": 0,
+          "edgeWeight": 0,
+          "maxDisplacementPx": 0,
+          "edgePreserve": 1
+        },
+        "sourcePrism": {
+          "amount": 0.85,
+          "radiusPx": 0,
+          "directionCycles": 1,
+          "chromaCycles": 2,
+          "surfaceCycles": 25,
+          "phaseFlowPx": 48,
+          "phaseFlowCycles": 5,
+          "phaseMix": 0.82,
+          "detailBoost": 1.35,
+          "phaseScale": 2.7
+        },
+        "sourceColorClamp": {
+          "maxDrift": 0.26
+        },
+        "breath": {
+          "amplitude": 0.032,
+          "frequency": 2,
+          "period": 20
+        },
+        "sourceFlowAdvection": {
+          "amount": 1,
+          "maxDisplacementPx": 32,
+          "cycles": 3,
+          "phaseScale": 2.31,
+          "normalMix": 0.24,
+          "edgePreserve": 0.1,
+          "detailGain": 6,
+          "forwardBias": 0.1,
+          "fieldAlign": 0.68
+        },
+        "sourceFlowTransport": {
+          "amount": 0.35,
+          "macroDisplacementPx": 34,
+          "macroCycles": 3,
+          "microDisplacementPx": 4,
+          "microCycles": 5,
+          "phaseScale": 1.15,
+          "normalMix": 0.22,
+          "edgePreserve": 0.08,
+          "colorAmount": 0.28,
+          "forwardBias": 0.08
+        },
+        "sourceMaterialDissolve": {
+          "amount": 0,
+          "maxDisplacementPx": 22,
+          "cycles": 3,
+          "wavelengthPx": 72,
+          "edgePreserve": 0.5,
+          "streamPhase": false
+        },
+        "sourceSpectralFlow": {
+          "amount": 0.3,
+          "radiusPx": 3,
+          "cycles": 3,
+          "phaseScale": 1.15,
+          "normalMix": 0.18
+        },
+        "sourceChromaFlow": {
+          "amount": 0.5,
+          "maxDisplacementPx": 3,
+          "cycles": 5,
+          "phaseScale": 1.2,
+          "normalMix": 0.18,
+          "detailGain": 2
+        },
+        "colorMotionMask": {
+          "floor": 0.15,
+          "luminanceWeight": 1,
+          "saturationWeight": 1,
+          "edgeWeight": 0,
+          "power": 1
+        }
+      }
+    }
+  ],
+  "effects": {
+    "bloom": {
+      "strength": 0.15,
+      "radius": 0.5,
+      "threshold": 0.68
+    },
+    "chromaticAberration": {
+      "offset": 0,
+      "modulationOffset": 0
+    },
+    "multipassFeedback": {
+      "strength": 0,
+      "warp": 0.012,
+      "decay": 0.88,
+      "hueShift": 0.008,
+      "zoom": 1.006,
+      "rotate": 0
+    },
+    "godRays": {
+      "intensity": 0,
+      "centerX": 0.516,
+      "centerY": 0.091
+    },
+    "aura": {
+      "intensity": 0
+    },
+    "filmGrade": {
+      "grain": 0,
+      "contrast": 1,
+      "sCurve": 0,
+      "vignetteIntensity": 0
+    },
+    "cameraDrift": {
+      "radius": 0.01,
+      "cycles": 1,
+      "pivot": 0.5
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "88f14b9e582e5549e45e38b2aaee77788ac02bc19e4dbc816ac73eec36c248f2"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "이게 최선이야 ? 너가 스스로 최선이라도 판단되었다면 풀렌더 돌려",
+    "at": "2026-11-02T03:49:24.338Z"
+  }
+}

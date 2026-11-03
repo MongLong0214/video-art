@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "3aa4c5050d7a61ef9e8318fbf12d76034a0e36123144e77ff5cfd2d997c31dfa"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "ㅇㅇ 맘에들어 풀렌더로 뽑아 Hyperflow - Namah Shiva 이거 합쳐",
+    "at": "2026-10-20T04:07:58.085Z"
+  }
+}

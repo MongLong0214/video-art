@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "95a1746f17fa859bba7f1efba1eb6820555665194efeb55cb46f5834dcbee89e"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "ㅇㅇ 아주 맘에 들어 풀버전 뽑고 '/Users/isaac/Downloads/Astrix - Sapana (Album Version).wav' 이거 합쳐",
+    "at": "2026-10-19T04:37:47.579Z"
+  }
+}

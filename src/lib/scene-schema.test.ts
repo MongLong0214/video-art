@@ -232,6 +232,10 @@ describe("sceneSchema", () => {
       phaseMix: 0,
       detailBoost: 1,
       phaseScale: 0,
+      surfaceSwingDeg: 0,
+      surfaceSwingCenterDeg: 0,
+      surfaceHueAnchorDeg: 0,
+      surfaceHuePull: 0,
     });
     expect(result.layers[0].animation.tangentMicroflow).toEqual({
       amount: 0,

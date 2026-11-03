@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "35ef8a5ea5b279367d4e520957a00be54fd91cb221e41cfed30c396dd73ad270"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "ㅇㅇ 합격 풀렌더 돌리고 '/Users/isaac/Downloads/Acid Track (KiNK Remix).wav' 이거 합쳐",
+    "at": "2026-10-29T06:32:33.099Z"
+  }
+}

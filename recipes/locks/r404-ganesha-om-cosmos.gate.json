@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "89010e4f228caea46f03bb4fde4fdefc72f288b0893a9fc663a43c38eda17112"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "최종본을 가져와",
+    "at": "2026-10-29T05:44:03.390Z"
+  }
+}

@@ -347,6 +347,14 @@ const animationSchema = z.object({
       phaseMix: z.number().min(0).max(1).default(0),
       detailBoost: z.number().min(0.25).max(4).default(1),
       phaseScale: z.number().min(0).max(12).default(0),
+      // 0 = full turn (legacy). >0 = the surface hue swings ±deg around the source instead of turning through green.
+      surfaceSwingDeg: z.number().min(0).max(180).default(0),
+      // swing only: the pendulum's centre, in degrees of OKLCH hue away from the source (r409 p29 "좀 붉은 느낌"). 0 = the source.
+      surfaceSwingCenterDeg: z.number().min(-180).max(180).default(0),
+      // pull >0 = after the swing, each hue is drawn toward one absolute OKLCH hue (anchor ± swing), so a part with a
+      // wide source hue spread reads as one colour family. 0 = rotation only (legacy).
+      surfaceHueAnchorDeg: z.number().min(0).max(360).default(0),
+      surfaceHuePull: z.number().min(0).max(1).default(0),
     })
     .default({
       amount: 0,
@@ -359,6 +367,10 @@ const animationSchema = z.object({
       phaseMix: 0,
       detailBoost: 1,
       phaseScale: 0,
+      surfaceSwingDeg: 0,
+      surfaceSwingCenterDeg: 0,
+      surfaceHueAnchorDeg: 0,
+      surfaceHuePull: 0,
     }),
   sourceColorClamp: z
     .object({
@@ -382,6 +394,9 @@ const animationSchema = z.object({
   rotateSpeed: z.number().min(-5).max(5).default(0),
   scalePulse: z.number().min(0).max(0.5).default(0),
   bicubicFilter: z.boolean().default(false),
+  // true = sample the layer texture without mipmaps. Trilinear mips blur fine texture at the 2:1 preview and wherever
+  // advection makes the UV derivatives jump (the GPU picks a coarser mip). false keeps every closed lock as it rendered.
+  sharpSampling: z.boolean().default(false),
   worleyScale: z.number().min(0).max(50).default(8),
   worleyAmount: z.number().min(0).max(1).default(0),
   rimIntensity: z.number().min(0).max(2).default(0),

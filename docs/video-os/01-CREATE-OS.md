@@ -76,6 +76,12 @@
 | mushroom-hand | **r383 v10d** | git: `sources/approved/r383-mushroom-hand.png` + `recipes/locks/r383-mushroom-hand.{json,gate.json}` · plates = `node scripts/locks/r383-build-plates.mjs` (hand-hold m1 b1 → phase-elements, phase-luma-s4) · zero displacement, no rotation · local final `out/layered/2026-10-07_r383-mushroom-hand-final-7dab020f/r383-mushroom-hand-final.mp4` · **+audio** `…-final-with-great-spirit.mp4` | **Great Spirit @0:00.06** (mux **-ss 0.06**) |
 | xray-mushroom | **r385 v10e** | git: `sources/approved/r385-xray-mushroom.png` + `recipes/locks/r385-xray-mushroom.{json,gate.json}` · plates = `node scripts/locks/r385-build-beam-plates.mjs && node scripts/locks/r385-build-field-plates.mjs` · **delivery: loop rotated to start at 10.0 s (frame 300 @ 30 fps)** · local final `out/layered/2026-10-08_r385-xray-mushroom-final-ddf0cb71/r385-xray-mushroom-final.mp4` (raw unrotated `…-final-raw.mp4`) · **+audio** `…-final-with-love-is-acid.mp4` | **Love is Acid @3:18** (mux **-ss 198.15**) |
 | hourglass-faces | **r386 v7** | git: `sources/approved/r386-hourglass-faces.png` + `recipes/locks/r386-hourglass-faces.{json,gate.json}` · plates = `node scripts/locks/r386-build-beam-plates.mjs && node scripts/locks/r386-build-field-plates.mjs` · no rotation · local final `out/layered/2026-10-08_r386-hourglass-faces-final-988fa093/r386-hourglass-faces-final.mp4` · **+audio** `…-final-with-attack-of-the-303.mp4` | **Attack of the 303 @0:00** (mux **-ss 0**) |
+| xray-third-eye | **r398 v13** | git: `sources/approved/r398-xray-third-eye.png` + `recipes/locks/r398-xray-third-eye.{json,gate.json}` · plates = `node scripts/locks/r398-build-plates.mjs` · field palette C 4/6/4 (mixed teal/coral/gold/sapphire) · no rotation · local final `out/layered/2026-10-19_r398-xray-third-eye-final-3d666877/r398-xray-third-eye-final.mp4` · **+audio** `…-final-with-sapana.mp4` | **Astrix - Sapana @0:00** (mux **-ss 0**) |
+| hand-buddha-mudra | **r399 v8** | git: `sources/approved/r399-hand-buddha-mudra.png` + `recipes/locks/r399-hand-buddha-mudra.{json,gate.json}` · plates = `node scripts/locks/r399-build-plates.mjs` · marbled sky (warped fbm + row stripes, r398 v13 palette) · figure held, own violet/magenta/rose palette (255–330°, none of the sky's hues) colorCycle 7 · needs the doubled-angle desync fix in `layer.frag` · local final `out/layered/2026-10-20_r399-hand-buddha-mudra-final-891507af/r399-hand-buddha-mudra-final.mp4` · **+audio** `…-final-with-namah-shiva.mp4` | **Hyperflow - Namah Shiva @0:00** (mux **-ss 0**) |
+| ganesha-om-cosmos | **r404 p25** | git: `sources/approved/r404-ganesha-om-cosmos.png` + `recipes/locks/r404-ganesha-om-cosmos.{json,gate.json}` · plates = `node scripts/locks/r404-build-plates.mjs` · halo hero on the star (eq-phase-halo, unclamped) · deity held (L1 r325 prism, swing 40) · star-core L0 clone + colorMotionMask · grade off + feedback 0 · local final `out/layered/2026-10-28_r404-ganesha-om-cosmos-final-5d20794d/r404-ganesha-om-cosmos-final.mp4` | silent (no track named) |
+| multi-eye-cats | **r405 b8** | git: `sources/approved/r405-multi-eye-cats.png` + `recipes/locks/r405-multi-eye-cats.{json,gate.json}` · plates = `node scripts/locks/r405-build-plates.mjs` · L0 = v6 in-place prism on the cats (phase-mix-eq / phase-luma-s4, surface 26, phaseScale 4.5, sat 1.9) · L1 = **night-field marble** (§3.2, Isaac “지금 배경 맘에 들어 필수적으로 기록해놔”) · local final `out/layered/2026-10-29_r405-multi-eye-cats-final-08472832/r405-multi-eye-cats-final.mp4` · `…-final-with-acid-track-kink.mp4` | Acid Track (KiNK Remix) :00 |
+| open-skull-third-eye | **r406 v16** | git: `sources/approved/r406-open-skull-third-eye.png` (raw + `node scripts/locks/r406-build-third-eye-source.mjs`, painted third eye) + `recipes/locks/r406-open-skull-third-eye.{json,gate.json}` · plates = `node scripts/locks/r406-build-plates.mjs` · L0 = r404 rings out of the eye (eq-phase-halo) · L1 = figure-hold, swing 24, **greenCompress 0** · L2 = night-field marble with nebula palette · local final `out/layered/2026-11-02_r406-open-skull-third-eye-final-460cabbd/r406-open-skull-third-eye-final.mp4` · `…-final-with-mind-opened.mp4` | Mind Opened :00 |
+| mushroom-spine-profile | **r409 p37** | git: `sources/approved/r409-mushroom-spine-profile.png` + `recipes/locks/r409-mushroom-spine-profile.{json,gate.json}` · plates = `node scripts/locks/r409-build-plates.mjs` · mushroom-core = its own in-place layer: red family by **hue pull** (anchor 20° · pull .85 · swing ±20 · centre 0), hue 32/loop on its fibres (phase-mush-luma-s4-eq ps 3) + fibre shimmer 30/loop + **4 s breath** from the core out (glowWave 5/loop on phase-mush-depth) · edge = 40 px inward fade over the hold's **real rim** (figure-hold-under-rim) · local final `out/layered/2026-11-03_r409-mushroom-spine-profile-final-3d16098d/r409-mushroom-spine-profile-final.mp4` · `…-final-with-limbic-resonance.mp4` | Limbic Resonance @2:40.59 (mux **-ss 160.59**, start of the gap) |
 
 
 ### Approved previews (Isaac visual OK — full only after gate PASS §7.1; do not re-open without new defect)
@@ -164,6 +170,7 @@ npx tsx scripts/analyze-source.ts <source.png> --out out/manual-runs/<slug>/anal
 | `allover-vivid` | OKLCH; integer cycle; satInj 0 | HSV + high satFloor |
 | `pastel-greenrisk` | clamp; low hueKey | full-field hue “for energy” |
 | `figure-vivid` on a dark smoke field (r385 · r386, both “간만에 아주 맘에들어”) | figure held in source colour (hold layer; prism ≤ s12 only where it does not repaint skin). Field lifted (CLAHE × gain) and coloured **only** by a palette layer (`layers[1]`, alpha = soft lifted luma away from the figure): cosine path anchored on the source bg hue, never 35–135°, integer `paletteC` bands for pattern, phase plate histogram-equalised over the field, colour loop ≈ 3 s. Hero light = glowWave on a clone of `layers[0]` whose alpha is the source’s own glow path, one band (`fieldCycles` 2, strength ≈ 0.7). Plates: `scripts/locks/r385-build-*.mjs`, `r386-build-*.mjs` | glowWave on `layers[0]` (rings cross the faces) · prism on the dark field · palette without the source hue · CA / feedback |
+| **Night-field marble (r405 B, Isaac “지금 배경 맘에 들어 필수적으로 기록해놔”, 2026-10-29)** · any figure on a dark night field (foliage / gravel) | Plates (`node scripts/locks/r405-build-plates.mjs`): `field-layer` = source V-lift (0.5 + 0.5 V), RGB filled under the figure rim by a mask-weighted blur (lifted × (1 − env) / (1 − env), σ 16), blur 4, alpha = 1 − smoothstep(.55, .9, envelope blurred σ 14). `phase-field` = 1 − (0.5 · distance from the hero / far corner + 0.5 · domain-warped fbm marble (iq, 3 octaves, warp 2.5, plate w/8 → cubic up)), blur 10, **equalised over the field alpha**, blur 6. `flow-beam` = radial out of the hero. Field layer `layers[1]` (normal, opacity 1) = r398 mixed palette: OKLCH · colorCycle 6 · desync .25/3 · paletteAmount 1 · A [.37,.43,.33] · B [.36,.19,.18] · **C [4,6,4]** · D [.32,.49,.71] · valueFloor .12 · satFloor .6 · greenCompress .3 · sat 1.6 · satInj .01 · clamp .4 · glow .6/13/sharp .65/fc 1.3 + .35/21/.4/1.9 · phaseWarp .2 · pf = pf2 = phase-field · advection 56 px / 2 cycles / phaseScale 1.2 on flow-beam · prism amount 1, surface 0, phaseScale 5.8. Effects: bloom .3/.5/.68 · CA 0 · feedback 0 (zoom 1.006) · grade off · cameraDrift 0. Measured: field per-frame \|Δ\| ≈ 10–13 (15 fps) · olive ≈ source × 1.1. | Re-tuning the palette or the marble when Isaac names the background as liked. A blur of the whole frame for field-layer RGB (it carries a lifted copy of the figure's rim = ghost ears). Pure distance rings as the field phase (r399 v1 “너무 인위적이고 단순해”). |
 
 ---
 
@@ -266,6 +273,7 @@ Append to §9 using the template. No case = work incomplete.
 | **cosmos-vivid / body colorCycle as “anti-wobble” on figure-vivid / Ganesha** | R-018 · R-063 · r299-v2 FAIL |
 | **Zero sourcePrism + glow/godRays-only “structure lock” on figure-vivid** | R-038 · R-063 · r299-v3/v4 FAIL |
 | **phase-angular / multipass.rotate spin “for Ganesha/mandala”** | R-062 · §0 item 9 |
+| **Palette contour echoes (inside-distance bands) on a subject** | r409 p23 · Isaac "버섯 텍스쳐 최악이야" |
 | **Axis-aligned hold box (`nx/ny` clip) around a figure** | r325 knee wall · r342 sky rectangle — Isaac always sees it |
 
 ---
@@ -3158,3 +3166,1107 @@ Evidence: `docs/archive/OUTPUT_GAP_ANALYSIS.pre-refactor-2026-07-15.md` (git sna
   - The hero motion is a **confined** glowWave: only the warm glow channel, one defined band rising from the hero.
   - Path: v4d whole-frame rings (the cheap look) → v5a off ("don't remove it") → v6b soft swell ("too faint") → v7.
 - status: **closed**
+
+#### CASE-2026-10-12-r387 | sun-monk-stream — image only
+
+- source: `out/manual-runs/r387-sun-monk-stream/source.png` 1632×2912 sha256=8cff792f47d824fd — type=figure-vivid M: satMean=0.8239 vivid=85.2% busyness=0.0678 greenRisk=false
+- hypothesis: the oil stream beside the procession is the living part; hold the monks, sun, path, and bank.
+- recipe: golden=eye-mirror-phase-advect-r221.json · hero override pour@0.66,0.70:w0.58 · custom plates `build-plates.mjs` (downward bend, no water-diagonal). Hold prism/glow off, hsv, maxDrift 0.08. Base sat 1.15, greenCompress 0, glow 0.22/0.14, bloom 0, feedback strength 0.
+- quote: "(image only)" → axis=INTAKE
+- language-map: hero=L1+L3+L8 · figure=held source · field=L4 · sky=L4+L6+L10 (composed L1+L4+L6+L8+L10)
+- work-dir: out/manual-runs/r387-sun-monk-stream/
+- preview: `out/layered/2026-10-12_r387-sun-monk-stream-v2-ec6979a5/r387-sun-monk-stream-v2-preview.mp4`
+- QA: olive=0.0049 bleach=0.0006 seam=1.708 FAIL drift=0.0618 local=0.1717 static=0.709 motionDensity=0.174 verdict=FAIL seamRatio (loop join is ~1.7 stream frames, not a scene pop; held robes stay hue ~0 sat 0.99)
+- stills: contact=out/manual-runs/r387-sun-monk-stream/stills-v2/contact.png subsec=out/manual-runs/r387-sun-monk-stream/stills-v2/subsec.png
+- judge: delivered — R-002=stream moves, monks and sun stay themselves R-020=subsec travel on the pour notes=neon 3.8% is the source stream, not a pale wash (bleach 0.0006, white 0). v1 seam-fail archive not shown.
+- learning: on a saturated figure-vivid pour, feedback strength 0 does not close the loop by itself; a quiet hold inflates seamRatio when the stream join is about two frames.
+- rules: confirm R-060 (rotate 0, no water diagonals) · confirm hold-the-figure not the pour
+- status: delivered-preview
+
+#### CASE-2026-10-12-r388 | eye-fall-palm — image only
+
+- source: native 1632×2912 `sources/incoming/r388-eye-fall-palm.png` sha256=`880b7f921570d9a3…` (session PNG, chat JPEG 1121 unused). type=`pastel-greenrisk` (greenRisk true wins before figure 40%). M: satMean=0.4417 vivid=31.5% busyness=0.0667 M5=texture greenRisk=true finishedVivid=0.452 dark=19.9%
+- hypothesis: the light column from the pupil through the palm is the living part; the detector locked the eye as form.
+- recipe: golden=eye-mirror-phase-advect-r221.json · hero override pour@0.4902,0.2802:w0.97 · plates `build-plates.mjs` (downward shaft, no water-diagonal). Eye ellipse hold kept. Hand silhouette added with a feathered shaft gap. Hold prism cycles 0, hsv, maxDrift 0.12, glow 0.22/0.14. Layer 0 maxDrift 0.18.
+- quote: "(image only)" → axis=INTAKE
+- language-map: hero=L1+L3+L8 · figure=L4 · field=L4+L8 · sky=L4+L6+L10 (composed L1+L4+L6+L8+L10)
+- work-dir: out/manual-runs/r388-eye-fall-palm/
+- preview: `out/layered/2026-10-12_r388-eye-fall-palm-c50cb66b/r388-eye-fall-palm-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0391 bleach=0.0849 seam=1.065 drift=0.1033 local=0.1914 static=0.037 motionDensity=0.423 macroMotion=0.037 verdict=PASS hueJump95 56 WARN
+- stills: contact=out/manual-runs/r388-eye-fall-palm/stills/contact.png subsec=out/manual-runs/r388-eye-fall-palm/stills/subsec.png hero-subsec=out/manual-runs/r388-eye-fall-palm/stills/hero-subsec.png
+- judge: delivered — R-002=column falls, pupil stays black, palm hue stays ~18 R-020=subsec travel on the shaft notes=palm sat 0.73→0.91 (hotter, same hue). Taste: sat±0.004, meanL 115.6 (src 114.2), neon 0.2%, pumpShare 0.123, hue period 8.5s (chromaCycles 3, not the 3s palette loop).
+- learning: on a pour that passes through a hand, a geometric shaft with a feathered hold gap keeps the fall off the fingers without an nx wall.
+- rules: confirm R-060 (rotate 0, no water diagonals) · confirm pastel-greenrisk clamp ≤ 0.18 · confirm hold-the-figure not the pour
+- status: delivered-preview
+
+#### CASE-2026-10-12-r388-v2 | eye-fall-palm — "너무 구려 !!! 원본의 텍스쳐를 전혀 살리지 못하고있어"
+
+- quote: **"너무 구려 !!! 원본의 텍스쳐를 전혀 살리지 못하고있어"** on v1 → axis=DELTA. Kill the repaint (prism cycles, L8, bloom, CA). Keep the pour.
+- recipe: layer 0 prism chroma/surface/phaseFlow 0, detailBoost 0.25, clamp 0.12, sat 1. L8 transport/dissolve/spectral/chromaFlow amount 0. Advection 46px stays, edgePreserve 0.78, detailGain 1.5. Glow 0.24/0.14, phaseWarp 0.08. Bloom 0, CA 0, feedback strength 0.03. Hold glow 0 so the eye and hand stay source paint.
+- language-map: hero=L1+L4+L10 · figure=held source · field=L4 · sky=L4+L6+L10 (composed L1+L4+L6+L10)
+- preview: `out/layered/2026-10-12_r388-eye-fall-palm-v2-acf85f9f/r388-eye-fall-palm-v2-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0083 bleach=0.0462 seam=1.460 drift=0.0753 local=0.1562 static=0.230 WARN motionDensity=0.321 macroMotion=0.0155 WARN verdict=PASS hueJump95 4.9 WARN, staticZone, lightStaticZone, macroMotion
+- stills: contact=out/manual-runs/r388-eye-fall-palm/stills-v2/contact.png subsec=out/manual-runs/r388-eye-fall-palm/stills-v2/subsec.png
+- judge: delivered — R-002=pointillist sky, lid ridges, mountains and hand paint match the source R-020=shaft streaks shift across 6.00/6.15/6.30 notes=|Δsrc| 33.5→21.9, hueSpd 249→10°/s, sat 0.436 vs source 0.417, neon 0. pumpShare 0.209. staticZone is the held eye and hand.
+- learning: on this pour, the texture killer was the prism river plus L8, not the downward advection.
+- rules: confirm R-001 · confirm 구려-on-texture is a repaint delta, not a new language set
+- status: delivered-preview
+
+#### CASE-2026-10-12-r389 | crescent-sitter — image only
+
+- source: native 1632×2912 session PNG → `sources/incoming/r389-crescent-sitter.png` sha256=`b8be276a8ca6e158…` (chat JPEG 1121 unused). type=`figure-vivid` (deity is the pale subject; not allover). M: satMean=0.6188 vivid=55.9% busyness=0.0472 (below busy-line) M5=texture greenRisk=false finishedVivid=0.327 dark=33.9% figure=40%
+- hypothesis: the contour lines in the crescent and the foreground are the living motion; the seated body stays source-coloured. Detector form @ 0.447,0.137 sits in the upper crescent, not on the body. Kind left as form (no travel plates). Hold is the luminous body only (`build-hold.mjs`), feathered, no nx wall.
+- recipe: golden=`eye-mirror-phase-advect-r221.json`. Composed river not shown: prism chroma/surface/phaseFlow 0, detailBoost 0.25, clamp 0.18, sat 1.12. L8 amounts 0. Advection 64px, edgePreserve 0.42, detailGain 2, forwardBias 0.35, fieldAlign 1, cycles 2. Glow 0.55/9 : 0.32/14, phaseWarp 0.2, breath 0.016. Bloom 0.12, CA 0.016, feedback 0.06, zoom 1.006, cameraDrift 0.01. Hold prism cycles 0, clamp 0.08, glow 0.18 speed 5, breath 0.012. A hold surfaceCycles 20 pass rainbowed the body and was not shown.
+- quote: "(image only)" → axis=INTAKE
+- language-map: hero=L1+L4 · figure=L10 · field=L1+L4 · sky=L1+L4+L6+L10 (composed L1+L4+L6+L10)
+- work-dir: out/manual-runs/r389-crescent-sitter/
+- preview: `out/layered/2026-10-12_r389-crescent-sitter-94b854f4/r389-crescent-sitter-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0415 bleach=0.0031 seam=1.253 drift=0.0843 local=0.1525 static=0.490 WARN motionDensity=0.341 macroMotion=0.0308 verdict=PASS hueJump95 5.47 WARN, darkDwell 0.84 WARN, staticZone, lightStaticZone 0.168 WARN
+- stills: contact=out/manual-runs/r389-crescent-sitter/stills/contact.png subsec=out/manual-runs/r389-crescent-sitter/stills/subsec.png hero-subsec=out/manual-runs/r389-crescent-sitter/stills/hero-subsec.png sky-subsec=out/manual-runs/r389-crescent-sitter/stills/sky-subsec.png
+- judge: delivered — R-002=crescent lines, palms, and the pale body match the source R-020=sky mean |Δ| 19 over 0.30s and 36 over 6→14s; body hue stays cyan-white across 6.00/6.15/6.30 notes=|Δsrc| 18.6, sharp 0.92, sat 0.749 vs source 0.599, sat±0.003, meanL 64.2 (src 68.1), neon 0.8%, hueSpd 10°/s, lumSpd 17, period 4.3s, pumpShare 0.314 (over 0.2: dark ground moves less in luma than the glow pulse). staticZone is the dark foreground plus the held body.
+- learning: on this contour field, scaffold advection moves the lines; prism surfaceCycles on the hold repaints the body.
+- rules: confirm R-060 (rotate 0) · confirm figure-vivid colorCycle 0 and sourcePrism amount > 0 · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-12-r389-v3 | crescent-sitter — "하나도 싸이키델릭하지 않아. 기존에 내가 맘에들었던 작업물들 참고해"
+
+- quote: on the preservation preview → axis=NEW-LANGUAGE. The damped map (prism 0, L8 0, hueSpd 10) is the r346 v6 class. Reference is r383 (in-place chroma, phaseFlow 0, hueSpd 215) with the figure held the way r385/r386 hold the body. Not the r385 palette: this field is already vivid, not dark smoke.
+- recipe: layer 0 prism chroma 7, surface 20, phaseFlow 0, phaseMix 1, phaseScale 3, radius 3, detailBoost 0.7, clamp 0.22, sat 1.55, greenCompress 0.84. Glow 0.48/17 : 0.28/29, fieldCycles 1.6/1.9. Advection 48px edgePreserve 0.68 cycles 2. L8 0. CA 0, feedback 0, zoom 1, cameraDrift 0.01. Bloom 0.28. Hold stays cycles 0, clamp 0.08.
+- language-map: hero=L1+L4 · figure=L10 · field=L3+L4 · sky=L1+L4+L6+L10 (composed L1+L4+L6+L10). L3 is the r383 chroma and does not count.
+- not shown: `…-v2-2b024c34` oliveDwell 0.0829. greenCompress 0.52→0.84 did not clear it.
+- preview: `out/layered/2026-10-12_r389-crescent-sitter-v3-e058a78b/r389-crescent-sitter-v3-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0805 FAIL (limit 0.0765, source 0.0510) bleach=0.0029 seam=1.135 drift=0.1215 local=0.2113 static=0.0016 motionDensity=0.325 macroMotion=0.0390 verdict=FAIL oliveDwell. hueJump95 55.5 PASS. darkDwell 1.00 WARN.
+- stills: contact=out/manual-runs/r389-crescent-sitter/stills-v3/contact.png sky=out/manual-runs/r389-crescent-sitter/stills-v3/sky-subsec.png
+- judge: delivered with the olive fail named — R-002=lines still read, body stays cyan-white, field hue travels R-020=sky colour changes across 6.00/6.15/6.30 notes=|Δsrc| 29.1 sharp 0.93 hueSpd 277°/s lumSpd 24.8 period 8.0s sat±0.039 neon 0 pumpShare 0.237. Yellow-green arches behind the head are the olive. Two compressions, same miss. Stop. Next axis if he wants it: r385/r386 cosine orange–violet–teal, skipping 35–135°.
+- learning: full-wheel chroma on this red/teal source lands in yellow-green, and greenCompress does not move oliveDwell off the fail.
+- rules: confirm R-013 stop on the olive axis · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-12-r389-v4 | crescent-sitter — "아직 너무 임팩트가 약해"
+
+- quote: on v3 → axis=DELTA amplitude. Glow strength and band count up. Speeds left at 17/29 and chroma 7.
+- recipe: glow 0.72/17 fieldCycles 2 sharpness 0.7, glow2 0.46/29 fieldCycles 2 sharpness 0.55. Prism surface 32, phaseScale 6, detailBoost 1.15, phaseFlow 0, chroma 7. Bloom 0.46 threshold 0.52. Everything else is v3.
+- language-map: unchanged, composed L1+L4+L6+L10.
+- preview: `out/layered/2026-10-12_r389-crescent-sitter-v4-bc2002bb/r389-crescent-sitter-v4-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0529 PASS (v3 was 0.0805 FAIL) bleach=0.0079 seam=1.096 drift=0.1131 local=0.1994 static=0.0033 motionDensity=0.414 macroMotion=0.0555 verdict=PASS hueJump95 80 WARN, darkDwell 1.00 WARN
+- stills: contact=out/manual-runs/r389-crescent-sitter/stills-v4/contact.png sky=out/manual-runs/r389-crescent-sitter/stills-v4/sky-subsec.png
+- judge: delivered — body stays cyan-white, crescent bands are tighter and brighter. |Δsrc| 29.5 sharp 1.03 lumSpd 24.8→36.9 hueSpd 277→347 (band count, not a speed change) macroMotion 0.039→0.056 sat±0.028 neon 0 pumpShare 0.206. No full, no audio.
+- learning: narrower brighter bands cleared the olive dwell that greenCompress could not.
+- rules: confirm amplitude is strength and bands, not speed · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-12-r390 | iris-cola — image only
+
+- source: native 1632×2912 session PNG → `sources/incoming/r390-iris-cola.png` sha256=`c233ba07faf9e0bb…` (chat JPEG 1121 unused). type=`pastel-greenrisk` (greenRisk true wins). M: satMean=0.3764 vivid=4.7% busyness=0.0268 M5=texture greenRisk=true finishedVivid=0.366 dark=10.5% hues 225/35/235
+- hypothesis: the iris rings are the living part. Detector was form with the focal on the plant. Override halo@0.490,0.348:80/300. Iris annulus punched out of the hold (`punch-iris.mjs`). Plant and skin stay on the hold.
+- recipe: golden=`eye-mirror-phase-advect-r221.json`, composed. Clamp 0.18 on both layers (greenRisk). Hold prism cycles 0, glow 0.12/0.08, sat 1.05. A hold surfaceCycles 20 pass crystallized the cola and was not shown.
+- quote: "(image only)" → axis=INTAKE
+- language-map: hero=L1+L2+L4 · figure=held source · field=L3+L4+L8 · sky=L4+L6+L10 (composed L1+L2+L4+L6+L8+L10)
+- work-dir: out/manual-runs/r390-iris-cola/
+- preview: `out/layered/2026-10-12_r390-iris-cola-24eafa5b/r390-iris-cola-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0497 bleach=0.0066 seam=1.108 drift=0.0984 local=0.1523 static=0.127 motionDensity=0.372 macroMotion=0.0282 verdict=PASS hueJump95 53.3 WARN
+- stills: contact=out/manual-runs/r390-iris-cola/stills/contact.png iris=out/manual-runs/r390-iris-cola/stills/iris-subsec.png plant=out/manual-runs/r390-iris-cola/stills/plant-subsec.png
+- judge: delivered — pupil stays black, iris colour shifts across 6.00/6.15/6.30, cola stays gold-green. |Δsrc| 23.8 sharp 1.08 sat 0.461 vs source 0.368 sat±0.005 meanL 91.9 (src 90.7) neon 0 hueSpd 157°/s lumSpd 16.3 period 4.5s pumpShare 0.500 (held plant lowers local motion). No full, no audio.
+- learning: the session halo hold covered the iris; punching the annulus frees the rings and leaves the plant.
+- rules: confirm greenRisk clamp ≤ 0.18 · confirm R-060 · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-12-r390-v2 | iris-cola — "꽃대들이 좀 더 다른 컬러로 강조되어야돼"
+
+- quote: on the first preview → axis=DELTA, colas only. Iris, lashes, and the field stay.
+- recipe: new layer `cola-color` (z 2). Mask is the gold flower tops, not the leaves and not the eye (`build-cola.mjs`). Palette amount 1, cosine A/B 0.5, C 1, D 0/0.33/0.67, value floor 0.42, sat floor 0.62, greenCompress 0.82. colorCycle speed 6 (integer). Phase plate puts the center spike, the left buds, and the right buds on different hues. Prism off, no advection, so the drawing stays put. L9 re-entry is this mask only.
+- language-map: hero=L1+L2+L4 · cola=L9 · field=L4+L8 · sky=L6+L10 (composed L1+L2+L4+L6+L8+L9+L10, L9 pending)
+- preview: `out/layered/2026-10-12_r390-iris-cola-v2-960730c4/r390-iris-cola-v2-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0594 bleach=0.0059 seam=1.117 drift=0.0982 local=0.1567 static=0.078 motionDensity=0.356 macroMotion=0.0274 verdict=PASS hueJump95 49.2 WARN
+- stills: cola=out/manual-runs/r390-iris-cola/stills-v2/cola-times.png frame=out/manual-runs/r390-iris-cola/stills-v2/t6_0.png
+- judge: delivered — center cola runs lime, orange, hot pink across 2s/6s/10s/14s. Lower buds sit on a different hue. Pupil stays black. Leaves stay dark green. No full, no audio.
+- learning: a gold-only mask plus a phase offset per cola group changes the flower color without repainting the iris.
+- rules: confirm L9 is the cola mask, not the body · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-12-r390-v3 | iris-cola — "좀 더 다듬어줘 꽃대 아직 강조가 덜되어있고, 전반적으로 덜 사이키델릭해"
+
+- quote: on v2 → axis=DELTA amplitude. Cola coverage and light up. Field bands and glow up. Speeds stay (glow 9/14, chroma 3, colorCycle 6).
+- recipe: cola mask filled and widened (`build-cola.mjs`, gold flower heads, eye clear). Palette floors 0.62/0.84, paletteC 2, phaseAmount 1.8, cola glow 0.7/6 and 0.4/10, fieldCycles 2. Layer 0 glow 0.74/9 and 0.48/14, fieldCycles 2, prism surface 40, phaseScale 8, detailBoost 1.6, phaseFlow 27 unchanged. L8 dissolve 0.62, spectral 0.7/22, chromaFlow 0.7. Bloom 0.48 threshold 0.5.
+- preview: `out/layered/2026-10-12_r390-iris-cola-v3-156378f1/r390-iris-cola-v3-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0511 bleach=0.0076 seam=1.092 drift=0.1223 local=0.1956 static=0.061 motionDensity=0.452 macroMotion=0.0390 verdict=PASS hueJump95 53.6 WARN
+- stills: cola=out/manual-runs/r390-iris-cola/stills-v3/cola-times.png frame=out/manual-runs/r390-iris-cola/stills-v3/t6.png
+- judge: delivered — the whole cola head carries lime/orange/magenta, lower buds a different hue, pupil stays black. macroMotion 0.027→0.039, hueSpd 157→181, lumSpd 16→23, neon 0.1%, sat±0.014. No full, no audio.
+- learning: the thin gold-tip mask was why the cola read as unemphasized. Filling the flower head is the emphasis.
+- rules: confirm amplitude, not speed · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-12-r390-v4 | iris-cola — "점점 이상해지고있어"
+
+- quote: on v3 → axis=DELTA. The last two pushes made the cola a flat neon mass and a lower color block. Stop that direction. Field knobs back to v2. Cola color stays, but inside the flower's own shading.
+- recipe: layer 0 glow 0.55/9 : 0.32/14, surface 26, phaseScale 5.8, detailBoost 1.05, L8 0.42/0.48/0.5, bloom 0.3. Cola paletteAmount 0.62, value floor 0.12, sat floor 0.55, paletteC 1, phaseAmount 1, no cola glow. Mask is the gold flower again, no solid fill (`build-cola.mjs`).
+- preview: `out/layered/2026-10-12_r390-iris-cola-v4-ea36545e/r390-iris-cola-v4-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0521 bleach=0.0057 seam=1.118 drift=0.0958 local=0.1534 static=0.076 motionDensity=0.350 macroMotion=0.0269 verdict=PASS hueJump95 49.1 WARN
+- stills: frame=out/manual-runs/r390-iris-cola/stills-v4/t6.png cola=out/manual-runs/r390-iris-cola/stills-v4/cola-times.png
+- judge: delivered — spike still runs lime, orange, pink, but the hairs and the lower plant read as the source drawing. The vertical color block is gone. Pupil stays black. No full, no audio.
+- learning: raising the palette value floor and closing the mask turned the cola into an overlay. The weirdness was that fill, not the hue shift.
+- rules: confirm stop pushing amplitude on this source · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-12-r391 | hand-buddha — image only
+
+- source: native 1632×2912 session PNG → `sources/incoming/r391-hand-buddha.png` sha256=`b62925709d3d0703…` (chat JPEG 1121 unused). type=`figure-vivid`. M: satMean=0.5099 vivid=37.5% busyness=0.0515 (below busy-line) M5=texture greenRisk=false finishedVivid=0.399 dark=0.8% hues 5/15/25
+- hypothesis: the hand's contour field is the living motion. The seated figure is the identity. Detector form @ 0.713,0.143 sits on the upper-right foliage, not the figure. Kind left as form. Hold is three feathered ellipses on the head, torso, and lap (`build-hold.mjs`). Hold prism cycles 0, clamp 0.12, glow 0.16.
+- recipe: golden=`eye-mirror-phase-advect-r221.json`, composed. Layer 0 chroma 3, surface 26, phaseFlow 27, L8 on, glow 0.55/9 : 0.32/14.
+- quote: "(image only)" → axis=INTAKE
+- language-map: hero=L1+L4 · figure=held source · field=L3+L4+L8 · sky=L4+L6+L10 (composed L1+L4+L6+L8+L10)
+- work-dir: out/manual-runs/r391-hand-buddha/
+- preview: `out/layered/2026-10-12_r391-hand-buddha-c9a57ecc/r391-hand-buddha-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0827 (source 0.1075) bleach=0.0029 seam=1.025 drift=0.1148 local=0.2122 static=0.026 motionDensity=0.366 macroMotion=0.0310 verdict=PASS
+- stills: frame=out/manual-runs/r391-hand-buddha/stills/t6_0.png face=out/manual-runs/r391-hand-buddha/stills/face-subsec.png palm=out/manual-runs/r391-hand-buddha/stills/palm-subsec.png
+- judge: delivered — face, curls, and robes stay teal across 6.00/6.15/6.30. Hand and palms carry the colour. |Δsrc| not separately probed. sat 0.430±0.010 hueSpd 326°/s lumSpd 19.2 period 4.6s neon 0 mean val 0.456. No full, no audio.
+- learning: teal is everywhere in this print, so a hue mask holds the hand too. The figure hold has to be the silhouette.
+- rules: confirm figure-vivid colorCycle 0 and sourcePrism on layer 0 · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-12-r392 | forehead-fall — image only
+
+- source: native 1632×2912 session PNG → `sources/incoming/r392-forehead-fall.png` sha256=`e5094fb08446bb91…` (chat JPEG 1121 unused). type=`pastel-greenrisk` (greenRisk true). M: satMean=0.4252 vivid=21.6% busyness=0.035 M5=line coherence=0.8302 greenRisk=true finishedVivid=0.363 dark=8.8% hues 25/15/275
+- hypothesis: the third-eye column falling into the water is the living part. Detector was form, focal in the reflection. Override pour@0.494,0.296:w0.70. Session plates: vertical shaft, water diagonals only below the line. Hold keeps the curls and cheeks; the eye and the center shaft stay open. Hold prism cycles 0 so the cheeks do not repaint. Clamp 0.18 both layers.
+- recipe: golden=`eye-mirror-phase-advect-r221.json`, composed. Layer 0 chroma 3, surface 26, phaseFlow 27.
+- quote: "(image only)" → axis=INTAKE
+- language-map: hero=L1 · face=held source · field=L3+L4+L8 · water=L1+L4+L6+L10 (composed L1+L4+L6+L8+L10)
+- work-dir: out/manual-runs/r392-forehead-fall/
+- preview: `out/layered/2026-10-12_r392-forehead-fall-f467c2d4/r392-forehead-fall-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0314 bleach=0.0063 seam=1.034 drift=0.1010 local=0.1656 static=0.016 motionDensity=0.354 macroMotion=0.0383 verdict=PASS hueJump95 63.3 WARN
+- stills: frame=out/manual-runs/r392-forehead-fall/stills/t6_0.png eye=out/manual-runs/r392-forehead-fall/stills/eye-subsec.png water=out/manual-runs/r392-forehead-fall/stills/water-subsec.png
+- judge: delivered — the open eye and the rays shift across 6.00/6.15/6.30, the closed eyes and curls stay, the shaft reaches the water, the ripples stay horizontal. sat 0.435±0.011 hueSpd 242°/s lumSpd 21.8 period 4.6s neon 0.2%. No full, no audio.
+- learning: on this face the pour shaft has to stay narrow or it eats the nose and mouth. waterNy 0.70 keeps the diagonals off the cheeks.
+- rules: confirm greenRisk clamp ≤ 0.18 · confirm R-060 on the face · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-14-r393 | prayer-stars — image only
+
+- source: native 1632×2912 session PNG → `sources/incoming/r393-prayer-stars.png` sha256=`b5feb50da224cfa4…` (chat JPEG 1121 unused). type=`figure-vivid`. M: satMean=0.5552 vivid=47.9% busyness=0.0398 M5=texture greenRisk=false finishedVivid=0.608 dark=16.0% hues 45/215/35
+- hypothesis: the two magenta stars and the line field in the hair are the living motion. The pale face and the prayer hands are the identity. Detector form @ 0.765,0.273 sits in the hair. Kind left as form. Hold is pale skin (`build-hold.mjs`, sat < 0.38, val > 0.42), so the stars and the hair stay open. Hold prism cycles 0, clamp 0.12, glow 0.14.
+- recipe: golden=`eye-mirror-phase-advect-r221.json`, composed. Layer 0 chroma 3, surface 26, phaseFlow 27, L8 on.
+- quote: "(image only)" → axis=INTAKE
+- language-map: hero=L1+L4 · face=held source · hair=L3+L4+L8 · sky=L4+L6+L10 (composed L1+L4+L6+L8+L10)
+- work-dir: out/manual-runs/r393-prayer-stars/
+- preview: `out/layered/2026-10-14_r393-prayer-stars-1ae4fcc0/r393-prayer-stars-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0461 bleach=0.0082 seam=1.060 drift=0.1180 local=0.1999 static=0.032 motionDensity=0.395 macroMotion=0.0244 WARN verdict=PASS hueJump95 57.2 WARN
+- stills: frame=out/manual-runs/r393-prayer-stars/stills/t6_0.png stars=out/manual-runs/r393-prayer-stars/stills/star-subsec.png hair=out/manual-runs/r393-prayer-stars/stills/hair-subsec.png
+- judge: delivered — the two stars shift magenta to orange across 6.00/6.15/6.30, the hair lines move, the face and the hands stay pale. sat 0.489±0.008 hueSpd 241°/s lumSpd 15.5 period 6.9s neon 0.1%. macroMotion is just under 0.025 because the skin hold is large. No full, no audio.
+- learning: a low-sat skin mask leaves both magenta stars free without a box around either one.
+- rules: confirm figure-vivid colorCycle 0 and sourcePrism on layer 0 · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-14-r394 | cell-iris — image only
+
+- source: native 1632×2912 session PNG → `sources/incoming/r394-cell-iris.png` sha256=`d1505c59e31d5286…` (chat JPEG 1121 unused). type=`pastel-greenrisk` (greenRisk true). M: satMean=0.6324 vivid=59.7% busyness=0.059 M5=texture greenRisk=true finishedVivid=0.481 dark=27.5% hues 25/35/45
+- hypothesis: the rainbow iris and the cell web are the living rings. Detector was form, focal in the lower field. Override halo@0.492,0.376:30/480. The session hold covered the web, so the annulus and the field below ny 0.60 were opened (`punch-halo.mjs`). Clamp 0.18 both layers. Hold prism cycles 0.
+- recipe: golden=`eye-mirror-phase-advect-r221.json`, composed. Layer 0 chroma 3, surface 26, counterflow on.
+- quote: "(image only)" → axis=INTAKE
+- language-map: hero=L1+L2 · web=L1+L2+L4 · field=L3+L4+L8 · sky=L4+L6+L10 (composed L1+L2+L4+L6+L8+L10)
+- work-dir: out/manual-runs/r394-cell-iris/
+- preview: `out/layered/2026-10-14_r394-cell-iris-9ff4a6ac/r394-cell-iris-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.1278 (source 0.1568) bleach=0.0392 seam=1.104 drift=0.1149 local=0.1959 static=0 motionDensity=0.456 macroMotion=0.0337 verdict=PASS
+- stills: frame=out/manual-runs/r394-cell-iris/stills/t6_0.png iris=out/manual-runs/r394-cell-iris/stills/iris-subsec.png
+- judge: delivered — the cell web and the lid stay, the rainbow core shifts across 6.00/6.15/6.30, the lower field moves. sat 0.501±0.014 hueSpd 293°/s lumSpd 20.7 period 4.4s neon 0.1%. No full, no audio.
+- learning: the session halo hold was sitting on the web. Opening the annulus is what lets the rings travel.
+- rules: confirm greenRisk clamp ≤ 0.18 · confirm the halo is not held · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-16-r395 | ganesha-rings — image only
+
+- source: native 1632×2912 session PNG → `sources/incoming/r395-ganesha-rings.png` sha256=`bccd05e0fef8925c…` (chat JPEG 1121 unused). type=`pastel-greenrisk` (greenRisk true). M: satMean=0.9453 vivid=96.9% busyness=0.0404 M5=texture greenRisk=true finishedVivid=0.585 dark=6.1% hues 235/205/215
+- hypothesis: the concentric rainbow is the living ring. Detector was already halo, focal on the trunk. Override halo@0.500,0.310:160/860. Session hold was nearly empty, so a blue-body silhouette hold was built (`build-hold.mjs`). Rings stay outside it. A 6px hole at the halo center satisfies the grade. Hold prism cycles 0, phaseFlow 0, clamp 0.18. Layer 0 clamp 0.18.
+- recipe: golden=`eye-mirror-phase-advect-r221.json`, composed. Layer 0 chroma 3, surface 26, phaseFlow 27, counterflow on.
+- quote: "(image only)" → axis=INTAKE
+- language-map: hero=L1+L2 · figure=held source · field=L3+L4+L8 · sky=L4+L6+L10 (composed L1+L2+L4+L6+L8+L10)
+- work-dir: out/manual-runs/r395-ganesha-rings/
+- preview: `out/layered/2026-10-16_r395-ganesha-rings-76923442/r395-ganesha-rings-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0228 bleach=0.0029 seam=1.209 drift=0.1808 FAIL (limit 0.1800) localDrift=0.3351 FAIL (limit 0.3000) static=0.060 motionDensity=0.505 macroMotion=0.0269 verdict=FAIL sourceColorDrift. hueJump95 23.7 WARN
+- stills: frame=out/manual-runs/r395-ganesha-rings/stills/t6_0.png rings=out/manual-runs/r395-ganesha-rings/stills/ring-subsec.png
+- judge: delivered with the drift fail named — the body, trunk, Om, and lotus stay. The rings shift across 6.00/6.15/6.30, and that travel is what trips sourceColorDrift. sat 0.788±0.005 hueSpd 66°/s lumSpd 18.3 period 1.6s neon 7.5% (source sat 0.95). No full, no audio.
+- learning: a blue hue mask also catches the blue rings. The body ellipse is what separates them.
+- rules: confirm greenRisk clamp ≤ 0.18 · confirm the halo center is not held · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-16-r396 | trunk-eye — image only
+
+- source: native 1632×2912 session PNG → `sources/incoming/r396-trunk-eye.png` sha256=`d81234774d5262cc…` (chat JPEG 1121 unused). type=`figure-vivid`. M: satMean=0.5253 vivid=42.7% busyness=0.0772 (just under busy-line) M5=texture greenRisk=false finishedVivid=0.402 dark=3.7% hues 355/345/5
+- hypothesis: the pupil glow and the ray crown are the living rings. Detector was form, focal on the trunk. Override halo@0.512,0.321:50/420. Session hold covered the white glow, so the eye and the crown were opened. The trunk, tusks, and ears stay held. Hold prism cycles 0, phaseFlow 0, clamp 0.18.
+- recipe: golden=`eye-mirror-phase-advect-r221.json`, composed. Layer 0 chroma 3, surface 26, phaseFlow 27, counterflow on.
+- quote: "(image only)" → axis=INTAKE
+- language-map: hero=L1+L2 · trunk=held source · field=L3+L4+L8 · sky=L4+L6+L10 (composed L1+L2+L4+L6+L8+L10)
+- work-dir: out/manual-runs/r396-trunk-eye/
+- preview: `out/layered/2026-10-16_r396-trunk-eye-459cf005/r396-trunk-eye-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0339 bleach=0.0078 seam=1.053 drift=0.1706 local=0.2527 static=0.030 motionDensity=0.415 macroMotion=0.0470 verdict=PASS
+- stills: frame=out/manual-runs/r396-trunk-eye/stills/t6_0.png eye=out/manual-runs/r396-trunk-eye/stills/eye-subsec.png
+- judge: delivered — the pupil stays black, the crown and iris shift across 6.00/6.15/6.30, the trunk engraving and tusks stay. sat 0.545±0.010 hueSpd 249°/s lumSpd 28.1 period 4.6s neon 0.6%. No full, no audio.
+- learning: the session hold froze the white glow. Opening only above the brow frees the eye and keeps the trunk.
+- rules: confirm figure-vivid colorCycle 0 and sourcePrism on layer 0 · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-14-r394-v2 | cell-iris — "쫌만 더 다듬어봐 느낌은 괜찮아"
+
+- quote: on the first preview → axis=DELTA defects only. Same map. The cell web was smearing.
+- recipe: phaseFlow 27→12. Advection edgePreserve 0.1→0.62, detailGain 6→2.4, displacement 48 and cycles 3 unchanged. Transport micro 8→3, edgePreserve 0.08→0.55, colorAmount 0.28→0.08. Dissolve 0.42/22px→0.28/14px, edgePreserve 0.72. Glow, chroma 3, halo, clamp 0.18 unchanged.
+- preview: `out/layered/2026-10-14_r394-cell-iris-v2-46571b46/r394-cell-iris-v2-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.1282 (source 0.1568) bleach=0.0417 seam=1.104 drift=0.1141 local=0.1950 static=0 motionDensity=0.451 macroMotion=0.0336 verdict=PASS
+- stills: frame=out/manual-runs/r394-cell-iris/stills-v2/t6_0.png web=out/manual-runs/r394-cell-iris/stills-v2/web-subsec.png
+- judge: delivered — the honeycomb reads, the rainbow core still shifts across 6.00/6.15/6.30. |Δsrc| 33.8 sharp 0.90 sat 0.625 vs source 0.604 sat not remeasured temporally. pumpShare 0.355. No full, no audio.
+- learning: on this web, edgePreserve was the smear. The halo and the colour loop did not need to change.
+- rules: confirm polish stays on the picked map · confirm no full, no audio
+- status: delivered-preview
+
+#### CASE-2026-10-14-r394-final | cell-iris — "풀버전 뽑고 … 04:55 사운드 터지는 순간부터"
+
+- quote: on v2 → axis=PICK. Full render of the polished scene. Audio is MIICHII - South Remembering from 4:55 for the 20s.
+- full: `out/layered/2026-10-14_r394-cell-iris-final-9862cc6b/r394-cell-iris-final-audio.mp4` (1632×2912 · 20s · 30fps · aac from the wav at 00:04:55)
+- silent: `out/layered/2026-10-14_r394-cell-iris-final-9862cc6b/r394-cell-iris-final.mp4`
+- status: delivered-full
+
+#### CASE-2026-10-12-r393 | forehead-fall (r392 pixels, redo) — folder only
+
+- source: same pixels as r392 → `sources/incoming/r393-forehead-fall.png` sha256=`e5094fb08446bb91…`. type=`pastel-greenrisk`. Isaac sent the folder of six already-worked sources with no words; read as "redo them the way r385/r386 were done" (face in source texture, in-place motion, one confined hero light). r392 (hueSpd 242 · lumSpd 21.8) repainted the face into rainbow patches.
+- hypothesis: the third eye is the hero — its own white light (ray burst, eye flare, tears, centre column) carries one travelling band outward and down into the water; the face and curls stay the painting; the iridescent water carries the colour.
+- prepare: golden r221 + `--hero "beam@0.4884,0.2929:60/900"` (pupil measured at 797,853 px; detector put the focal in the reflection).
+- plates: `scripts/locks/r393-build-beam-plates.mjs` → figure-hold (blurred-luma head × head prior × not-water, iris-only hole r72), light-stream (white light in the burst + tear/column strips, iris cut), flow-light (radial in the burst, straight down the strips), phase-light (√dist — the burst gets most of the range), curl-glow (orange curl highlights), water + flow-water + phase-water (eye arcs stretched over the water alone), flow-beam / phase-beam (hero).
+- scene (v11): L0 source — radial advection 40 px edgePreserve 0.8 + phaseWarp 0.2 (shows in the iris and the space) · L1 water — prism radius 0, surfaceCycles 7, phaseScale 2 on phase-water, clamp 0.5, glowWave 0.35/−7 : 0.2/−11, **no advection** · L2 figure-hold — still, clamp 0.12, no glow · L3 light-stream — glowWave 1/−6/sharp 0.85/fc2 : 0.45/−9/fc3 on phase-light, stream advection 40 px · L4 curl-glow — glowWave 0.7/−6 on phase-light. CA 0, feedback 0, bloom 0.3, cameraDrift 0.01.
+- language-map: hero=L1+L4 · tears/column=L1+L4 · face=held source · curls=L4 · water=L3+L4 · space=L1+L6 (composed L1+L4+L6)
+- versions: v1 r372 clone → forehead mottling/scribbles · v2 big burst hole in the hold → watercolour stains at the feather · v2b iris-only hole → clean but static · v3 hold glow on flowField phase → cheek blotch flicker; water advection blurs the fine iridescent lines · v4 hold glow 0 · v5/v5b/v6/v6b water: greenCompress 0 no help; advection off = water sharp 0.82, on = 0.64–0.69 (structure or uniform flow alike) → off · v7/v8 light band on phase-light (fieldCycles is capped at 2, so the plate carries the frequency) → ring leaves the eye · v9/v9b face L3-low (radius 0, phase-light, clamp 0.12 / 0.05) → whole face swings teal↔orange, clamp drags it grey (face sat 0.29 vs src 0.35) + cheek patches → dropped · v10/v10b water light ripples on phase-beam → lumSpd 4.7 but water pumps (0.26) · **v11** phase-water → pump 0.11.
+- preview: `out/layered/2026-10-12_r393-forehead-fall-v11-902fec68/r393-forehead-fall-v11-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive=0.0340 bleach=0.0061 drift=0.0501 local=0.1325 motionDensity=0.247 PASS · seamRatio 1.70 FAIL = encoder first-GOP jump (r386 v7 approved preview: wrap 1.99 vs adjacent 1.0; see the palm seam note above) · staticZone 0.45 / deadZone 0.40 / macroMotion 0.009 WARN = the held face, by design · hueJump95 WARN.
+- taste: sat 0.385±0.002 · hueSpd 34°/s · lumSpd 4.7 (r386 5.1) · hueDom 0.35 (src 0.45 — the water's own rainbow spreads the hue vector) · period 5.7 s (water prism 2.9 s; the global vector beats with the glow) · neon 0 · white 0.1 · meanL 78.5 (src 80.0) · pumpShare 0.111 (water 0.109) · face |Δsrc| 4.7 sharp 0.91 · water sharp 0.83.
+- judge: delivered — face, closed eyes, lips and curls read as the painting; a ring of light leaves the third eye, runs down the tears and the column, and the water's arcs brighten and shift hue outward from the column. Subsec 6.00/6.15/6.30 on the eye: the glow ring moves, the iris holds. No full, no audio.
+- learning: (1) on this face any colour motion — glow on the structure flow (v3) or radius-0 prism even at clamp 0.05 (v9b) — reads as blotches or a grey wash; hold it still and put the energy on the light and the water. (2) Water advection blurs fine iridescent lines whatever the flow; colour and light waves keep them. (3) glowWave fieldCycles ≤ 2: put the frequency in the phase plate (√dist for a burst, a per-region stretch for the water) — a plate whose range spans one region stops that region pumping.
+- rules: greenRisk clamp ≤ 0.18 on the face (0.12) ✓ · R-060 (radial only, no spin, no water diagonals) ✓ · CA 0 ✓ · no full, no audio ✓
+- status: delivered-preview
+
+#### CASE-2026-10-12-r394 | cosmos-tongue (r350 pixels, redo) — folder only
+
+- source: same pixels as r350 (`7f73c615e45b097c…`, killed "별로야 너무 구려 !!!") → `sources/incoming/r394-cosmos-tongue.png`. M: satMean 0.47 · busyness 0.040 · texture coherence 0.105 · greenRisk false · finishedVivid 0.29. Detector form @0.775,0.396 (saturn), not overridden.
+- hypothesis: lips, teeth, earth, saturn and sky are a glossy photo collage — hold them. The living part is the tongue's own line work: light falls out of the mouth down the tongue, the milky band pours, the stars twinkle.
+- plates: `scripts/locks/r394-build-tongue-plates.mjs` → tongue (inside the lip ring; lips = coral fraction over a 12 px blur, only on the outer ring so the tongue's own coral strands stay in), ribbon (green core tracked row by row, ±40–58 px, ±40-row mean), stream + flow-stream (straight down), stars (bright low-sat points on a dark surround), phase-down (0 at the cavity top → 1 at the bottom edge). `node scripts/locks/r366-build-phase-eq.mjs <wd>` for phase-edge-eq.
+- scene (v6b): L0 source still · L1 tongue — glowWave 0.5/−7/sharp 0.6/fc2 : 0.3/−11/sharp 0.5/fc4, both on phase-down, clamp 0.12 · L2 stream — same waves + advection 24 px legacy (forwardBias 0.35, normalMix 0, edgePreserve 0, detailGain 6, both phase fields phase-down) · L3 stars — glowWave 0.8/9/fc2 on phase-detail. CA 0, feedback 0, bloom 0, sCurve 0, cameraDrift 0.01.
+- language-map: tongue=L4 · stream=L1+L4 · stars=L4 · lips/teeth/planets/sky=held source · frame=L6 (composed L1+L4+L6)
+- versions: v1 r366 lock params on the whole frame → teeth melt into glowing blobs, lip halos, sky smear · v2 masked layers; ribbon prism (radius 0, s7, phaseScale 3, greenCompress 0.52, clamp 0.5) = blocky glitch; stream advection 40 px stream-mode = glass-tube smear · v3 ribbon greenCompress 0 + no clamp → bright yellow rotates to near-white blue (OKLab keeps L) · v4 stream 24 px stream-mode still smears · v5 legacy mode, smooth phases → no extra blur (stream crop 0.49 vs 0.50 with no advection — grain + encode) · v5 maze wave on phase-edge-eq flashes the smooth purple in blotches → v6 both waves on phase-down · v6 ribbon clamp 0.2 → muddy (clamp drags through grey) → dropped · v7 tongue cross-line ripple (normalMix 0.35, 24 px, smooth phases) → lines blur (0.70 → 0.56) → dropped.
+- preview: `out/layered/2026-10-12_r394-cosmos-tongue-v6b-12d27552/r394-cosmos-tongue-v6b-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive 0.0135 · bleach 0.0049 · drift 0.0514/0.1196 · motionDensity 0.227 PASS · seamRatio 1.50 FAIL = encoder first GOP (wrap 2.07 vs adjacent ~1.05, same as r386 v7) · staticZone 0.76 / deadZone 0.49 / macroMotion 0.013 WARN = held lips and sky · hueJump95 WARN.
+- taste: sat 0.441±0.002 · hueSpd 3°/s · lumSpd 6.6 · hueDom 0.67 (src 0.61) · period 2.8 s · neon 0 · meanL 109.2 (src 110.5) · pumpShare 0.127 (tongue 0.119) · lips |Δsrc| 4.7 · tongue sharp 0.88.
+- judge: delivered — lips, teeth and planets are the photo; bands of light fall down the tongue lines, the milky band pours, stars twinkle. No colour travel: every hue language on the ribbon washed or muddied it. If Isaac wants colour, the next lever is L9 colorCycle on the ribbon mask only (needs his yes). No full, no audio.
+- learning: (1) legacy advection on fine line work blurs whenever the per-pixel displacement varies — fine phase fields (phase-edge / phase-mix) and edgePreserve on line edges both shear neighbours; smooth phases + edgePreserve 0 + detailGain 6 keep a soft band intact, but cross-line ripple still blurs a 5 px-pitch pattern at preview scale. (2) OKLab hue rotation of a rainbow keeps L, so bright yellow becomes near-white blue; clamping drags it through grey. Rainbows want a different colour language.
+- rules: R-038 in-place ✓ · R-060 no spin, no diagonals ✓ · CA 0 ✓ · no full, no audio ✓
+- status: delivered-preview
+
+#### CASE-2026-10-12-r395 | sun-procession (r387 pixels, redo) — folder only
+
+- source: same pixels as r387 (`8cff792f47d824fd`, delivered, no feedback) → `sources/incoming/r395-sun-procession.png`. type=figure-vivid M: satMean 0.82 · finishedVivid 0.26 · figure 40% · greenRisk false. Detector read the pour.
+- hypothesis: monks, robes, path, banks and trees are the painting — hold them. Two things live: the sun disc behind the lead monk (marble churns in place, light rings leave it) and the rainbow stream at their feet (hue and light travel downstream); the forest's blue shade breathes teal↔violet outward from the sun.
+- prepare: golden r221 + `--hero "halo@0.484,0.14:390/1100"` — the disc centre (0.484,0.238, r 390 px) is behind the lead monk's head, so the hero point sits on the visible disc above it (session-grade samples the hold there).
+- plates: `scripts/locks/r395-build-sun-plates.mjs` → sun-fill (L0: disc + pink corona as source, every other pixel filled with the 60 px normalised blur of the sun, so the churn never drags the head or forest into the disc) · world-hold (1 − sun; lead monk = dark-head fraction + robe/skin fraction in head/body boxes) · flow-halo-curl (curl of 60 px-blurred noise, ≈150 px eddies, no global spin) · phase-halo (√dist / 1.6R from the true centre) · forest (blue-teal hue 165–265 above ny 0.46, off the sun) · stream (cyan-violet-pink fraction over 25 px below ny 0.5, feet/robe cut) + phase-stream (ny).
+- renderer: new optional `sourcePrism.surfaceSwingDeg` (default 0 = legacy full turn): the surface hue swings ±deg around the source instead of turning through green. Test in `layer-frag.test.ts`.
+- scene (v3b): L0 sun-fill — legacy advection 28 px on flow-halo-curl (forwardBias 0.35, normalMix 0, edgePreserve 0, detailGain 6, cycles 2), glowWave 0.5/−7/fc2 : 0.3/−11/fc3 on phase-halo · L1 world-hold still · L2 forest — prism radius 0, surfaceCycles −5, phaseScale 2 on phase-halo, swing 35°, clamp 0.5 · L3 stream — prism −7/phaseScale 2/swing 40° + glowWave 0.35/−7 : 0.2/−11 on phase-stream, clamp 0.5, no advection. CA 0, feedback 0, bloom 0, cameraDrift 0.01. Non-advecting layers carry flow-field.png so they don't claim the scaffold's counter flow (L2) by name.
+- language-map: sun=L1+L4 · forest=L3 · stream=L3+L4 · monks/path/banks/trees=held source · frame=L6 (composed L1+L4+L6)
+- versions: v1 hold over the disc only → grade fail (L0 must carry the halo travel; the hold covered the hero point) → restructured to sun-fill L0 + world-hold · v1 stream full prism turn → cyan/pink pass through green, olive and white (OKLab keeps L) · v2 swing ±40° → stays cyan↔violet, pink↔orange · v3 + forest swing · v4 24 px/1 cycle: sun sharpness unchanged (0.82/0.86 both) — the softness is the glow lift + yuv420 on a chroma-only marble, not the throw.
+- preview: `out/layered/2026-10-12_r395-sun-procession-v3b-8a79ba2a/r395-sun-procession-v3b-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive 0.0035 · bleach 0.0014 · drift 0.0612/0.1565 · motionDensity 0.210 PASS · seamRatio 1.85 FAIL = encoder first GOP (wrap 2.39 vs adjacent ~1.1, same as r386 v7) · staticZone 0.61 / deadZone 0.53 / macroMotion 0.007 WARN = held monks, by design · hueJump95 WARN.
+- taste: sat 0.769±0.004 (src 0.776) · hueSpd 11°/s · lumSpd 4.0 (r386 5.1) · hueDom 0.83 (src 0.80) · neon 2.0 (src 4.4) · meanL 67.4 (src 66.8) · pumpShare 0.089 · stream sharp 0.89 · held bank sharp 0.55 vs a plain encode 0.82 (drift resampling on fine grass — same cameraDrift 0.01 as r385/r386).
+- stills: contact=out/manual-runs/r395-sun-procession/stills-v3b/contact.png subsec=out/manual-runs/r395-sun-procession/stills-v3b/subsec.png
+- judge: delivered — monks and forest read as the painting; the sun boils in place and rings of light leave it; the stream's colours run toward the viewer inside its own palette; the blue shade between the trees breathes teal↔violet. No full, no audio.
+- learning: (1) a full prism turn on a rainbow that already holds every hue always visits green and white; a ±35–40° swing keeps the source palette and still reads as flow. (2) when the hero centre is occluded by a held figure, L0 can be the hero alone (filled outside its mask) under a world-hold — session-grade wants the travel on L0. (3) inherited `flowField` names make held layers claim L2; reset them.
+- rules: R-038 in-place ✓ · R-060 no spin (curl eddies, rotate 0), no diagonals ✓ · CA 0 ✓ · no full, no audio ✓
+- status: delivered-preview
+
+#### CASE-2026-10-12-r396 | eye-fall-palm (r388 pixels, redo) — folder only
+
+- source: same pixels as r388 (`880b7f921570d9a3`, killed: "너무 구려 !!! 원본의 텍스쳐를 전혀 살리지 못하고있어") → `sources/incoming/r396-eye-fall-palm.png`. type=pastel-greenrisk M: satMean 0.44 · finishedVivid 0.45 · greenRisk true (hues 205/15/195).
+- hypothesis: r388 died on texture, so iris, sclera, mountains and hand stay the painting untouched. The rainbow fall out of the eye is the hero: it runs down along its own vertical streaks (no shear across them), its colours swing inside the source palette and light bands fall with it. The lash ring and the mosaic sky only carry colour/light travelling outward from the pupil.
+- prepare: golden r221 + `--hero "pour@0.49,0.45:w0.97"` (detector locked the eye as form).
+- plates: `scripts/locks/r396-build-fall-plates.mjs` → fall (vertical streak coherence in the fall box; hand band cut) · world-hold (1 − fall) · flow-fall (straight down) · phase-fall (distance down from the iris) · lashes (lash ellipse − almond − fall) · sky (mosaic above the peaks) · phase-lash / phase-sky (elliptical pupil distance stretched 0–1 across each region).
+- renderer: new optional per-layer `sharpSampling` (default false = every closed lock unchanged): the layer texture skips mipmaps. Test in `layered-psychedelic.test.ts`.
+- scene (v3c): L0 source — legacy advection 32 px down flow-fall (forwardBias 0.4, normalMix 0, edgePreserve 0, detailGain 6, cycles 2) + swing −7/±40° + glowWave 0.3/−7 : 0.16/−11 on phase-fall · L1 world-hold still · L2 lashes swing −5/±35° + glowWave 0.45/−6 : 0.25/−9 on phase-lash · L3 sky swing −4/±30° on phase-sky. Every layer sharpSampling, bicubic off, greenCompress 0, clamp 0.18 on the moving layers. CA 0, feedback 0, bloom 0, cameraDrift 0.01.
+- language-map: fall=L1+L3+L4 · lashes=L3+L4 · sky=L3 · iris/sclera/mountains/hand=held source · frame=L6 (composed L1+L4+L6)
+- versions: v1 fall streaks soft (sharp ~0.64–0.7) even with no glow (v1a) and in stream mode → diagnosed as **trilinear mip sampling**, not advection: the 2:1 preview plus the advected UV derivatives pick a coarser mip. Same v1a with mipmaps off: fall sharp 0.97 (plain encode 0.94) → `sharpSampling` · v2 fall glow 0.45 washes the top of the fall white (white 4.8% vs src 0.8%), lashes/sky on one √dist plate got < 0.4 cycle each → whole-region pump (sky 0.49, eye 0.69) · v3 per-region phase stretch → sky pump 0.09, lashes 0.11; fall glow 0.3/0.16 · v3b held layer greenCompress 0.52 was dulling the iris (sat 0.410 vs 0.461) → 0 · v3c greenCompress 0 everywhere (swings never reach green; olive 0.0076 < src 0.0093).
+- preview: `out/layered/2026-10-12_r396-eye-fall-palm-v3c-3231991f/r396-eye-fall-palm-v3c-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: olive 0.0076 (src 0.0093) · bleach 0.151 (src 0.147) · drift 0.048/0.112 · motionDensity 0.255 PASS · seamRatio 1.94 FAIL = encoder first GOP (wrap 2.62 vs adjacent ~1.1) · staticZone 0.31 / deadZone 0.29 / macroMotion 0.009 WARN = held hand/mountains, by design · hueJump95 WARN.
+- taste: sat 0.358±0.003 (src 0.364) · hueSpd 17°/s · lumSpd 5.4 · hueDom 0.31 (src 0.33) · neon 0 · white 0.6% (src 0.3) · sharpness vs plain encode: fall 0.95/0.94 · sky 0.95/0.95 · hand 1.00/1.00 · eye 0.96/0.95 · pumpShare fall 0.11 · sky 0.09 · lashes 0.11.
+- stills: contact=out/manual-runs/r396-eye-fall-palm/stills-v3c/contact.png subsec=out/manual-runs/r396-eye-fall-palm/stills-v3c/subsec.png
+- judge: delivered — every surface keeps the painting's own grain; the fall pours with its streaks intact and light drops through it; rings of colour leave the pupil through the lashes and the mosaic. No full, no audio.
+- learning: (1) a soft preview of fine texture is the mip chain before it is the motion — test with `sharpSampling` before blaming advection. (2) `greenCompress` on a held layer is not neutral; held layers get 0. (3) one √dist plate shared by two rings gives each < 0.4 cycle → stretch per region.
+- rules: R-038 in-place ✓ · R-060 no spin, rotate 0, no diagonals (fall moves straight down along its own streaks) ✓ · greenRisk clamp 0.18 ✓ · CA 0 ✓ · no full, no audio ✓
+- status: delivered-preview
+
+#### CASE-2026-10-19-r398 | xray-third-eye — image only
+
+- source: native 1632×2912 PNG → `sources/incoming/r398-xray-third-eye.png` sha256=`945275b32abb6d9a…`. Same picture as r341 (chat JPEG 1121, HOLD, never judged). Not r385 (`e837639311199412…`). Analyzer left type unset; treated as `figure-vivid` on a dark smoke field (§3.2). greenRisk true (hues 205/215/35) · finishedVivid 0.52.
+- hypothesis: r385 family (opal x-ray figure + amanita on a dark field) → r385 v10e / r386 v7 route. The rainbow fountain that leaves the third eye (0.605, 0.206) is the hero and flows outward along its own streaks with one light band. The figure, amanita and platter stay held in source colour (r385 hold). The navy field is coloured only by the r385 palette layer.
+- prepare: golden r221 + `--hero "beam@0.605,0.206:40/1400"`.
+- plates: `node scripts/locks/r398-build-plates.mjs out/manual-runs/r398-xray-third-eye 1.2` → figure-hold (traced envelope × bright mask, 5 px hole at the nexus) · spray (outside the figure, luma or non-blue saturation) · flow-beam (session streak orientation signed away from the nexus in the spray, r385 radial/struct blend elsewhere) · phase-beam (dist/0.6) · field-lift (CLAHE ×1.2 on the field only) · hold-lift · cloud-layer (blurred 6, field only) · phase-field-bg (luma bands + dist, equalised over the clouds, re-blurred 6).
+- scene (v6): L0 field-lift — advection 32 px/c2 fieldAlign 1 edgePreserve 1, no transport (= r385) · L1 cloud — r385 palette (A .318/.376/.766 · B .508/.544/.277 · C 3 · D .118/.592/.573, colorCycle 2) on phase-field-bg · L2 spray clone — advection 40 px + transport 0.75/28 px + glowWave 0.7/−5/fc2 · L3 hold-lift — r385 hold (prism s12 ps1.2) but glowWave fieldCycles 1.35→2 and glow2 1.85→4. Clamp 0.18 on L0/L2. Effects = r385 lock (CA 0, feedback 0), godRays centre at the nexus.
+- language-map: fountain=L1+L4+L8 · field=L1+L4+L9 · figure/amanita=held source + L3 · frame=L6 (composed L1+L4+L6+L8+L9)
+- versions: v1 r386 transport on the field → field motion 3× r385, field meanL +13.6 · v2 r385 field motion + lift 1.2 → field +6.8 · v3/v4 field contours looked stepped at contact scale; at native res they are smooth, the source has upscaler blocks in the dark field (kept: cloud blur and phase re-blur) · v5 hold prism ps 2.4: pump unchanged (0.51) → not the prism · v6 the hold glow (speed 12 on the flow-angle phase, 87% of the figure within ±0.2 cycle) lit the whole body at once every 1.67 s → fieldCycles 2/4 (schema caps): pump full 0.24→0.12, figure 0.51→0.18.
+- preview: `out/layered/2026-10-19_r398-xray-third-eye-v6-1b8a1634/r398-xray-third-eye-v6-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: lumFlicker 0.0011 · olive 0.053 · bleach 0.033 · drift 0.103/0.196 · seamRatio 1.15 PASS · staticZone 0.078 · motionDensity 0.323 · deadZone 0.056 PASS · macroMotion 0.020 WARN = held figure, by design · hueJump95 25.4 WARN · verdict PASS with warnings.
+- taste: sat 0.461±0.007 · val ±0.008 · hueDom 0.48 (src 0.28) · hueSpd 84°/s · lumSpd 12.0 (r385 12.6) · neon 0 · white 0.11% (src 0.02) · meanL 98.2 (src 96.9) · field meanL 52 (src 45; r385 field +9) · pumpShare full 0.12 · figure 0.18 · spray 0.19. Motion flat across the loop (2.0–2.4 per s) → frame 0 already moving, no rotation.
+- stills: contact=out/manual-runs/r398-xray-third-eye/stills/v6-contact.png subsec=out/manual-runs/r398-xray-third-eye/stills/fountain-subsec.png flow=out/manual-runs/r398-xray-third-eye/stills/fountain-flow-strip.png
+- judge: delivered — the fountain's light band leaves the third eye and runs out along the arc; the opal figure and the amanita stay the painting; the field turns magenta/cyan contours on navy as in r385. No full, no audio.
+- learning: (1) a held figure can pump through its glow alone: check the glow phase spread over the hold, not just the prism plate. (2) r386's transport belongs on the hero clone, not the field.
+- rules: R-038 in-place ✓ · R-060 no spin, rotate 0 ✓ · figure-vivid colorCycle 0 on L0/hold ✓ · greenRisk clamp 0.18 ✓ · CA 0 / feedback 0 ✓ · no full, no audio ✓
+- status: delivered-preview
+
+#### CASE-2026-10-19-r398-v7 | xray-third-eye — "더 스피디하고 더 psychdelic 하게"
+
+- quote: on v6 → axis=DELTA, two axes named: tempo ↑ (cycles ↑, §4 inverse of 스피디해) and amplitude ↑ (band count ↑ · glow ↑ · one more language, §4 약해 row). Same map.
+- recipe: tempo — advection cycles 2→4 on L0/L1/L2 · palette colorCycle 2→4 · spray transport macro 2→3 / micro 4→6 · spray glow speed −5→−9. Amplitude — field throw 32→40 px · paletteC 3→4 (16 contour loops) · spray glow 0.7→0.85 + glowWave2 0.4/−13/fc4 (9:13 interference) · hold prism surface 12→20, phaseScale 1.2→2 (L5 on the figure, r383 s20).
+- language-map: fountain=L1+L4+L8 · field=L1+L4+L9 · figure/amanita=held source + L5 · frame=L6 (composed L1+L4+L5+L6+L8+L9)
+- preview: `out/layered/2026-10-19_r398-xray-third-eye-v7-44695977/r398-xray-third-eye-v7-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: lumFlicker 0.0011 · olive 0.055 · bleach 0.036 · drift 0.096/0.193 · seamRatio 1.10 · motionDensity 0.347 · macroMotion 0.027 PASS (v6 0.020 WARN) · hueJump95 40.8 WARN · verdict PASS with warnings.
+- taste: sat 0.450±0.005 · hueSpd 84→151°/s · lumSpd 12.0→16.6 · colour period 5.0→2.0 s · local|Δ| full 2.25→3.24, spray 2.21→4.17, field 2.64→4.17, figure 2.50→2.69 · pumpShare full 0.08 · neon 0 · meanL 98.0 (src 96.9).
+- stills: contact=out/manual-runs/r398-xray-third-eye/stills/v7-contact.png subsec=out/manual-runs/r398-xray-third-eye/stills/v7-fountain-subsec.png
+- judge: delivered — fountain and field run about twice as fast; the amanita cap and the face now carry rainbow bands; the body stays held. No full, no audio.
+- status: delivered-preview
+
+#### CASE-2026-10-19-r398-v8 | xray-third-eye — "머리 쪽 인위적인 빛 번짐 효과 좀 다듬어줘"
+
+- quote: on v7 → axis=DELTA defects only (polish), head only. Same map.
+- diagnosis: half-res sketches with bloom 0, hold glow 0 and spray glow 0 each left the head unchanged. A 0.2 s time strip showed the cause: the source's own gold glow on the forehead turned yellow → cyan → white → pink → peach as one soft block about once a second. That was the hold prism (s20): the glow patch is flat and bright, so its phase is nearly constant and it rotates as one unit, reading as a coloured flare over the head.
+- recipe: hold `colorMotionMask` {floor 0.25, luminanceWeight 1} — the shader's lum mask (1 − smoothstep(0.58, 0.92, lum)) keeps the brightest source pixels near source colour; darker opal, the amanita and the face lines still rotate. Nothing else changed.
+- language-map: fountain=L1+L4+L8 · field=L1+L4+L9 · figure/amanita=held source + L3 · frame=L6 (composed L1+L4+L6+L8+L9; L5 drops because floor < 0.9)
+- preview: `out/layered/2026-10-19_r398-xray-third-eye-v8-7fbae4bf/r398-xray-third-eye-v8-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: lumFlicker 0.0011 · olive 0.057 · bleach 0.044 · drift 0.094/0.187 · seamRatio 1.09 · motionDensity 0.347 · macroMotion 0.027 PASS · hueJump95 41.2 WARN · verdict PASS with warnings.
+- taste: head crop white% 0.83→0.16 (src 0.19) · |Δsrc| 26.2→24.6 · full white 0.03% (src 0.02) · lumSpd 16.3 · hueSpd 146°/s · period 2.0 s · pumpShare 0.08 · figure local|Δ| 2.69→2.48.
+- stills: contact=out/manual-runs/r398-xray-third-eye/stills/v8-contact.png head=out/manual-runs/r398-xray-third-eye/stills/v8-head-time.png (before: out/manual-runs/r398-xray-third-eye/stills/v7-head-time.png)
+- judge: delivered — the forehead glow stays the painting's gold/cream; the fountain, field and amanita keep the v7 tempo. No full, no audio.
+- learning: on a held opal figure, a flat bright glow patch under a fast prism reads as an artificial light flare. A luminance-weighted colorMotionMask keeps it in source colour without touching the rest.
+- status: delivered-preview
+
+#### CASE-2026-10-19-r398-v11 | xray-third-eye — "전반적으로 더 다듬어줘 방향은 맞아" + "더 스피디하고 더 psychdelic 해야돼" + "배경 패턴 색 보라색 아니었으면 좋겠어 다른 컬러로 변경해줘"
+
+- quote: three notes on v7 while v8 rendered → axis = polish defects (same map) + tempo/amplitude second step (same class as the v7 quote, so v7's 2× was too small) + field palette hue change. v8's head fix kept.
+- polish: palette field ended at a hard dome/hole where source luma < 0.05–0.3, and outside it L0's radial advection streaked the lifted dark noise → cloud alpha smoothstep(0.05, 0.3) → (0.0, 0.12) in `r398-build-plates.mjs`; the palette now runs to the corners, dim where the source is dark (pal × value).
+- tempo/amplitude (v9): advection cycles 4→6 and throw 40→56 px on L0/L1/L2 · palette colorCycle 4→6, desync cycles 2→3, paletteC 4→5 · cloud glow speeds 9/14→13/21 · spray transport macro 3→4 / micro 6→9 · spray glow −9→−14, glow2 −13→−19 · hold prism surface 20→30, phaseScale 2→3 (bright glow still protected by the v8 mask).
+- palette (v10→v11): r385 magenta/cyan → cool loop anchored on the source navy, no purple, no 35–135°. A cosine palette cannot reach a warm hue without crossing purple (blue→red) or grey-green (cyan→orange). v10 A .08/.47/.56 · B .08/.40/.34 · D 0/.10/0 (165–228°) read sea-green at frame scale → v11 A .10/.38/.60 · B .10/.36/.32 · D 0/.15/0: bright phases 207–236° blue, mid phases 170–190° turquoise, dark navy; channel max 235 (< neon 240).
+- language-map: fountain=L1+L4+L8 · field=L1+L4+L9 · figure/amanita=held source + L3 · frame=L6 (composed L1+L4+L6+L8+L9)
+- preview: `out/layered/2026-10-19_r398-xray-third-eye-v11-ea73adec/r398-xray-third-eye-v11-preview.mp4` (816×1456 · 20s · 15fps · silent)
+- QA: lumFlicker 0.0011 · olive 0.060 · bleach 0.049 · drift 0.082/0.178 · seamRatio 1.06 · staticZone 0.078 · motionDensity 0.355 · deadZone 0.015 · macroMotion 0.038 PASS · hueJump95 60 WARN · verdict PASS with warnings.
+- taste: lumSpd 12.0 (v6) → 16.6 (v7) → 25.9 · hueSpd 198°/s · local|Δ| full 5.73, field 10.7, head 6.0 · sat 0.472±0.004 · hueDom 0.52 (src 0.28) · neon 0 · white 0.03% · meanL 95.0 (src 96.9) · pumpShare 0.05 · head white% 0.16 (src 0.19).
+- stills: contact=out/manual-runs/r398-xray-third-eye/stills/v11-contact.png frame=out/manual-runs/r398-xray-third-eye/stills/v11-t7.png head=out/manual-runs/r398-xray-third-eye/stills/v11-head-time.png
+- judge: delivered — blue/turquoise contours run to the corners about 1.5× faster than v7, the fountain streams, the amanita and opal body carry denser rainbow bands, and the forehead glow stays gold. The body is still held in place, so most of the motion is outside the figure. No full, no audio.
+- status: delivered-preview
+
+#### CASE-2026-10-19-r398-v13 | xray-third-eye — "보라빛이 아직 메인이잖아 아예 다른 컬러셋을 써달라고" → "좀 신비롭고 오묘한 느낌이 들도록 여러 색 섞어봐" → "더 신비롭고 오묘하게 뒤섞어줘" → "ㅇㅇ 아주 맘에 들어 풀버전 뽑고 … Sapana … 이거 합쳐"
+
+- quote: v11's blue/navy field still read violet on screen (86% of field hue 180–240°). v12 swapped to warm3 (red→amber, A .52/.27/.07 · B .38/.27/.07 · C 5 · D 0/.07/0). Before delivery, Isaac changed the axis to "mysterious, many colours mixed". Same map, field palette only.
+- palette (v13): per-channel cosine frequencies so neighbouring contour bands get different colours instead of one hue arc repeated 5×: A .37/.43/.33 · B .36/.19/.18 · **C 4/6/4** · D .32/.49/.71 → teal, coral, gold, sapphire and green interleave (≈10 hue segments per phase loop, violet ≈3.5%). desync is capped at 0.25 by the schema, so the mixing comes from the palette. Screened with a scratch scan: purple 255–340° share, olive 45–135° dark share, neon, hue entropy, then three 6 s sketches (C 4/6/4 · 6/4/7 · 4/7/5). The two 4/7-type candidates went green/rose camouflage; 4/6/4 read the most jewel-like.
+- alternatives not shown: emerald (A .06/.46/.34 · B .06/.44/.30 · D 0/0/.06), mono silver (A .45/.45/.47 · B .40 · satFloor 0 · satBoost 1).
+- preview: `out/layered/2026-10-19_r398-xray-third-eye-v13-4c67ed11/r398-xray-third-eye-v13-preview.mp4` (v12 warm: `…-v12-d7ae6509/…-v12-preview.mp4`, superseded before delivery)
+- QA: **oliveDwell 0.150 FAIL** (limit 0.065; QA olive = hue 60–110 with sat<.65 or val<.5 → the green segments of the mix) · lumFlicker 0.0012 · hueJump95 66 PASS · bleach 0.049 · drift 0.102/0.197 · seam 1.04 · staticZone 0.035 · motionDensity 0.345 · macroMotion 0.036 · verdict FAIL oliveDwell. Isaac picked it as-is ("아주 맘에 들어"), so olive is a known waived defect; do not re-tune it without a new quote.
+- taste: sat 0.334±0.004 · val 0.446 · hueEnt 3.29 · hueDom 0.15 (v12 0.28, v11 0.52) · hueSpd 297°/s · lumSpd 22.7 · neon 0 · white 0 · dark 4.7%.
+- lesson: "신비/오묘 + 여러 색 섞어" = per-channel integer paletteC (4/6/4) on the same phase plate, not a wider single arc. Next time, screen olive with the QA band (60–110°) rather than 35–135° dark-only; the C 4/6/4 green segment passes the scratch scan but fails QA.
+- stills: frame=out/manual-runs/r398-xray-third-eye/stills/v13-t7.png mixes=out/manual-runs/r398-xray-third-eye/stills/v13-mix-compare.png v12 sets=out/manual-runs/r398-xray-third-eye/stills/v12-palette-compare.png
+- pick: `isaac-pick.ts` scene 95a1746f17fa859b · audio **Astrix - Sapana @0:00** (Isaac named no start; r274 used @2:58)
+- full: `out/layered/2026-10-19_r398-xray-third-eye-final-3d666877/r398-xray-third-eye-final.mp4` (1632×2912 · 600 frames · 20 s) · **+audio** `…-final-with-sapana.mp4` (aac, mux -ss 0)
+- status: full + audio delivered
+
+#### CASE-2026-10-20-r399 | hand-buddha-mudra — "이거 항상 실패했는데 다시 도전해보자" (old r243–r257 / r352 methods are banned: "이전방식들은 다 완벽히 실패")
+
+- source: native 1632×2912 PNG → `sources/incoming/r399-hand-buddha-mudra.png` sha `d84f018176f89b0e`. The image is an engraved bronze bust inside a raised hand, against a striped sunset (orange → pink → purple → navy). Analysis: busy-line class, busyness 0.119, greenRisk true, hues 25/5/345, satMean 0.674. The urna sits at 0.493,0.416 with r≈40 px.
+- recipe: r398 route. golden=`eye-mirror-phase-advect-r221`, `--hero beam@0.493,0.416:40/1500`, composed 6.
+  - plates come from `scripts/locks/r399-build-plates.mjs`. figure-hold = hatch density |∇luma| > 22, cleaned with close/open, small holes filled, largest blob kept, 5 px urna hole. sky-layer is lifted 0.5 + 0.5V. flow-beam is radial from the urna.
+  - The hold is never displaced (≈8 px hatch). cameraDrift radius 0.
+- v1 preview: `out/layered/2026-10-20_r399-hand-buddha-mudra-f537a1b3/r399-hand-buddha-mudra-preview.mp4`. sky phase = distance rings.
+- status: superseded by v3
+
+#### CASE-2026-10-20-r399-v3 | hand-buddha-mudra — "텍스쳐가 너무 인위적이고 단순해. 그리고 좌상단에 패턴 유리 꺠지듯이 깨져있는 결함 고쳐줘 여러번 발견 된 현상이야" → "피규어가 너무 심심해 정적이야 조금만 다이나믹하게 해줘"
+
+- crack root cause (renderer, recurring): `colorCycleDesync` took `fract(flow angle)`. That cut a seam along one ray of every radial flow, and at every sign flip of an orientation flow. Here it was the ray from the urna to the top-left. Fixed in `layer.frag`: desync is now driven by sin/cos of the **doubled** flow angle, which is continuous and sign-invariant, with a test in `layer-frag.test.ts`. ⚠ This changes r385/r386/r398 rebuild output: their seams go, and the desync pattern differs. `glowWavePhaseSource=flowField` has the same `fract` but is left alone (10 locks use it). On held figures, use phaseField.
+- texture: the sky phase changed from distance rings to iq domain-warped fbm (3 octaves, ×2 base, warp 2.5). The mix is 0.5 marble + 0.3 sky row-luma (smoothed σ 48 px so the poster's stripe steps leave no straight contour) + 0.2 urna distance. It is equalised over the sky. Sky phaseAmount 4 → 2, because 4 made a maze.
+- figure ("심심해/정적"): the engraving still never moves. The prism phase now drifts in place: phaseFlowPx 28 · phaseFlowCycles 2 · phaseMix 0.6 over flow-beam. flow-beam is radial, so it has no sign flips, unlike flow-field. colorMotionMask floor .25 → .45, glow .12/.08 → .20/.12. Figure |ΔY|/frame 1.70 → 2.20.
+- v2/v2b (not delivered): v2 lowered the hold's clamp, sat and surfaceCycles → the figure went grey (sat .502, src .592), so it was rolled back.
+- preview: `out/layered/2026-10-20_r399-hand-buddha-mudra-v3-f4b8c158/r399-hand-buddha-mudra-v3-preview.mp4`. Scenes: `scene-v3.json` (v2b = `scene-v2b.json`).
+- QA: oliveDwell **0.121 FAIL**: the r398 v13 palette's green/gold segment, same as its waived 0.150. sourceColorLocalDrift95 **0.327 FAIL**: the figure prism. hueJump95 75 · bleach 0.002 · drift95 0.180 · seam 0.91 · staticZone 0 · lightStatic 0.18 · motionDensity 0.567.
+- taste: |Δsrc| 37.9 · meanL 79.9 (src 86.6) · sat 0.569 (src 0.592) · hueSpd 427°/s · lumSpd 32.6 · hueDom 0.25 · neon 0 · pump 0.108.
+- stills: frame=out/manual-runs/r399-hand-buddha-mudra/stills/v3-t7.png figure=…/stills/v3-figure-vs-v2b.png crack-check=…/stills/v3-urna-topleft-time.png (v1 crack: …/stills/v1-topleft-crack.png) sky-phase=…/stills/v2-phase-sky.png
+- status: delivered-preview
+
+#### CASE-2026-10-20-r399-v4 | hand-buddha-mudra — "ㅇㅇ 방향은 맞고 맘에 들어. 하지만 전반적으로 좀 더 높은수준으로 깔끔하게 다듬어줘"
+
+- change (v3 → v4, figure only, sky unchanged): sourcePrism phaseFlowPx 28→20 · phaseMix 0.6→0.45 · colorMotionMask floor .45→.40 · glow .20/.12→.16/.10. Goal: less pumping and blotchiness on the engraving, same in-place motion.
+- preview: `out/layered/2026-10-20_r399-hand-buddha-mudra-v4-65aa7ec5/r399-hand-buddha-mudra-v4-preview.mp4`
+- taste: |Δsrc| 37.7 · meanL 79.9 · sat 0.569 · hueSpd 429°/s · pump 0.094 (v3 0.108) · neon 0 · dark 2.6%
+- QA: oliveDwell 0.121 FAIL (same palette issue as v3, waived class) · sourceColorLocalDrift95 0.327 FAIL (figure prism, unchanged) · drift95 0.174 PASS · seam 0.90 · hueJump95 75 · bleach 0.002
+- stills: `out/manual-runs/r399-hand-buddha-mudra/stills/v4-contact.png`, `out/manual-runs/r399-hand-buddha-mudra/stills/v4-topleft-time.png`
+- status: preview delivered, awaiting judgement on QA residuals
+
+#### CASE-2026-10-20-r399-v5 | hand-buddha-mudra — "피규어는 배경에서 쓰는 색을 제외한 다른 색들만 써줘"
+
+- background palette v13 hues: 0–60 (red/coral/gold) + 120–240 (green/teal/sapphire). Free band: 255–340 (violet/magenta/rose).
+- figure: prism off. Palette layer on the hold: A .82/.34/.80 · B .18/.12/.16 · C 1/2/1 · D 0/.25/.5 (hues 255–330), pal × source value (engraving intact), phaseField phase-luminance ×3, colorCycle 3, clamp off, valueFloor .1, satFloor .45. The first attempt used phase-edge ×1.5, which pumped the whole figure in one tint, so it was switched to phase-luminance.
+- preview: `out/layered/2026-10-20_r399-hand-buddha-mudra-v5-3f200167/r399-hand-buddha-mudra-v5-preview.mp4` (scene-v5.json) · probe: |Δsrc| 40.1 · meanL 76.6 · sat 0.599 · pump 0.062
+- status: delivered-preview
+
+#### CASE-2026-10-20-r399-v6 | hand-buddha-mudra — "ㅇㅇ 방향은 맞고 맘에 들어. 하지만 전반적으로 좀 더 높은수준으로 깔끔하게 다듬어줘" (2nd identical polish quote in a row → asked a narrowing question)
+
+- change (v5 → v6): sky phase blur 6→10 (plates rebuilt) · sky paletteValueFloor .12→.2, satFloor .6→.7 (less muddy olive) · figure phaseAmount 3→2 (bigger, calmer colour regions) · figure glow .16/.10→.10/.06.
+- preview: `out/layered/2026-10-20_r399-hand-buddha-mudra-v6-d12006e4/r399-hand-buddha-mudra-v6-preview.mp4` (scene-v6.json) · probe: |Δsrc| 40.5 · sat 0.611 · pump 0.058 · QA olive 0.067 FAIL · localDrift 0.327 FAIL · seam 0.99
+- status: delivered-preview + question
+
+#### CASE-2026-10-20-r399-v8 | hand-buddha-mudra — "피규어 좀 더 스피디하게 해줘" → "차분하면안돼"
+
+- read: v6's "깔끔" pass made the figure calm (phaseAmount 3→2, glow down). That was wrong for Isaac: polish must not lower energy.
+- v7 (not delivered): only figure colorCycle 3→6. Figure |ΔY|/frame went 1.12 → 1.54.
+- v8: figure colorCycle 7 (≈2.9 s per loop, per the r381 3 s rule) · phaseAmount 2→3 · colorMotionMask floor .4→.55 · glow .10/.06→.22/.14. Sky unchanged from v6.
+- preview: `out/layered/2026-10-20_r399-hand-buddha-mudra-v8-ffb031b6/r399-hand-buddha-mudra-v8-preview.mp4` (scene-v8.json)
+- metrics: figure |ΔY|/frame 2.32 (v6 1.12, v3 2.20) · |Δsrc| 41.1 · sat 0.615 · pump 0.050 · period 3.2 s · lumSpd 33.3 · neon 0
+- QA: oliveDwell 0.067 FAIL · sourceColorLocalDrift95 0.327 FAIL · hueJump95 49.8 WARN · lumFlicker 0.0014 · bleach 0.0001 · seam 0.99
+- stills: figure=out/manual-runs/r399-hand-buddha-mudra/stills/v8-figure-time.png
+- lesson: for Isaac, "깔끔하게 다듬어" ≠ calmer. Keep motion energy while polishing.
+- pick: "ㅇㅇ 맘에들어 풀렌더로 뽑아 … Namah Shiva … 이거 합쳐" → `isaac-pick.ts` scene 3aa4c5050d7a61ef (gate REJECT+override: olive/localDrift waived by pick) · audio **Hyperflow - Namah Shiva @0:00** (Isaac named no start)
+- full: `out/layered/2026-10-20_r399-hand-buddha-mudra-final-891507af/r399-hand-buddha-mudra-final.mp4` (1632×2912 · 600 frames · 30 fps · 20 s) · **+audio** `…-final-with-namah-shiva.mp4` (aac 320k, -ss 0) · close-lock + rebuild-closed-lock verified · stills `out/manual-runs/r399-hand-buddha-mudra/stills/final-t7.png`
+- status: full + audio delivered
+
+#### CASE-2026-10-22-r400 | rainbow-bud-eye — image only
+
+- source: `/Users/isaac/Downloads/monglong_studio_None_a2b2028b-….jpg`, 1318×2046 JPEG (no PNG). Prepare cover-cropped it to 1632×2912. The image is a huge eye in a cannabis bud, with a rainbow pouring into it, on a starry violet nebula. Analysis: satMean 0.43, vivid 12.9%, busyness 0.048, greenRisk true, hues 215/265/15 → type `pastel-greenrisk` (§3.1 #4).
+- hero: the detector said form @0.52,0.25 (the bud tip). Overridden to `halo@0.525,0.521:75/245`, the pupil and iris measured from the darkest disc and a radial profile.
+- v0 (golden r221 composed, not shown): the whole frame was repainted, the sclera became neon blotches, iris rings, pump 0.479.
+- route: r399 v8. Plates come from `scripts/locks/r400-build-plates.mjs`:
+  - subject = not sky. Sky = hue 205–345, S < .5, V > .42. The leaves sit in the same blue light, so they are told apart by being darker.
+  - hero = eye opening (sclera + iris disc r245) + rainbow arc. The sclera is held at 25% chroma.
+  - The pupil is unheld (r 30–60).
+  - The sky phase = 0.4 marble + 0.35 nebula luma + 0.25 pupil distance, equalised.
+  - phase-hero = pupil distance.
+  - Layers:
+    - L0 source travels on flow-beam/phase-halo.
+    - L1 sky palette, cool set (A .47/.40/.66 · B .38/.17/.14 · C 4/1/3 · D .78/.01/.74, violet 250–290 ≤ 15%).
+    - L2 subject warm palette (A .74/.34/.21 · B .27/.26/.12 · C 2/4/2 · D .37/.15/.28), amount .55 so the leaf veins survive, colorCycle 7.
+    - L3 hero in-place prism (s30, phaseScale 6 on phase-hero, phaseFlow 20/2, mix .45, clamp .6).
+- self-corrections before showing:
+  - v1: a full-strength warm palette made the leaves dark olive mud (olive 0.17), and the lower sclera banded.
+  - v2: a no-olive warm palette at full strength melted the leaves into a brown marble with no leaf shapes.
+  - v3: palette amount .55 plus floor .15, and the sclera desaturated.
+- preview: `out/layered/2026-10-22_r400-rainbow-bud-eye-v3-22debe7e/r400-rainbow-bud-eye-v3-preview.mp4`. Scene: `scene-v3.json`.
+- QA: **verdict PASS**, with a hueJump95 45.5 WARN. olive 0.025 · bleach 0.019 · drift95 0.163 · local 0.286 · seam 1.04 · static 0 · motionDensity 0.415.
+- taste: |Δsrc| 41.0 · meanL 83.9 (src 106.6) · sat 0.565 (src 0.410) · hueDom 0.45 · hueSpd 220°/s · pump 0.068 · neon 0.
+- risks:
+  - The sky marble is busy and swallows the starfield.
+  - The leaves stay darker than the source.
+  - hueDom 0.45 in magenta/blue.
+- stills: frame=out/manual-runs/r400-rainbow-bud-eye/stills/v3-t7.png contact=…/stills/v3-contact.png masks=…/stills/masks.png golden=…/stills/v0-golden-contact.png
+- status: delivered-preview → superseded: Isaac picked v0 (deed7f04), see CASE-2026-10-22-r400-p6
+
+#### CASE-2026-10-22-r400-p6 | rainbow-bud-eye — "…deed7f04/…preview.mp4 이게 제일 맘에 들었어 여기서 좀 다듬어봐" → mid-pass "전반적으로 더 선명하게 해줘 지금 노이즈 낀거처럼 자글자글한 텍스쳐가 전반적으로 너무 많아" + "그리고 무지개 좀 강조해줘 지금 너무 묻혀"
+
+- read: Isaac picked v0 (the golden composed preview that I had self-rejected and never shown) over v3. **Lesson: always show the golden/composed preview. Approved-table metrics (pump, repaint) must not veto it unseen.** On this source Isaac preferred the energetic full repaint.
+- base: `scene-composed.json` = v0 with the hero corrected to `halo@0.525,0.521:75/245`. v0's halo was 67 px high, so its iris rings sat off the pupil. Scene builder: scratch `scene-p.cjs`. Extra plates come from `scripts/locks/r400-build-plates.mjs`: sclera-hold, rainbow-hold, phase-mix-soft, phase-luma-hybrid-soft.
+- defects found:
+  - **Sclera flat salmon.** Hold satBoost 1.74 on near-white cream leaves the OKLCH gamut and maps to one flat fill. It persists with every FX off. The hard-edged blotches came from the glow phase = phase-edge stepping on the smooth sclera.
+  - **자글자글.** prepare's prism phases (phase-mix · phase-luma-hybrid) carry the source's fine texture, and ×5.8–7 bands every star and hair. On top of that sit spectralFlow 16 px RGB split, CA .06, and feedback .18 ghosts. HF energy (mean |rgb − blur σ1.5|) was 12.6–13.3 against source 8.1.
+  - **Rainbow buried.** It rode L0's 48 px advection and melted into the pastel nebula.
+  - **olive 0.059.** 70% of it was dark olive: leaf and bud hues sweeping 60–110°. Relaxing the clamp made it worse (0.069). gc .75 gave 0.056. gc 1 on L0/L1/sclera gave 0.047.
+- p6 changes:
+  - The sclera gets its own layer (hold clone): satBoost 1.15, clamp .3, glow .5/.32 on phase-hero (pupil distance).
+  - Prism phaseField2 on L0/L1 changed to the blur-8 soft plates.
+  - spectralFlow .48/16 px → .3/6 px · chromaFlow 6 → 3 px · transport micro 8 → 4 px.
+  - CA 0 · feedback .18 → .08 · bloom .3 → .22.
+  - Rainbow layer: in-place hold, mask widened left by one band to catch the violet. satBoost 1.35, clamp .6, prism phase = phase-hero ×2 with phaseFlow 0, glow .4 speed 6 on phase-hero. Colour and a light band travel down the bow into the eye.
+  - greenCompress 1 on L0/L1/sclera. The rainbow keeps its green band.
+- preview: `out/layered/2026-10-22_r400-rainbow-bud-eye-p6-dafa8524/r400-rainbow-bud-eye-p6-preview.mp4` (scene-p6.json)
+- metrics, v0 → p6:
+  - macro |ΔY|/frame at 51 px: full 4.78 → 5.17, eye 5.00 → 5.37.
+  - HF grain: 12.6 → 6.9 (src 8.1).
+  - Colour: sat 0.409 → 0.495 · pump 0.479 → 0.413 · hueSpd 388 → 426°/s · lumSpd 28.7 → 30.5 · neon 0.4%.
+- QA: **verdict PASS**. olive 0.047 · bleach 0.014 · drift95 0.164 · local 0.292 · seam 0.995 · motionDensity 0.39.
+- stills: out/manual-runs/r400-rainbow-bud-eye/stills/p6-t6.png
+- status: delivered-preview
+
+#### CASE-2026-10-23-r401 | xray-babies-kiss — image only → "그래도 프리뷰 1개 시도"
+
+- source: `/Users/isaac/Downloads/monglong_studio_an_x-ray_image_of_two_babies_heads_one_baby_is__77945bc5-….PNG` 1824×2592 → prepare cover-crop 1632×2912. Two baby heads in x-ray, profile to profile; the upper one's lips on the lower one's forehead. dark 58–63% · p50 0.04 · satMean .16–.18 · greenRisk true → **`black-dominant`** (§3.1 #1). Told Isaac; he chose "그래도 프리뷰 1개 시도".
+- hero: `halo@0.605,0.497:40/900` — the kiss contact (dark wedge where the lips meet the forehead). session-grade OK, composed 7.
+- route (r399 v8 / r398 field): plates `node scripts/locks/r401-build-plates.mjs` → figure-pal (both heads, kiss hole r 8–18) · aura-layer (figure mask blurred σ120 → 0.1 floor, no raw film grain) · phase-figure (x-ray density + kiss distance, equalised) · phase-aura (kiss distance + r399 marble, equalised) · phase-kiss.
+- export gate: layers[0] must keep colorCycle 0 and the hero plates (phase-halo / flow-halo-counter + advection) — L0 stays prepare's layer, visible only through the kiss hole.
+- golden preview (r221 composed, monochrome source → prism has no chroma): `out/layered/2026-10-23_r401-xray-babies-kiss-golden-6e0b338c/`.
+- status: **paused** — Isaac sent r402 mid-build; palette scene (scratch `scene.cjs`) not rendered.
+
+#### CASE-2026-10-23-r402 | sun-third-eye-face — image only
+
+- source: `/Users/isaac/Downloads/monglong_a_vibrant_psychedelic_illustration_featuring_a_human_f_cc0349f2-… 3.PNG` native 1632×2912 → `sources/incoming/r402-sun-third-eye-face.png` sha256=`b114df70e62d0b64…`. Oil-texture face: third eye under a golden sun with concentric rings, red brow band, teal field, an eye in the mouth. dark 10.6% · satMean .55 · greenRisk false · finishedVivid .41 → `figure-vivid` (§3.1 #5), golden r221.
+- hero: `halo@0.486,0.140:40/900` — the sun centre (ray convergence on a crop). Detector saw an iris (.83); the sun rings are the living part. session-grade OK, composed 7 (layer0 L1+L2+L3+L4+L8+L10, layer1 L3+L4+L5). Hold is prepare's oval textured hold.
+- v0 golden composed: whole face repainted into a rainbow oil-slick; red/teal/gold identity gone, sun → rainbow blob. HF grain 9.5/7.6/6.8 (src 5.1). QA FAIL olive .052.
+- p3 = v0 + r400 p6 polish pre-applied (Isaac's r400 "자글자글" on the same golden language): soft blur-8 phaseField2 plates · spectral .3/6 px · chroma 3 px · micro 4 px · CA 0 · feedback .08 · bloom .22 · greenCompress 1 on L0/L1. Grain 4.6/4.2/3.7. olive .051 (FAIL by .001) · seam 1.03 · macro .040 · pump .334 · sat .675 (src .543).
+- p4 = p3 + r381 prism on both layers (phaseScale 2 · surfaceCycles 7 · phaseFlowPx 0 · radius 3 · detail .7 · clamp .18 · hold sat 1.5): wide colour regions, sun rays and both eyes keep their structure. Grain 2.8/2.3/2.0. olive .074 FAIL — narrow phase spread turns the whole frame together; the gold sun passes yellow-green and the face orange-olive around t≈10 s (gc 1 only moved .079 → .074). seam 1.22 · macro .033 · pump .391.
+- previews: v0 `out/layered/2026-10-23_r402-sun-third-eye-face-4b329e38/` · p3 `out/layered/2026-10-23_r402-sun-third-eye-face-p3-e4912627/r402-sun-third-eye-face-p3-preview.mp4` · p4 `out/layered/2026-10-23_r402-sun-third-eye-face-p4-e339177f/r402-sun-third-eye-face-p4-preview.mp4`. Scenes `scene-{golden,p1..p4}.json`, builder scratch `scene-p.cjs`; soft plates = `magick phase-{mix,luma-hybrid}.png -blur 0x8`.
+- stills: out/manual-runs/r402-sun-third-eye-face/stills/{v0,p1,p2,p3,p4}-contact.png
+- status: delivered-preview (p3 + p4 side by side, v0 path named)
+
+#### CASE-2026-10-23-r403 | ganesha-mandala-sea — image only
+
+- source: `/Users/isaac/Downloads/monglong_None_37fc85df-….PNG` native 1632×2912 → `sources/incoming/r403-ganesha-mandala-sea.png` sha256=`1b55867dbe90feab…`. Pastel blue/violet Ganesha seated on a marbled sea, scalloped rainbow mandala behind the crown. dark 0.2% · satMean .59 · greenRisk true · finishedVivid .60 → `figure-vivid`, golden r221. Sibling of r325 (rainbow rings, "이게 젤 나아").
+- hero: `halo@0.500,0.251:220/1000` — mandala centre (ring fit: orange ring R≈363–378 display px). Detector said pour (waterNy .59). session-grade OK, composed 7.
+- floor defect in prepare's hold: an oval textured hold froze a mandala oval and left the head unheld inside rIn 220 (melt-face). |∇| and saturation do not separate the deity (sea as smooth, robe as saturated) → `node scripts/locks/r403-build-plates.mjs` = deity-hold from a traced envelope (r398 precedent), 6 px hole at the hero. Golden v0 with the oval hold not rendered.
+- p1 = golden + deity-hold + r400 polish + gc 1: deity repainted into rainbow noise over every jewel and the face. grain 8.8/9.8/7.3 (src 6.2) · bleach .054 FAIL · drift95 .185 FAIL. Not shown.
+- p2 = p1 + L0 prism = r325 v8b ring prism (phaseScale 1.35 · surface 16 · chroma 2 · phaseFlow 48 · mix .82 · detail 1.35 · direction 1) + deity prism r381-style (phaseScale 2 · surface 7 · phaseFlow 0 · radius 3 · detail .7 · clamp .22 · sat 1.3). grain 5.6/6.0/5.0 · macro .053 · pump .286 · sat .565 (src .568). QA FAIL olive .0503 · drift95 .1875 (both marginal).
+- p2 risks: deity body takes camo-like teal/green patches (L1 glow on flowField — R-019 class); mandala scallops wash pastel under the 48 px travel.
+- preview: `out/layered/2026-10-23_r403-ganesha-mandala-sea-p2-ae7ff53a/r403-ganesha-mandala-sea-p2-preview.mp4` (scene-p2.json, builder scratch `scene-p.cjs`; soft plates = `magick phase-{mix,luma-hybrid}.png -blur 0x8`)
+- stills: out/manual-runs/r403-ganesha-mandala-sea/stills/{p1,p2}-contact.png
+- status: delivered-preview
+
+#### CASE-2026-10-23-r403-p4 | ganesha-mandala-sea — "다듬어봐 좀"
+
+- defects in p2: deity camo (L1 glow + phase on prepare's luma-hybrid: the trunk's dot ornaments ring into spots, flow-field patches read teal/green) · mandala scallop strands wash into pastel blobs · QA FAIL olive .0503 / drift95 .1875.
+- p3 = p2 + L1 phaseField luma-hybrid-soft + glow on phaseField + L1 prism .6 + L0 dissolve .2: drift FAIL, glow spots still ring the dots. Mandala unchanged. Not shown.
+- p4 = p2 + `phase-deity.png` (r403-build-plates: luma σ24 equalised over the envelope) as L1 phaseField + phaseField2, glow on phaseField · L1 prism .5 · L0 prism .65 · L0 dissolve .2. QA PASS (hueJump95 warn) · pump .286→.163 · grain 5.3/5.2/4.6 (src 6.2) · sat .528 (src .568).
+- energy p2→p4 macro |ΔY|/|Δrgb|: full 5.31/9.85→5.92/9.36 · deity 5.46/7.40→6.26/7.37 · mandala 5.66/12.26→6.11/11.26 · water 4.75/10.44→5.05/9.63. Luma motion up everywhere (polish ≠ calm); mandala colour motion −8%.
+- p5 (L0 advection edgePreserve .1→.4 · transport .08→.35 · prism detailBoost 1.35→.8) = p4: per-frame mean |Δ| 0.04/255. detailBoost is inert at radiusPx 0; edgePreserve does not reach the scallops. Not shown.
+- remaining: mandala strands still soft/pastel (hue-defined rainbow strands with flat luma; the 16-cycle halo prism replaces their hue contrast) · thin rainbow contour rings around the eyes.
+- preview: `out/layered/2026-10-23_r403-ganesha-mandala-sea-p4-cd7c3afa/r403-ganesha-mandala-sea-p4-preview.mp4` (scene-p4.json)
+- stills: out/manual-runs/r403-ganesha-mandala-sea/stills/p4-contact.png (p2 t6 · p4 t6/t10/t14)
+- status: delivered-preview
+
+#### CASE-2026-10-28-r404 | ganesha-om-cosmos — image only
+
+- source: `/Users/isaac/Downloads/monglong_central_to_this_tapestry_design_is_the_hindu_deity_lor_febde98d-….PNG` native 1632×2912 → `sources/incoming/r404-ganesha-om-cosmos.png` sha256=`91d8b9aa7f3e84eb…`. Pink Ganesha seated before a rainbow mosaic OM, a star burst over the OM's crescent, dark starfield with red speckle. dark 10.3% · satMean .55 · greenRisk true · finishedVivid .55 → `figure-vivid`, golden r221. Sibling of r325 / r403.
+- hero: `halo@0.516,0.091:60/1300` — the star burst (light source); rings travel from it through the OM. Detector said form @ .398,.245 (inside the OM crescent). session-grade OK, composed 7.
+- env: puppeteer's Chrome cache was empty (export: "Could not find Chrome 146.0.7680.153") → `npx puppeteer browsers install chrome`. out/manual-runs r400–r403 work dirs and scratch builders were gone; r403 p4's archived scene (`out/layered/…r403…p4…/scene.json`) was the reference.
+- v0 golden (form hero, single layer): deity melted into rainbow noise. QA FAIL oliveDwell. Shown as the golden.
+- plates: `node scripts/locks/r404-build-plates.mjs` = deity-hold (traced envelope, r403 precedent; star outside it) + phase-deity (luma σ24 equalised over the envelope) + phase-mix-soft (σ8).
+- p1 = halo golden + r403 p4 polish: OM fine, deity greyed to silver with neon contour rings (L1 chromaCycles 3: pink rotated toward green, clamp .22 pulls it through grey; glow sharpness .38 rings the luma levels). Not shown.
+- p2 = p1 + L1 = r325 deity-hold prism (chroma 0 · surface 10 · phaseFlow 10 · mix .22 · detail .95 · phaseScale 6) + soft glow .42/.22 (sharpness .16/.13) + r325 colorMotionMask + clamp .15: pink kept, dense zebra contour bands on the face.
+- equalising phase-halo in place: sat std .029→.031, pumpShare .192→.258. Reverted (original plate restored from the p2 archive).
+- p3 = p2 + L1 prism phaseScale 2.5: fewer, wider bands, eyes readable. QA PASS (hueJump95 warn, olive .0468) · sat .491±.029 · lumSpd 21.1 · hueSpd 165°/s · period 3.8 s · neon 0.4% · meanL 97.9 (src 101.8) · pumpShare .189 · deity macro |ΔY| 2.00→2.16.
+- out of range: sat temporal std .029 (finals ≤ .018; r403 p4 shipped at .034). Remaining: concentric band rings on the belly/hands, crown filigree softened, red speckle field not lifted.
+- preview: p3 `out/layered/2026-10-28_r404-ganesha-om-cosmos-p3-ac7db1c3/r404-ganesha-om-cosmos-p3-preview.mp4` · golden `out/layered/2026-10-28_r404-ganesha-om-cosmos-golden-c217800d/r404-ganesha-om-cosmos-golden-preview.mp4`
+- stills: out/manual-runs/r404-ganesha-om-cosmos/stills/{v0,p1,p2,p3}-contact.png
+- status: delivered-preview (p3 + golden)
+
+#### CASE-2026-10-28-r404-p5 | ganesha-om-cosmos — "다듬어봐 좀"
+
+- defects in p3 (crops at 9 s vs source): belly/necklace replaced by pale-blue concentric ovals · raised palm and fingers read as a melted blob · crown filigree softened · OM mosaic tiles soft.
+- cause: on L1 `surfaceCycles > 0.5` rotates the source chroma plane by phase (layer.frag `surfaceRotation`), so chromaCycles 0 does not keep the hue — pink turns through blue/cyan into contour rings. Not the envelope (the palm is inside the hold), not L1 displacement (L1 has none).
+- p4 = p3 + L1 prism phaseFlowPx 10→0 · amount 1→.6 · feedback .08→0: unchanged look (deity |ΔY| 1.77→1.74); meanL 97.9→94.0 and sharp .92→.88 without feedback. Not shown.
+- p5 = p3 + L1 `sourcePrism.surfaceSwingDeg` 40 (r39x precedent ±35–40°) · phaseFlowPx 0: face, crown filigree, tilak, palm and fingers, necklace back; pink swings coral↔violet. QA PASS (hueJump95 warn, olive .0452) · sat .526±.028 · meanL 98.7 (src 101.8) · pumpShare .189 · neon 0.4% · hueSpd 140°/s · lumSpd 21.0.
+- energy p3→p5 macro |ΔY| (64-px cells): OM 4.07→4.07 · deity 1.77→1.81 · field 4.29→4.29.
+- remaining: OM mosaic tiles still soft (L0 48 px advection + 34 px transport; the halo gate needs throw ≥ 24 px) · sat temporal std .028 (finals ≤ .018).
+- preview: `out/layered/2026-10-28_r404-ganesha-om-cosmos-p5-29a78517/r404-ganesha-om-cosmos-p5-preview.mp4` (scene-p5.json)
+- stills: out/manual-runs/r404-ganesha-om-cosmos/stills/p5-contact.png (p3 t9 · p5 t3/t9/t15)
+- status: delivered-preview
+
+#### CASE-2026-10-28-r404-p11 | ganesha-om-cosmos — "극도로 높은 수준으로 다듬어 너가 자율판단해서"
+
+- audit of p5 (per-region sat over time, 48-px cells): deity ±.004 steady; pump is all L0 — OM ±.062 · star ±.071 · field ±.057 · base ±.058. Cause: L0 prism phaseScale 1.35 = barely more than one ring across the halo radius, so most of the frame shares one hue at a time.
+- p6 = p5 + L0 prism phaseScale 1.35→2.7 · transport amount .8→.35 · dissolve .2→0 · spectral radius 6→3 · advection 48→32 px (gate floor 24) · bloom .22→.15: OM ±.062→±.024, frame sat std .028→.017; OM tiles a little crisper; hueSpd 140→129 (calmer).
+- star-glow layer (r386 neck-glow: L0 clone on the burst's bright low-sat pixels, glow .7/−5/fc2), p7–p9: no visible change. Its prism, saturation and displacement had zero effect (star crop p7↔p8 |Δ| 0.02/255). With saturation 0 the core turned rainbow, so the core's colour comes from a stage the layer settings do not reach. Dropped after 3 tries; block removed from `r404-build-plates.mjs`. First build had a 3× misregistered mask: sharp `blur()` on 1-channel raw returns 3 channels → `extractChannel(0)`.
+- sharpness: render ≈ half of source on my |∇Y| metric even on the held deity, unchanged by L1 radiusPx 3→0, feedback 0 or the h264 encode. A σ1 blur halves it, so it measures the source's red speckle grain. Repo probe `sharp` = .95. Not a defect.
+- p10 = p6 + L0 surfaceCycles 18 + L1 radiusPx 0: sat std .016 · hueSpd 142 · but period 7.8 s.
+- p11 = p10 + surfaceCycles 20: QA PASS (hueJump95 warn, olive .0445) · sat .513±.021 · hueSpd 158°/s · lumSpd 21.0 · period 4.0 s · pumpShare .183 · neon 0.3% · meanL 98.5 (src 101.8). Energy p5→p11 macro |ΔY|: OM 4.07→4.09 · deity 1.81→1.81 · field 4.29→4.32.
+- remaining: star core reads as a coloured blob, not the source's white burst (see star-glow above) · OM tiles still softer than source · sat std .021 (> .018; p10 met it at the cost of a 7.8 s period and −2% OM motion).
+- preview: `out/layered/2026-10-28_r404-ganesha-om-cosmos-p11-742fd57b/r404-ganesha-om-cosmos-p11-preview.mp4` (scene-p11.json) · alt p10 `out/layered/2026-10-28_r404-ganesha-om-cosmos-p10-cebc67cd/r404-ganesha-om-cosmos-p10-preview.mp4`
+- stills: out/manual-runs/r404-ganesha-om-cosmos/stills/{p6,p11}-contact.png
+- status: delivered-preview
+
+#### CASE-2026-10-28-r404-p25 | ganesha-om-cosmos — "더 다듬어줘 너 스스로 완벽하다고 판단될때까지"
+
+- star core, root cause (debug renders in a grade-free copy): the core is lavender (217,208,254), not white. Two post passes force saturation on every bright pixel: film grade `bleachGuard` (lum > .52 → s ≥ .45, runs whenever contrast ≠ 1 or sCurve > 0) and multipassFeedback (V > .55 → s ≥ .35 + load). Together with L0 chroma ×1.48 + rotation, they turned the core into a flat, clipped, colour-flashing disk. Star layer alone with effects off = source colour; L0+star with effects off = source colour.
+- p13 = p11 + `star-core` layer (r386 neck-glow pattern: L0 clone on source × radial feather .045–.11 w + colorMotionMask lum 1 / sat 1 / floor .15). Core keeps its hue; OM/field/base energy unchanged. A global L0 mask (p12) cut OM −11% · field −17%, so it was rejected.
+- p14 = p13 + grade off (contrast 1, sCurve 0) + feedback 0, matching r385/r386/r398/r399. The star turns white-hot and the deity pale pink as in the source, but sat .552→.467 and pump .204. p15 sets L0 satBoost 1.65 and L1 1.45.
+- pump root cause: prepare's `phase-halo` reaches 1 at 1500 px and holds it, so 47% of the frame (everything under the chest) shared one phase. `eq-phase-halo.png` uses the same ramp unclamped to the far corner. It still passes the session-grade regex. Scene fieldCycles is capped at 2 (schema max) and advection phaseScale ×1.852. pumpShare .208→.092, sat temporal std .022→.011.
+- p17/p18: glow .55/.32→.66/.38 restores the energy lost with the feedback. p20/p22 raise prism amount .65→.8/.9 to win back OM sat lost with the guard (.490→.540; satBoost 1.8 did little). p23 sets surfaceCycles 25.
+- rejected:
+  - p16: denser rings → pump .221, period 8 s.
+  - p24: drift clamp .34 → olive .0511 + localDrift FAIL.
+  - Olive tracks prism amount (.042→.050).
+- p25 = prism .85 · sc 25. QA PASS (hueJump95 warn 56.8/56.2, smaller than p11's 46.2/40.8).
+  - olive .0488 · bleach .022
+  - sat .528 (src .535) · temporal std .010
+  - hueSpd 230°/s (r383 215) · lumSpd 23.0 · hueDom .31 (src .32)
+  - pumpShare .084 · neon .1% · meanL 98.2 (src 101.8)
+  - Energy p11→p25 macro |ΔY|:
+    - OM 4.09→4.53 · deity 1.81→1.84 · field 4.32→4.68 · base 4.24→4.60
+    - star 6.21→5.53: the flashing disk removed; the core still pulses and the rays cycle.
+- remaining:
+  - OM sat .529 vs src .590.
+  - Glow crests pass the crescent as a pastel wash for a moment.
+  - The horizontal spike doubles for a moment under advection.
+  - val .521 (p11 .545): the feedback brightening is gone.
+- preview: `out/layered/2026-10-28_r404-ganesha-om-cosmos-p25-190bcd0b/r404-ganesha-om-cosmos-p25-preview.mp4` (scene-p25.json)
+- stills: out/manual-runs/r404-ganesha-om-cosmos/stills/p25-contact.png (src · p11 t9 · p25 t3/t9/t15)
+- status: delivered-preview
+- full (Isaac "최종본을 가져와"): `out/layered/2026-10-28_r404-ganesha-om-cosmos-final-5d20794d/r404-ganesha-om-cosmos-final.mp4`
+  - 1632×2912 · 30 fps · 20 s · H.264 · silent
+  - gate = humanOverride (`psychedelic-gate.json`)
+  - QA PASS (macroMotion warn .0215: per-frame |Δ| halves at 30 fps vs preview .0388 at 15) · olive .0478 · hueJump95 28.6/28.7
+- status: delivered-full (silent)
+
+#### CASE-2026-10-29-r405 | multi-eye-cats — image only
+
+- source: `/Users/isaac/Downloads/monglong_a_group_of_five_surreal_multi_eyed_cats_sitting_in_a_g_04bac684-….PNG` native 1632×2912 → `sources/incoming/r405-multi-eye-cats.png` sha256=`9188948d0b9c5c41…`. Four psychedelic cats in a blue bin on a dark night field (cyan · lavender over red · purple with five eyes and a crown spike · calico with eight eyes), each with its own glow rim. dark 10.8% · sat .553 · vivid 38% · greenRisk false · finishedVivid .66 → `figure-vivid`, golden r221.
+- hero: form @ .502,.381 (the purple cat's eye cluster, iris .87, conf .62), no hold. No single light source, so no halo override. session-grade OK.
+- v0 golden (L0 `source-phase-advect-peak`, phaseScale 5.8 on raw phase-mix): full rainbow contour-band repaint; the cats lose their identity colours and the bin turns to rainbow stripes. QA PASS · sat .643 (src .546) · pumpShare .211 · neon 2.0% · local|Δ| 6.76 · lumSpd 32.0. Shown as the golden.
+- plates: `node scripts/locks/r405-build-plates.mjs` = phase-mix-soft (σ8) + phase-mix-eq + phase-edge-eq + phase-luma-s4/s8 (equalised).
+- v1 = pf phase-edge-eq · pf2 phase-mix-soft · phaseScale 2.5 · grade/feedback/CA off: the edge-phase glow draws white rings around every cat (r386 "인위적이고 저급해" class) and the cyan cat washes white. local|Δ| 5.79. Not shown.
+- v2 = r383 colour block (pf2 phase-luma-s4 · surface 20 · phaseScale 3 · glow .35/.22): identity colours kept, but glow 1 on phase-mix-soft (68% of the plate in its middle three tenths) pumped the frame, pumpShare .301 · local|Δ| 4.96.
+- v3 = pf phase-mix-eq → pumpShare .126, local|Δ| 5.37. v4/v5 raise surface 26 · phaseFlow 14 · sat 1.9 · detail 1.2 · glow .46/.30 → local|Δ| 6.15. v6 advection 44→56 px did not add energy.
+- v7 = v6 + pf2 phase-luma-s8 (at σ4 the fur grain turned into per-pixel rainbow speckle under phaseScale 4.5). QA PASS · sat .545 (src .546) · temporal std .010 · pumpShare .121 · neon .5% · meanL 101.9 (src 106.4) · olive .051 (golden .056) · hueSpd 320°/s · lumSpd 31.8 (v0 32.0) · local|Δ| 6.30 (v0 6.76, −7%).
+- remaining: the rotation passes the purple hero through a dark olive-teal for a moment; the bin carries broad rainbow bands; the red cat's body goes orange-brown at one phase.
+- preview: v7 `out/layered/2026-10-29_r405-multi-eye-cats-v7-253819e4/r405-multi-eye-cats-v7-preview.mp4` (scene-v7.json) · golden `out/layered/2026-10-29_r405-multi-eye-cats-golden-a9414e94/r405-multi-eye-cats-golden-preview.mp4`
+- stills: out/manual-runs/r405-multi-eye-cats/stills/{v0-golden,v1,v7}-contact.png
+- status: delivered-preview (v7 + golden)
+
+#### CASE-2026-10-29-r405-sketch1 | multi-eye-cats — "너무 구려"
+
+- quote: **"너무 구려"** on v7 + golden (both previews, no region named) → axis=**NEW-LANGUAGE** (00 §4 다 구려 = wrong language set on a judgeable preview). No knob touched on v7. Read: a whole-frame in-place prism on a finished-vivid figure source reads as a plastic recolour (r221 "구려 다른 프리셋", r384 r383-transplant "너무 구리다").
+- plates: `node scripts/locks/r405-build-plates.mjs` sketch section = figure-hold (traced cats+bin envelope, feather 6 px, holes at 17 hand-placed eyes) · field-layer (V lift) · phase-field (fbm marble + cluster distance, eq over field) · flow-beam · phase-ring + flow-ring-counter (110 px bands) · phase-eyes + flow-eyes (smooth-min eye distance, k 40 px). Not used: surfaceSwingDeg (uncommitted schema, in the rejected r393–r396 batch).
+- tiles (half-res · 12 fps · 6 s), grid `out/manual-runs/r405-multi-eye-cats/sketch-grid.mp4`:
+  - A `language-map: all=L1+L2 (counter rings from the eye cluster) + L3 (rainbow rings, surface −16 · phaseScale 6 on phase-ring) + L4 (outward glow −9 fc 2)`. sat .535 · hueSpd 226°/s · lumSpd 26.9 · neon .7%. The bin carries horizontal rainbow arcs.
+  - B `language-map: cats+bin=held (source colour, glow .22/.14) · field=L9 r398 mixed palette (cc 6, paletteC 4/6/4) on marble + L1 beam · eyes=holes on L0 beam`. sat .467 · hueSpd 21°/s · lumSpd 19.4 · neon 1.8%. Fine oil-slick contours in the field; cats read as cutouts.
+  - C `language-map: 17 eyes=L1 travel out + L4 light rings (−11 fc 2) · cats=L3 detail only (surface 0, chroma 3)`. sat .564 · hueSpd 14°/s · lumSpd 28.9 · neon 2.0%. Identity colours kept; the rings are luma only.
+- status: delivered-sketch (Isaac picks a tile → one 1632 `--preview` of it)
+
+#### CASE-2026-10-29-r405-b7 | multi-eye-cats — "b가 좋아 B 좀 다듬어봐 고양이쪽"
+
+- quote: **"b가 좋아 B 좀 다듬어봐 고양이쪽"** → axis=**PICK-LANGUAGE (B)** + polish on the cats only (00 §4 X만: the field layer's scene keys are unchanged; its plate changed only under the figure rim).
+- cat defects in sB:
+  - Milky pastel veil on the bright cats. The hold glow .22/.14 adds OKLab L at fixed chroma; glow 1 also ran on `glowWavePhaseSource: flowField` (copied from r398's hold), which drew flat polygon patches on the chests. Bloom was not the cause: sB2 bloom .15 gave cats sat .503 vs .500. sB3, a passthrough hold, restored cats sat .528 (src .531).
+  - Eyes dull and smeared: the eye holes showed L0 riding the 56 px beam.
+  - Ghost ear rims: the envelope cut the cyan cat's right ear and the lavender cat's right ear, and field-layer carried a blurred, lifted copy of the cat edge.
+- fixes (`r405-build-plates.mjs`):
+  - Envelope ear points widened.
+  - field-layer RGB = mask-weighted blur of the lifted field (lifted × (1 − env) / (1 − env), σ 16), so no cat colour sits under the rim.
+- b7 scene (= sB7):
+  - hold + L0 share one animation, so the eye holes are seamless and the eyes travel with it (hero not held).
+  - pf/pf2 `phase-eyes` · flow `flow-eyes`: fur breathes 14 px outward from the eyes (2 cycles).
+  - Light ring .24/−12 fc 2 sharpness .3 out of the eyes; glow2 0.
+  - prism surface 0 · chroma 4 · detail 1.6 · phaseFlow 6 px: an iridescent sheen radiating from the eyes, with the cats' own hue.
+  - greenCompress 0 · sat 1.08 · clamp .3. Field layer, effects and bloom are the same as sB.
+- sketch-level cats (12 fps): sB sat .500 · |Δ| 4.29 (mostly the veil pumping) → sB7 sat .560 · |Δ| 2.91.
+- b7 preview: QA PASS (warn hueJump95 13.8, staticZone .55 = the held cats + bin).
+  - Frame: sat .558 (src .546) · meanL 107.5 (src 106.4) · neon 2.8% · pumpShare .083.
+  - Field: olive .128 (src .117, under the 1.5× cap) · macroMotion .028.
+  - Cats: sat .559 (src .531) · Lstd .187 (src .181) · |Δ| 2.38 (15 fps).
+- remaining:
+  - The cats' motion is subtle (breathing, sheen, eye light), with no colour travel on them.
+  - The bin is held static.
+- preview: `out/layered/2026-10-29_r405-multi-eye-cats-b7-34a6744d/r405-multi-eye-cats-b7-preview.mp4` (scene-b7.json)
+- stills: out/manual-runs/r405-multi-eye-cats/stills/b7-contact.png
+- status: delivered-preview (b7)
+
+#### CASE-2026-10-29-r405-b8 | multi-eye-cats — "고양이 다 죽었는데 ? 고양이는 …v6… 이런느낌으로 해도돼" + "지금 배경 맘에 들어 필수적으로 기록해놔"
+
+- quote 1: **"고양이 다 죽었는데 ? 고양이는 /Users/isaac/WebstormProjects/video-art/out/layered/2026-10-29_r405-multi-eye-cats-v6-093518f3 이런느낌으로 해도돼"** on b7 → the held cats region has no language ("정적이야" class). Isaac allows v6's in-place prism on the cats.
+- quote 2 (mid-turn, about the field): **"지금 배경 맘에 들어 필수적으로 기록해놔"** → the field is frozen. Recipe recorded in §3.2 ("Night-field marble"), 00 §4 (배경 맘에 들어 row) and the memory.
+- b8 = `layers[0]` = scene-v6 L0 byte-identical (source.png · pf phase-mix-eq · pf2 phase-luma-s4 · flow-field · surface 26 · phaseScale 4.5 · sat 1.9 · glow .46/.30 · advection 56) + `layers[1]` = the sB/sB7 field layer unchanged. No hold layer. Effects = sB.
+- QA PASS (hueJump95 61.2 · olive .133, src .117 · staticZone 0 · macroMotion .052) · sat .509 (src .546) · meanL 105.2 (src 106.4) · neon .5% · pumpShare .120 · local|Δ| 7.06 (v0 6.76).
+- cats (15 fps): sat .508 · |Δ| 16.32 (v6 16.37 · b7 2.38). Field |Δ| 10.71.
+- preview: `out/layered/2026-10-29_r405-multi-eye-cats-b8-092a73bc/r405-multi-eye-cats-b8-preview.mp4` (scene-b8.json)
+- stills: out/manual-runs/r405-multi-eye-cats/stills/b8-contact.png
+- status: delivered-preview (b8)
+
+#### CASE-2026-10-29-r405-final | multi-eye-cats b8 → final + audio + lock
+
+- pick: **"ㅇㅇ 합격 풀렌더 돌리고 '/Users/isaac/Downloads/Acid Track (KiNK Remix).wav' 이거 합쳐"** → `isaac-pick.ts` on scene `35ef8a5ea5b27936` (= `scene-b8.json`), gate REJECT + override, audio `Acid Track (KiNK Remix) @0:00`.
+- audio start (R-059, measured; no start named, r381 precedent = first attack): `Acid Track (KiNK Remix).wav` (44.1 kHz stereo, 7:33.5) is at −9.6 dB from the first 10 ms window, with no leading silence → **-ss 0**.
+- final: `out/layered/2026-10-29_r405-multi-eye-cats-final-08472832/r405-multi-eye-cats-final.mp4` (1632×2912 · 30 fps · 600 f · 20 s · H.264). QA PASS · olive .129 (src .117) · staticZone 0 · macroMotion .029 · hueJump95 31.4.
+- audio: `…/r405-multi-eye-cats-final-with-acid-track-kink.mp4` (§7.3 mux: h264 600 f + aac 320k 48 kHz, 20.0 s).
+- close: `close-lock.ts --slug r405-multi-eye-cats --audio "Acid Track (KiNK Remix) @0:00" --plates "node scripts/locks/r405-build-plates.mjs" --final …`. `rebuild-closed-lock --slug r405-multi-eye-cats`: scene sha matches gate. The r404 lock was verified in the same pass.
+- status: **closed**
+
+#### CASE-2026-11-02-r406 | open-skull-third-eye — image + "이거 뽑아줘 근데 머리 속에 third eye 좀 너가 표현해줘 원본에는 없어"
+
+- source: `/Users/isaac/Downloads/monglong_detailed_portrait_featuring_a_person_pulling_their_ski_b8c0ed87-….PNG` native 1632×2912 → `sources/incoming/r406-open-skull-raw.png` sha256=`7cf0abb37f2df914…`. An engraved copper man pulls his scalp open with both hands. A cyan wireframe globe and a ray dome rise out of the skull. The face is a blue/violet galaxy, eyes closed, black starfield. dark 35.8% · sat .68 · greenRisk true · finishedVivid .33 → `figure-vivid`, golden r221.
+- third eye (Isaac asked; not in the source): painted into the still once, before prepare, by `node scripts/locks/r406-build-third-eye-source.mjs <raw> <out>` → `sources/incoming/r406-open-skull-third-eye.png` sha256=`78e46b7a70fb3948…`. The renderer stays in-place (R-038); after this step the eye is ordinary source pixels. It sits at the globe centre (820,1100), where the rays already converge. It is built from the source's own material:
+  - almond 540×214 px with a doubled lid line in the globe's wireframe cyan;
+  - sclera in the warm ray light;
+  - iris = the blue cheek nebula remapped to polar (mirrored, so no seam) with radial fibres and a cyan collarette;
+  - pupil = a window on the starfield;
+  - one catchlight.
+- hero: `halo@0.5025,0.378:110/760` (override; reason: the third eye, the rays leave the skull from there). session-grade OK, composed 7.
+- v0 golden: a full rainbow contour repaint (the body goes pink/yellow/green bands). QA PASS (hueJump95 61.7 · olive .070, src .355 · darkDwell .97) · sat .770 (src .655) · meanL 62.8 (src 65.7) · pumpShare .218 · local|Δ| 4.55. Shown as the golden.
+- plates: `node scripts/locks/r406-build-plates.mjs` →
+  - env (luma σ24 > .075–.13, closed) and glow-path (env above the skull opening, cut curved over the hand tops);
+  - figure-hold (env − glow-path + the two finger–cheek starfield gaps) and phase-figure (luma σ24 equalised over the hold);
+  - eq-phase-halo (unclamped ramp from the eye to the far corner, r404) and phase-mix-soft;
+  - field-layer (starfield V-lift **0.3 + 0.7 V**), phase-field (r405 marble + eye distance) and flow-beam.
+- not shown:
+  - v1 (r405 b8 L0 + r405 field + glow-path band): the sky goes olive/khaki (gold × half value) and the skin repaints into rainbow bands.
+  - session-grade: a halo hero needs `phase-halo` on L0, so L0 glow is 0 there (r386).
+  - v2 (r404 route: L0 rings out of the eye + figure hold with swing 40): skin swings into olive (orange + 40° = 90°).
+  - v3–v5: swing 22 · sat 1.2 · surface 18 · glow .55/.32 · hold advection 24. Copper kept, but lumSpd 13–15 (golden 22).
+  - A galaxy-only carve-out by colour came out patchy and was dropped.
+  - v6/v7: plus the r405 field with nebula palette A [.42,.30,.62] B [.34,.22,.30] C [4,6,4] D [.10,.45,.62] (no hue in 35–135°). lumSpd 20.5, but meanL +6.2 over the source with lift 0.5 + 0.5 V; v8 used lift 0.3 + 0.7 V → +2.5.
+- energy by region (local|Δ|, golden → v8): sky 1.20 → 5.24 · dome 7.26 → 6.27 · face 5.79 → 2.22 · body 6.74 → 2.98. The held figure is the deficit.
+- **v10** = v8 + hold surface 26 · swing 28 · glow .62/.36 · advection/transport 32, plus the gap fill (the finger–cheek gaps were two dark-red dots on L0).
+  - layers: L0 r404 L0 (eq-phase-halo · glow .66/.38 · prism .85 · phaseScale 2.7 · advection 32), L1 figure-hold, L2 nebula field.
+  - effects: r404 (bloom .15 · CA 0 · feedback 0 · grade off).
+  - QA PASS (hueJump95 WARN 40.7 · olive .096, src .355 · staticZone .011 · macroMotion .031) · sat .642 (src .655) · temporal std .019 · meanL 68.1 (src 65.7) · neon .6% · pumpShare .112 · period 4.0 s · local|Δ| 3.79 (golden 4.55, −17%) · face 2.51 · body 3.29.
+- **v9b** = v9 without the hold: the figure on L0. The skin turns teal-green/magenta, but energy returns: face 4.58 · body 5.46.
+  - QA PASS (hueJump95 58.9 · olive .071) · sat .608 · meanL 66.6 · pumpShare .178 · local|Δ| 4.83 · hueSpd 332°/s.
+- preview: v10 `out/layered/2026-11-02_r406-open-skull-third-eye-v10-962de787/r406-open-skull-third-eye-v10-preview.mp4` (scene-v10.json) · alt v9b `out/layered/2026-11-02_r406-open-skull-third-eye-v9b-e3e1b7e4/r406-open-skull-third-eye-v9b-preview.mp4` (scene-v9b.json) · golden `out/layered/2026-11-02_r406-open-skull-third-eye-golden-93465e6a/r406-open-skull-third-eye-golden-preview.mp4`
+- stills: out/manual-runs/r406-open-skull-third-eye/stills/{golden,v1,v2,v3,v4ab,v9-vs-v9b,v10}-contact.png · v3-eye.png · v9-t8.png
+- status: delivered-preview (v10 + v9b + golden)
+
+#### CASE-2026-11-02-r406-polish | open-skull-third-eye — "v10 좀 다듬어봐"
+
+- defects in v10 (crop sheets against the source, f30/90/150/210):
+  1. The hold's 32 px advection/transport smeared the engraving hatching and the face stars.
+  2. L0 glow crests washed the dome rays and the eye to pastel white (dome sat .444, src .459).
+  3. Skin went yellow, with teal/olive rims round the chest shadows at one swing phase.
+- **root cause of 3: `greenCompress 1` on a swing layer is not identity at rest.** The OKLCH warp (green band 100–180°) maps input 0–123° × 1.37. Copper 51° → 70° (yellow), dark brown 77° → 105°, and with +18° swing → 130° (teal). Measured on the held figure (L .30–.45 source pixels, 4 frames): v14 olive 31.7% / teal 26.1% vs source 10.1 / 19.5; with `greenCompress 0` → 13.4 / 18.8 (= source). The green that remains on the shadow edges is the source's own dark tone. **Rule: a held layer with `surfaceSwingDeg` takes `greenCompress 0`.** greenCompress only makes sense when the hue sweeps through the whole wheel (L0 prism, palette layers).
+- not shown: v11 (hold advection/transport 0 + pf2 phase-luma-s8: hatching back, dome still pastel) · v12 (L0 glow .42/.30: dome vivid but local|Δ| 3.60) · v13/v14 (swing 18 · surface 34 · sat 1.3/1.15: 3.78/3.72, rims still there) · v15/v15b (greenCompress 0, sat 1.3/swing 24 and sat 1.15/swing 18: rims gone, 3.74/3.68).
+- **v16** = v10 with:
+  - L1 (figure-hold): advection/transport 0 (flowField back to flow-field) · pf2 phase-luma-s8 · greenCompress **0** · sat 1.3 · surface 34 · swing 24 · detailBoost .45 · phaseScale 3.5 · glow .52/9/sharp .16/fc 1.2 + .48/17/.2/1.55.
+  - L0: clamp .38 · glow .42 + .36 · prism amount 1 · phaseScale 3.2.
+  - L2 field and effects unchanged.
+- v16 measured: QA PASS (hueJump95 WARN 41.2 · darkDwell WARN · olive .085, src .355) · sat .654 ± .012 · meanL 68.1 (src 65.7) · neon .9% · pumpShare .114 · period 4.0 s · local|Δ| **3.91** (v10 3.79): face 2.51 → **3.01** · body 3.29 → **3.65** · dome 6.27 → 5.86 (dome sat .444 → .522; the rays are rainbow again instead of white).
+- preview: v16 `out/layered/2026-11-02_r406-open-skull-third-eye-v16-92669f77/r406-open-skull-third-eye-v16-preview.mp4` (scene-v16.json) · previous pick v10 (above) · golden `out/layered/2026-11-02_r406-open-skull-third-eye-golden-93465e6a/r406-open-skull-third-eye-golden-preview.mp4`
+- stills: out/manual-runs/r406-open-skull-third-eye/stills/{v16-contact,v14-v16-rim}.png
+- status: **closed** — Isaac "이게 최선이야 ? 너가 스스로 최선이라도 판단되었다면 풀렌더 돌려" → v16 full (REJECT + override) · audio "Mind Opened" @0:00 (opens loud at 0:00) · final `out/layered/2026-11-02_r406-open-skull-third-eye-final-460cabbd/r406-open-skull-third-eye-final-with-mind-opened.mp4` · lock closed, rebuild-closed-lock verified
+
+#### CASE-2026-11-02-r407 | eye-skull-grid-face — image only (create)
+
+- source: `/Users/isaac/Downloads/monglong_psychedelic_vision_artwork_by_alex_grey._in_the_foregr_4910f866-….PNG` native 1632×2912 → `sources/incoming/r407-eye-skull-grid-face.png` sha256=`263cf4385eb28725…`. An anatomical red-muscle head in profile has its skull cap cut open, and a giant eyeball with a rainbow iris rises out of it, bursting light rays. Behind it is a purple face under a glyph grid. The field is gold/purple with vertically mirrored columns.
+- type: figure-vivid (vivid 68% · satMean .71 · finishedVivid .39 · busyness .029 · greenRisk false) → r221 via prepare.
+- hero: detector form@(.232,.119) (background) → `halo@0.423,0.455:300/900` (override; reason: the rainbow-iris eyeball is the light source and the rays burst from behind it). session-grade OK, composed 7.
+- slug note: first prepared as `r406-eye-skull-grid-face`, but r406 was already closed (open-skull-third-eye). Renamed to r407. The first r407 plate-builder write overwrote `scripts/locks/r406-build-plates.mjs`; it was restored byte-identical from the session file-history (12060 B, the 12:32 version).
+- v0 golden: a full rainbow contour repaint (red muscle and rainbow iris lost to pink/yellow/green bands). sat .591 ± .008 · meanL 94.5 (src 96.2) · neon .3% · pumpShare .203 · local|Δ| 6.07 · hueSpd 307°/s. Shown as the golden.
+- plates: `node scripts/locks/r407-build-plates.mjs` →
+  - phase-mix-soft/eq and phase-luma-s4/s8 (as r405);
+  - eq-phase-halo (unclamped ramp from the iris, RAMP_K 1.23);
+  - figure-hold (traced muscle-head envelope, feathered 6 px; eyeball outside) and phase-figure (luma σ24 equalised over it);
+  - eyeball-core (source × elliptic feather over the dome).
+- not shown:
+  - v1 (r405 L0 on eq-phase-halo, sat 1.6, no hold): muddy whole-frame recolour. sat .58 (src .695) · temporal std .027 · iris dull · olive patches.
+  - v2 (r406 v16 route: L0 + head hold with swing 24 · gc 0 on both): head stays red and alive, but oliveDwell .081 FAIL (src .012). L0 gc 0 let the field dwell in yellow-green, and the sclera rotated to yellow-green.
+  - v3 (+ eyeball-core as an L0 clone with r404 star-core mask; L0 gc 1): olive .060 still FAIL. The sclera is still green-washed and the iris is soft from advection.
+- **v4** = v3 + L0 sat 1.7 · clamp .5 (dull yellow-green → vivid, so not olive) + eyeball-core: advection/transport/dissolve/spectral/chroma flow 0 · prism phaseMix 0 (rings from the pupil) · colorMotionMask sat-only, floor 0, power 2 (sclera keeps its colour, iris rotates).
+  - layers: L0 source (r406 L0: eq-phase-halo · phase-mix-soft · flow-halo-counter · gc 1) · L1 eyeball-core · L2 figure-hold (r406 v16 hold: swing 24 · gc 0 · sat 1.3 · surface 34).
+  - effects: r406 (bloom .15 · CA 0 · feedback 0 · grade off).
+  - QA FAIL sourceColorLocalDrift95 .388 only (field prism, the r398/r405 class) · olive .046 PASS (limit .05) · hueJump95 54.7 · bleach .017 · drift95 .174.
+  - sat .690 ± .016 · meanL 89.7 (src 96.2) · neon .5% · pumpShare .159 · period 4.0 s · local|Δ| 5.14 (golden 6.07).
+  - head: sat .782 (src .738) · local|Δ| 4.01. eye crop: sat .521 (src .525) · sharp .89.
+- preview: v4 `out/layered/2026-11-02_r407-eye-skull-grid-face-v4-ab85fb08/r407-eye-skull-grid-face-v4-preview.mp4` (scene-v4.json) · golden `out/layered/2026-11-02_r407-eye-skull-grid-face-golden-bab077ab/r407-eye-skull-grid-face-golden-preview.mp4`
+- stills: out/manual-runs/r407-eye-skull-grid-face/stills/{golden,v1,v2,v3,v4}-contact.png
+- status: shown, waiting for Isaac.
+
+#### CASE-2026-11-03-r408 | skeleton-kiss-funnel — image, then "이거로 다시 해줘" + a second image
+
+- first image (`…kissing_in_deep_sp_7b718c31-….PNG`: x-ray lovers, a wormhole around a black hole) was replaced by Isaac mid-build ("이거로 다시 해줘"). Its v1–v3 were never shown and its work dir was dropped. Learned there:
+  - session-grade: a halo hero needs L0 sourceFlowAdvection (≥ 24 px, fieldAlign ≥ .5), so displacement cannot be zeroed on L0.
+  - L0 advection bends a wireframe, and phase-luma-s4 × prism breaks each mesh line into rainbow speckle (r400 자글자글).
+  - Fix: the mesh goes on its own L0 clone with displacement and colour smear 0.
+- source: `/Users/isaac/Downloads/monglong_surreal_illustration_of_two_figures_kissing_in_deep_sp_42d97ac3-….PNG` native 1632×2912 → `sources/incoming/r408-skeleton-kiss-funnel.png` sha256=`354430e969ba4a5a…`. Two x-ray skeletons kiss in deep space, the left one warm (red/orange/yellow) and the right one cool (blue/violet). A pink wireframe gravity well spans the frame at brow height and funnels down to the kiss point. A rainbow smoke plume rises out of it, on a black starfield.
+- type: pastel-greenrisk row by flag (greenRisk true · dark 32.7% · vivid 60% · finishedVivid .44) → r221 via prepare.
+- hero: detector pour@(.36,.276) (the plume's left edge) → `halo@0.51,0.51:40/900` (override; reason: the well funnels to the kiss point and the plume rises out of it). session-grade OK.
+- v0 golden: a full rainbow repaint (the skulls and the warm/cool split go to contour bands). sat .610 ± .011 · meanL 69.8 (src 70.1) · pumpShare .198 · local|Δ| 4.88 · hueSpd 372°/s. Shown as the golden.
+- plates: `node scripts/locks/r408-build-plates.mjs` →
+  - r405 equalised set;
+  - env (luma σ24, closed);
+  - field-layer (V-lift **0.2 + 0.8 V**: r406's 0.3 + 0.7 V put meanL +5.5 over this darker sky) + phase-field (marble + tip distance) + flow-beam;
+  - eq-phase-halo (unclamped, RAMP_K 1.135);
+  - glow-path: the magenta key min(R, B) − G (σ14, in the well band y .36–.53) + the plume above y .33 + its base between the funnel lips + a tip disc r .035 W. Without the disc, session-grade fails: "figure-hold holds the hero (alpha .76)".
+  - figure-hold = env − glow-path; phase-figure.
+- **v2** = r406 v16 layers plus L3 mesh-glow.
+  - L0: in-place prism, rings out of the tip · advection 32.
+  - L1: the skeletons held · swing 24 · gc 0.
+  - L2: the r405 night-field palette · pvf .06.
+  - L3: an L0 clone on glow-path · displacement and colour smear 0 · phaseMix 0 · glow .24/.20 (v1 .42/.36 washed the plume white: white% .56 → .15).
+  - effects: r406.
+  - QA PASS with warnings (hueJump95) · olive .023 (src .156).
+  - sat .643 ± .005 · meanL 73.2 (src 70.1) · neon .4% · pumpShare .083 · period 2.4 s · local|Δ| 3.81 (golden 4.88).
+  - skulls: sat .675 (src .626) · local|Δ| 3.83. plume: sat .700 (src .647).
+- not shown: v1 (= v2 with mesh glow .42/.36 and field lift 0.3 + 0.7 V): plume pastel-white, meanL +5.5.
+- preview: v2 `out/layered/2026-11-03_r408-skeleton-kiss-funnel-v2-5b980f00/r408-skeleton-kiss-funnel-v2-preview.mp4` (scene-v2.json) · golden `out/layered/2026-11-03_r408-skeleton-kiss-funnel-golden-a297c3db/r408-skeleton-kiss-funnel-golden-preview.mp4`
+- stills: out/manual-runs/r408-skeleton-kiss-funnel/stills/{golden,v1,v2}-contact.png
+- status: **rejected** — "장난치냐 극도로 형편없어 다시 만들어와" (golden + v2, no region named) → CASE-2026-11-03-r408-sketch1.
+
+#### CASE-2026-11-03-r408-sketch1 | skeleton-kiss-funnel — "장난치냐 극도로 형편없어 다시 만들어와"
+
+- quote: **"장난치냐 극도로 형편없어 다시 만들어와"** on v2 + golden (both previews, no region named) → axis=**NEW-LANGUAGE** (00 §4 다 구려 on a judgeable preview = wrong language set → one sketch set, half-res). No knob touched on v2.
+- read of the miss (both previews): golden = a full rainbow repaint (prism surface 26 + flow 27 turns the skulls and the warm/cool split into contour bands); v2 = the r405/r406 night-field route — the marble palette replaced the black starfield with a busy oil slick, swing 24 + hold glow turned the bones into blotchy orange/pink, the plume went pastel from glow. Both lose the picture: x-ray bones in their own colours on black space.
+- plates: `node scripts/locks/r408-build-plates.mjs` sketch section = flow-halo-rise (0.7 up + 0.3 radial out) + phase-fall (vertical ramp) · flow-halo-exchange (warm side converges on the tip, cool side diverges, plume up) · flow-halo-well (sheet + stars inward, plume up) · mesh-glow (source × magenta mesh key − tip disc) · figure-hold-full (env − plume − tip disc). Names stay in the halo families so session-grade's hero-travel regex passes (all four tiles OK; composed ≥ 5, macro L1).
+- scenes: `out/manual-runs/r408-skeleton-kiss-funnel/sketch.cjs` (from scene-golden; effects = r405 sketch block: CA 0 · feedback 0 · cameraDrift 0 · grade flat). All tiles: L0 prism **surface 0** (chroma 3, detailBoost 1.2, sat 1.15, clamp .22) + glow .3/13 : .2/−21 + warp .2 + L8 trimmed (dissolve .3/12 · spectral .35/10 · chroma .5/4 · transport .75/30 forwardBias .5) + the mesh-glow clone on top (displacement 0, light rings −9 fc 2 : 13 fc 1.3 along eq-phase-halo).
+- not shown — sketch1 v1 (same four flows): L0 surface 7 (B) and a textured hold surface 20 (D) turned the bones pastel-olive under the OKLCH clamp (B skulls sat .54 vs src .64; whole frame hueEnt 3.3, hueDom .30) — on this source any hue rotation kills the bones; and on every tile the 44 px travel + 22 px dissolve smeared the wireframe into a pink slab → mesh-glow clone. D's figure-hold (env − glow-path) cut the sheet's band out of the hold, so a smeared L0 stripe ran across both brows → figure-hold-full.
+- tiles (half-res · 12 fps · 6 s), grid `out/manual-runs/r408-skeleton-kiss-funnel/sketch-grid.mp4` (+ .txt legend), sheet `stills/sketch1-contact.png`:
+  - A `language-map: all=L1+L2 (counter rings from the kiss point, adv 48 phaseScale 6) + L4 (glow .3/13 : .55/−9 fc 2 on eq-phase-halo)`. sat .652 ± .001 · meanL 67.4 (src 70.1) · neon 1.3% · pumpShare .11 · local|Δ| 3.62 (skulls 4.62, plume 3.95). Luma rings only; bones keep their colour.
+  - B `language-map: all=L1 rise (flow-halo-rise 52 px, forwardBias .5, phase-fall × luma-s8) + L4 + L8`. sat .647 ± .002 · meanL 67.3 · neon .7% · pumpShare .14 · local|Δ| 3.41 (plume 4.08). The flames and the plume climb; the bones stream upward with them.
+  - C `language-map: all=L1 exchange (flow-halo-exchange 44 px, transport .8/34 colour .5) + L4 + L8`. sat .651 ± .002 · meanL 67.7 · neon .8% · pumpShare .12 · local|Δ| 3.39. A through-flow across the kiss; the skulls stream sideways.
+  - D `language-map: sky+sheet+plume=L1 story (flow-halo-well 44 px: inward, plume up) + L4 + L8 · skeletons=passthrough hold (figure-hold-full, surface 0, glow .12/.08, cmm floor 1) · sheet light inward (9 : −13)`. sat .631 ± .001 · meanL 67.7 · neon .3% · pumpShare .15 · local|Δ| 1.61 (skulls 1.74, plume 3.99). Bones crisp and still; only the plume, the stars and the sheet's light move.
+- renders: sa `out/layered/2026-11-03_r408-skeleton-kiss-funnel-sa-fc2fbb60` · sb `…-sb-1d4892be` · sc `…-sc-90ca5f93` · sd `…-sd-c83e2308` (earlier sa-629d3978 / sb-f59e7d37 / sc-b1127f91 / sd-4b153e07 / sd-2dc4d6d3 = sketch1 v1 and the band-smear D, not shown).
+- status: delivered-sketch (Isaac picks a tile → one 1632 `--preview` of it; a second 다 별로 → STOP and ask with one preview).
+
+#### CASE-2026-11-03-r409 | mushroom-spine-profile — image only (create)
+
+- source: `/Users/isaac/Downloads/monglong_a_surreal_anatomical_artwork_depicting_a_profile_silho_a0abb794-….PNG` native 1632×2912 → `sources/incoming/r409-mushroom-spine-profile.png` sha256=`6354b833131b4c35…`. A dark head-and-neck silhouette in profile (dark-green rim) holds a lavender mushroom, a pink/orange skull, a purple/yellow spine and an orange-dotted root net. A gold/magenta particle burst sprays out of the cap top above the crown, two side sprays cross the head at eye height, and the field is a teal → green → orange gradient of melting bands.
+- type: figure-vivid (finishedVivid .69 · vivid 43% · satMean .56 · dark 2.3% · greenRisk false) → r221 via prepare.
+- hero: detector form → `beam@0.49,0.15:40/900` (override; reason: the burst sprays out of the cap top). session-grade OK.
+- v0 golden: a full rainbow repaint. The cap is stretched into a cone, because prepare's flow-beam read the stem as a downward stream. The dark rim washes out and the field turns to oil slick. sat .510 (src .519) · meanL 98.2 (src 98.0) · pumpShare .175 · local|Δ| 5.02 · hueSpd 307°/s. QA PASS. Shown as the golden.
+- plates: `node scripts/locks/r409-build-plates.mjs` →
+  - figure-hold: the silhouette traced row by row. Each row is scanned inward from both frame edges to the first rim run (max channel σ3 < .30 for ≥ 6 px; the rim is 22,42,14, the field V ≥ .45). Edges are medianed over ±20 rows. The side-spray rows (y .335–.405) are bridged. The crown rows follow a head-top ellipse [.49, .30, .42, .115] with a crown cut at y .185–.20. Inside the two spray ellipses only the bright particles leave the hold.
+  - A flood fill of the field leaked into the head every time: the rim is not black, and the burst and sprays cover it at the crown and at eye height.
+  - phase-figure (luma σ24 equalised over the hold) · phase-beam (cap-distance ramp, equalised outside the hold).
+  - **phase-beam-luma** (0.75 ramp + 0.25 luma σ8, equalised outside the hold) · flow-beam (radial out of the cap; below y .22–.42 the field also rises).
+- **shader fact:** at `phaseMix 0` the prism's hue phase is **phaseField2** (`sourcePhasePrimary` reads `uPhaseTex2`), not phaseField. v1 kept phase-mix-soft there, and the field became an oil slick of blotches. A positive `surfaceCycles` on a distance ramp pulls the bands *into* the centre; a negative value sends them outward.
+- not shown:
+  - v1 (L0 surface 14 · phaseFlow 12 · sat 1.3, plus the r406 v16 hold): the figure is kept, but the field is an oil slick and the burst is pastel. local|Δ| 3.82 · pumpShare .149.
+  - v2 (pf2 phase-beam-luma · surface −14 · detailBoost .6 · sat 1.45): the field becomes wide melting bands. Almost identical to v3.
+- **v3** = v2 + L0 greenCompress 1.
+  - layers: L0 source (phase-beam / phase-beam-luma / flow-beam · advection 40 · prism surface −14, flow 12, phaseScale 3 · glow .55/9 : .32/14 · warp .2 · L8 as prepare) · L1 figure-hold (r406 v16 hold: swing 24 · gc 0 · sat 1.3 · surface 34).
+  - effects: r406 (bloom .15 · CA 0 · feedback 0 · grade flat · cameraDrift .01).
+  - `language-map: burst+sprays+field=L1+L3+L4+L8+L10 · figure=L3 swing (held) · frame=L6` · composed 5 (macro L1 + L6).
+  - QA PASS w/ WARN hueJump95 30.0 (≤ 29.2) · olive .094 (src .101) · localDrift95 .261 · macroMotion .034.
+  - sat .516 ± .014 (src .519) · meanL 94.6 (src 98.0) · neon .4% · pumpShare .136 · period 4.3 s · local|Δ| 3.92 (golden 5.02).
+  - The burst rings travel outward (subsec 6.00/6.15/6.30). Its gold cycles through mint and pink.
+- preview: v3 `out/layered/2026-11-03_r409-mushroom-spine-profile-v3-1d94ea03/r409-mushroom-spine-profile-v3-preview.mp4` (scene-v3.json, built by `out/manual-runs/r409-mushroom-spine-profile/scene-build.cjs v3`) · golden `out/layered/2026-11-03_r409-mushroom-spine-profile-golden-7b676e1c/r409-mushroom-spine-profile-golden-preview.mp4`
+- stills: out/manual-runs/r409-mushroom-spine-profile/stills/{golden,v1,v2,v3}-contact.png · v2-subsec.png · v3-subsec.png
+- status: **rejected** — "너가 다시 작업해 맘에 안들어서 그래 내가 맘에 들ㅇ게 뽑아바" (v3 + golden) → CASE-2026-11-03-r409-sketch1.
+
+#### CASE-2026-11-03-r409-sketch1 | mushroom-spine-profile — "너가 다시 작업해 맘에 안들어서 그래 내가 맘에 들ㅇ게 뽑아바"
+
+- quote: Isaac re-sent the image with no words. Asked whether to resume r409 or start over, he answered **"너가 다시 작업해 맘에 안들어서 그래 내가 맘에 들ㅇ게 뽑아바"** → v3 + golden missed, no region named → axis=**NEW-LANGUAGE** (00 §4 다 별로 on a judgeable preview → one sketch set). v3's language (field hue rings + swing-held figure) and the golden's (rainbow repaint) are not reused.
+- plates: `node scripts/locks/r409-build-plates.mjs` sketch section = field-layer (source outside env minus the burst/spray particles) · phase-field (cap distance + fbm marble, eq over the field) · flow-beam-counter (110 px bands, built, unused) · flow-beam-drip (burst out of the cap, field melts down with a sway).
+- scenes: `out/manual-runs/r409-mushroom-spine-profile/sketch.cjs`. All tiles: no swing · L0 surface 0 (field and burst keep their hues) · adv 48 on flow-beam · transport .75/30 · glow .3/13 : .2/−21 · warp .2 · bloom .2 · CA / feedback / cameraDrift 0.
+- not shown (sketch1 v1 / v2):
+  - L0 dissolve .35 · spectral .4 · chroma .5 + forwardBias .55 left the burst's particles as mush (burst-crop sharpness .37; golden preview .64). Turning L8 smear off did nothing (.37). **forwardBias .55 → .1** fixed it (.52–.60). On a particle burst, forward bias streaks the dots.
+  - B with the r405 night palette as-is (pA .37, pvf .3) read as olive mud over this bright field (meanL 81.7 vs src 98). Fix: pvf .6 · psf .75 · gc .6 · pA .55.
+- tiles (half-res · 12 fps · 6 s), grid `out/manual-runs/r409-mushroom-spine-profile/sketch-grid.mp4` (+ .txt), sheet `stills/sketch1-contact.png`:
+  - A `language-map: figure=L5 r383 detail bands (hold, prism s20 on luma-s4, phaseMix 1, chroma 7, sat 1.3) · burst+field=L1 travel, source hue`. sat .551 · meanL 92.8 (src 98) · neon 1.4% · pumpShare .14 · local|Δ| 4.99 (figure 4.90) · burst sharp .55.
+  - B `language-map: field=L9 r398 mixed palette (paletteC 4/6/4) on marble + cap distance, brightened · figure=hold, soft shimmer (s6 luma-s8) · burst=L1 on L0`. sat .445 · meanL 91.4 · neon 0 · pumpShare .09 · local|Δ| 7.09 (burst 10.7) · burst sharp .60.
+  - C `language-map: burst+field=L1 + L4 one luma band out of the cap every 4 s (.7 / fc 2 / −5) · figure=hold + a light band on phase-vertical (.5/7)`. sat .615 · meanL 92.8 · neon 1.7% · pumpShare .16 · local|Δ| 3.62.
+  - D `language-map: field=L1 drip (flow-beam-drip 56 px, dissolve .4/20 edgePreserve .8) · burst sprays out · figure=hold, still`. sat .617 · meanL 93.5 · neon 1.5% · pumpShare .19 · local|Δ| 3.38 (figure 2.14).
+- status: delivered-sketch (Isaac picks a tile → one 1632 `--preview`; a second 다 별로 → STOP and ask).
+
+#### CASE-2026-11-03-r409-p | mushroom-spine-profile — "골든 좀 다듬어봐"
+
+- quote → axis: Isaac picked the golden over v3. Polish = defects only. The golden language (full rainbow repaint) and its energy are kept.
+- mid-pass: a second session was building r409-sketch1 in the same work dir. The shared `scene.json` made the first p1 render pick up a sketch scene, so `…-p1-07514dd2` is invalid. Isaac stopped the other session. Every render since has been checked with `cmp` of `<render>/scene.json` against `scene-<v>.json`.
+- golden defects:
+  1. The cap is stretched into a cone. prepare's flow-beam read the stem as a downward stream, and L0's 40 px advection pulled the cap along it.
+  2. prepare's oval hold held the burst (the hero).
+  3. There is a horizontal seam in the field at prepare's beam-plate edge.
+  4. 자글자글: HF 11.8 (src 9.0).
+- **p1** = the golden's own two layers on the r409 plates: radial flow-beam out of the cap, and the silhouette figure-hold in place of the oval. The cap sits on the hold with zero displacement, and the burst travels on L0. Plus the r400 p6 polish: phaseField2 soft σ8 plates · spectral .3/6 px · chroma 3 px · micro 4 px · CA 0 · feedback .08 · bloom .22 · gc 1 on both layers.
+  - local|Δ| 6.09 (golden 5.02) · HF 10.2 · olive .070 · pumpShare .265 · QA PASS. The cap still read as a hollow tent: the hold's contour bands cut its smooth surface into lines.
+- not shown: p2/p3 (hold phaseField2 = soft plate equalised over the silhouette, for pump). The flat areas stretched to the full phase range, and the hold boiled grey even after a σ8 blur (sat .40 vs .46). Reverted.
+- **p4** = p1 + a `mushroom-core` layer (zIndex 2). It is source × the lavender key: V > .5, B ≥ R, B − G > 30, sat < .62, inside the mushroom column.
+  - Its knobs: the golden hold animation · prism phase = phase-beam ×10, surface 14, phaseFlow 0, detail .5 · clamp .3 · sat 1.15. Rings run from the cap top down the mushroom.
+  - measured: local|Δ| 6.03 · macroMotion .049 · sat .589 (src .519) ± .007 · meanL 93.8 (src 98.0) · neon .1% · olive .071 (src .101) · hueJump95 65.6 ≤ 75.0 · seam 1.09 · QA PASS · pumpShare .256 (golden .175; above the 0.2 audit line, kept because the equalised fix greys the figure).
+- plates: `node scripts/locks/r409-build-plates.mjs` (golden-polish section: mushroom-core, phase-luma-hybrid-soft/-eq) · scenes: `scene-build.cjs p1|p4`.
+- preview: p4 `out/layered/2026-11-03_r409-mushroom-spine-profile-p4-bab49975/r409-mushroom-spine-profile-p4-preview.mp4` (scene-p4.json) · golden (above).
+- stills: out/manual-runs/r409-mushroom-spine-profile/stills/{golden,p1,p4}-contact.png · cap-compare.png · cap-compare-p2.png
+- status: shown, waiting for Isaac.
+
+#### CASE-2026-11-03-r409-p5 | mushroom-spine-profile — "더 다듬어 봐" (on p4)
+
+- quote → axis: polish again = defects only, energy held (local|Δ| measured before/after). The open defect is p4's pump (pumpShare .256 > .2).
+- diagnosis (per region: figure = silhouette α > .5, burst = y < .19, field = rest; luma std of the region mean over 2.7 s): figure std golden 5.6 → p1 10.7 → p4 10.4; burst/field unchanged. The mushroom layer is not the cause (p1 has it without the layer). Single-axis diagnostics on p4: L1 glowWave off → figure std 1.5 · L1 gc .4 → 10.4 · feedback .18 → 10.6. **The pump is the hold's glowWave.**
+- cause: the golden's oval hold sat at α .12 over the figure, so the figure was L0. The silhouette holds it at α 1, and the glow phase is broad over that region. Coherence R = |mean e^{2πikφ}| over the figure: flowField k1.35 = .65 (glow1), phaseField2 k1.85 = .46 (glow2). The whole figure flashed at once. ★ A full-α hold puts the hold's glowWave across the whole region; check its phase coherence before hold α goes up.
+- **p5** = p4 + glow field cycles: glowWave 1.35 → 2 (schema max; R .08) and glowWave2 1.85 → 3.7 (≤ 4; R .02). Speeds are unchanged, so each pixel pulses at the same rate.
+  - measured: pumpShare .077 (golden .175) · figure std 1.7, |Δ| 7.50 (p4 7.62) · local|Δ| 5.99 (p4 6.03) · macroMotion .044 · sat .588 ± .006 · meanL 93.8 · neon .1% · olive .071 · hueJump95 65.5 ≤ 75.0 · seam 1.11 · QA PASS.
+- preview: `out/layered/2026-11-03_r409-mushroom-spine-profile-p5-110db8b8/r409-mushroom-spine-profile-p5-preview.mp4` (scene-p5.json, cmp-verified) · stills/p5-contact.png
+- status: shown, waiting for Isaac.
+
+#### CASE-2026-11-03-r409-p6 | mushroom-spine-profile — "여기서 백그라운드에 r405 마블 배경 살짝만 넣어봐" (on p5)
+
+- **p6** = p5 + the r405 `field-palette` layer, copied verbatim from `recipes/locks/r405-multi-eye-cats.json` (night-field marble, §3.2), at zIndex 1 under the hold and the mushroom.
+  - It runs on the r409 sketch plates: field-layer is outside the silhouette minus the burst; phase-field is cap distance plus warped fbm marble, equalised over the field. The flow is the r409 radial flow-beam.
+  - "살짝만" = opacity .35. p5's rainbow field still shows through, with marble veins on top.
+- measured: pumpShare .080 · local|Δ| 5.71 (p5 5.99) · sat .562 · meanL 89.0 (p5 93.8, src 98.0) · neon 0% · olive .085 (src .101) · hueJump95 65.7 ≤ 74.3 · seam 1.10 · QA PASS.
+- preview: `out/layered/2026-11-03_r409-mushroom-spine-profile-p6-355c8380/r409-mushroom-spine-profile-p6-preview.mp4` (scene-p6.json, cmp-verified) · stills/p6-contact.png
+- status: shown, waiting for Isaac.
+
+#### CASE-2026-11-03-r409-p10 | mushroom-spine-profile — "ㅇㅇ 이 방향 맞아 여기서 좀만 더 다듬어봐" (on p6)
+
+- quote → axis: p6 (r405 marble at normal .35) is the direction. Polish = defects only.
+- p6 defects, measured by region against p5:
+  - The marbled field greyed and darkened: L 119.7 → 104.1, S .638 → .561 (src .708), |Δ| 7.34 → 6.20.
+  - The mushroom mask is broken: flecks off the cap and under the gills, and the stem cut in two at y .33–.42.
+- not shown — three tries at the field grey, all failed; stopped by the escalation rule:
+  - p7, palette value/sat floors .12/.6 → .3/.8: field L 105.0, S .564. No effect: the palette sits above the floors.
+  - p8, field layer blend `screen`: field L 130.9, |Δ| 7.50. It erased the marble veins (crop vs p6). Dropped.
+  - p9, field saturationBoost 1.6 → 2.4: byte-identical numbers to p6. ★ With surfaceCycles 0 the palette path never reads saturationBoost.
+  - Mechanism: a normal blend at .35 averages two unrelated hues (L0 rainbow × the marble palette), so their chroma cancels. The levers left are the palette itself (A brightness / B amplitude) or opacity, and Isaac named this background as liked, so they wait for him.
+- **p10** = p6 scene (byte-equal) + the mushroom-core plate rebuilt (`r409-build-plates.mjs`):
+  - Only pixels connected to the cap or the stem seeds are kept.
+  - A feathered stem strip (x .507 ± .018, y .27–.43) bridges the shadow line under the ring (y .345, V .31). No colour key holds there.
+  - The cap's right-rim drips are connected to the cap and stay.
+- measured: identical to p6 within noise · pumpShare .080 · local|Δ| 5.71 · figure |Δ| 7.51 · sat .562 · meanL 89.0 · olive .085 · hueJump95 66 ≤ 74.5 · seam 1.11 · QA PASS.
+- scene-build: variant order is now numeric (`pn`); "p10" sorted below "p2" as a string. p4–p9 rebuild byte-equal.
+- preview: `out/layered/2026-11-03_r409-mushroom-spine-profile-p10-c0f1d311/r409-mushroom-spine-profile-p10-preview.mp4` · stills/p10-contact.png
+- status: shown, waiting for Isaac.
+
+#### CASE-2026-11-03-r409-p11 | mushroom-spine-profile — "버섯이 좀 더 강조되어야돼 다른 톤으로" (on p10)
+
+- quote → axis: the mushroom runs the same full-wheel rainbow as the figure and the field, so it does not separate. It needs a tone of its own; the rest stays p10. Only mushroom-core changes.
+- **p11** = in-place prism `surfaceSwingDeg` 40 around its own lavender (blue ↔ violet ↔ magenta, never green or white) · sat 1.15 → 1.6. The mushroom reads lavender/pink but stays close to the surround.
+- **p12** = r399 v8's held-figure palette on the mushroom (violet / magenta / rose; A [.82,.34,.8] B [.18,.12,.16] C [1,2,1] D [0,.25,.5] · colorCycle 7 · vf .1 / sf .45) on the cap-top rings (phase-beam) · prism surface 0. The mushroom separates as one magenta/violet body.
+- measured (whole frame, both ≈ p10): p11 local|Δ| 5.70 · pumpShare .080 · neon 0% · QA PASS · p12 local|Δ| 5.69 · pumpShare .080 · neon 0% · QA PASS.
+- preview: side by side `out/manual-runs/r409-mushroom-spine-profile/r409-p11-vs-p12.mp4` (left p11, right p12) · singles `…-p11-221ab153/…-p11-preview.mp4`, `…-p12-035769c8/…-p12-preview.mp4`
+- status: shown, waiting for Isaac.
+
+#### CASE-2026-11-03-r409-p13 | mushroom-spine-profile — "하나도 강조 안되고 버섯만 너무 정적인데 ?" + "버섯 레이어 제대로 분리해 주변이랑 안섞이게"
+
+- p11/p12 measured against the mushroom's surround (a σ 14 ring around the mask): p12 L 89.6 vs 90.0, rgb|Δ| 9.7 vs 18.8; p10 L 124 vs 90, |Δ| 14.2 vs 18.9; golden L 119 vs 93, |Δ| 19.9 vs 16.1. ★ A tone of its own reads as "emphasis" only when the part is also brighter and busier than its surround. p12's slow palette (colorCycle 7) on a smooth plate measured half the surround's motion.
+- not shown: p13 = p11 tone (swing ±40°, sat 1.6) + prism at L0 tempo (surface 26, phaseFlow 27 px / 5) + one band out of the cap top (glowWave .7 / fc 2 / −5 on phase-beam). Mushroom |Δ| 12.9 vs 18.9, L 107.5.
+- separation: the mushroom key had left out the gills (the hold's rainbow showed through them), and its σ 10 + 6 feather mixed the mushroom into the surround. mushroom-core is now a solid body (`r409-build-plates.mjs`):
+  - each cap column (x .235–.705, below the right shoulder .60/.20 → .70/.285) is filled from the connected key's top down to the traced gill edge (.25/.295 · .49/.327 · .70/.305);
+  - plus the stem strip and the keyed lower stem;
+  - σ 1.5 edge.
+- **p14** = p13 + the solid plate + swing ±60° + glowWave2 .36 → .6.
+  - Clean edge, gills kept, the cap travels pink → blue → violet.
+  - Measured: mushroom |Δ| 15.9 vs surround 20.6, L 93.2 vs 95.4 (gills now inside the mask) · whole frame local|Δ| 5.84 · pumpShare .076 · QA PASS.
+  - The motion target (mushroom ≥ surround) is still missed: two misses (p13, p14), so stopped by the escalation rule.
+  - A pendulum caps the hue travel by design. What is left is luminance: glowWave 1.0 (schema max) + valueLift, or a full-wheel prism offset from the surround.
+- preview: `out/layered/2026-11-03_r409-mushroom-spine-profile-p14-642ab50c/r409-mushroom-spine-profile-p14-preview.mp4`
+- status: shown, waiting for Isaac.
+
+#### CASE-2026-11-03-r409-p16 | mushroom-spine-profile — "버섯 머리, 버섯 줄기. 레이어 분리 제대로 안됐잖아 직접 확인해봐"
+
+- checked at full resolution against the source:
+  1. The cap's top was cut flat. The burst tints the dome orange (B < R), so the lavender key stopped below it.
+  2. A ghost cap ringed the real one. The layers under the mushroom still carried it: L0's 40 px advection out of the cap dragged its pixels into the burst, and the hold's phase / glow plates (built off source luma) redrew its outline as contours around it.
+  3. The skirt was outside the mask.
+  4. The key caught only the lit right half of the lower stem (source edges .474 / .522–.536).
+- ★ Separating a part = trace it off the source, not key it. Its colour varies (shadow, tint from neighbours), so a key leaks or misses. And the layers under it must stop knowing it.
+- **p16** (scene = p15):
+  - mushroom-core is a traced solid body, all in `r409-build-plates.mjs`, edge σ 1.5:
+    - DOME outline (12 points) down to the gill edge;
+    - SKIRT polygon;
+    - STEM polygon from luma edges row by row, gills to the mycelium at y .77.
+  - L0 and the hold run on `-under` plates: source-under, figure-hold-under, phase-mix-under-soft, phase-luma-hybrid-under-soft, phase-edge-under, flow-field-under. The mushroom (dilated ~10 px) is filled from its surround by a mask-weighted blur (σ 40, then 120).
+  - L0's phaseField (phase-beam) and flowField (flow-beam) are unchanged (session-grade).
+- measured: mushroom L 97.7 vs surround 90.9 · rgb|Δ| 16.4 vs 20.9 · whole frame local|Δ| 5.88 · pumpShare .075 · neon 0% · olive .085 · hueJump95 65.1 ≤ 73.8 · seam 1.11 · QA PASS.
+- preview: `out/layered/2026-11-03_r409-mushroom-spine-profile-p16-0bb76210/r409-mushroom-spine-profile-p16-preview.mp4`
+- status: shown, waiting for Isaac (mushroom motion vs surround still open: A brightness / B full wheel / C mixed).
+
+#### CASE-2026-11-03-r409-p20 | mushroom-spine-profile — "너가 알아서 자율판단해서 끝까지 다듬어" (on p16)
+
+- target, set autonomously: the mushroom keeps a tone of its own and is brighter and busier than its surround (σ 14 ring around the traced mask). p16's separation and QA PASS are kept.
+- rounds, mushroom vs surround, rgb |Δ| at 15 fps:
+
+  | round | change | mushroom \|Δ\| | surround | note |
+  |---|---|---|---|---|
+  | p16 | — | 16.4 | 20.9 | |
+  | p17 | swing ±75° · tempo 26 → 40 · band 1 | 23.4 | | pink/blue/coral sit as close to the neon surround |
+  | p18 | sat 1.6 → 1.0 (the source's pale pearl) | 19.0 | | S .50 vs .64, L 99.8 vs 91.0 |
+  | p19 | shimmer bands .6 → .9 | 20.5 | | |
+  | **p20** | tempo 40 → 48 · shimmer 1 | **22.8** | **20.9** | |
+
+  ★ Tone through chroma (a pastel pearl against a saturated surround), motion through light and tempo. Raising chroma for emphasis pulled the mushroom back into the surround's rainbow.
+- **p20** measured: mushroom L 99.4 vs 91.0 · S .50 vs .64 · whole frame local|Δ| 6.20 (p16 5.88) · pumpShare .075 · hueSpd 391 °/s · neon 0% · olive .085 · hueJump95 69.4 ≤ 78.3 · seam 1.10 · QA PASS · session-grade ok.
+- left as is: the marbled field's grey (Isaac named the direction; its levers retune the liked palette) · the figure's fine rainbow (golden language).
+- preview: `out/layered/2026-11-03_r409-mushroom-spine-profile-p20-90595256/r409-mushroom-spine-profile-p20-preview.mp4` · stills/p20-contact.png
+- status: shown, waiting for Isaac (full render / audio only on his words).
+
+#### CASE-2026-11-03-r409-p25 | mushroom-spine-profile — "버섯 머리쪽 … 검은색 경계 영역이 넓게 보이고있어 직접 프레임 캡쳐해서 확인해봐" · "버섯만 아예 다른 질감, 패턴으로 강조해봐" · "버섯 텍스쳐 최악이야 내가 만족했던 텍스쳐들 써" (on p20)
+
+- black border, frame-captured, two causes:
+  1. p21: the `-under` fill was the mushroom dilated ~10–15 px (σ 6), a flat band outside its edge → fill = the mushroom's own alpha. Not enough on its own.
+  2. **p22**: the DOME polygon sat 20–28 px outside the cap on the shoulders and up to ~40 px below the rim, so the mushroom layer carried a ribbon of dark bokeh. The cap is in focus and the bokeh is not: outline = where the source's fine detail stops (wall = 6|L − L σ1.5| σ 3 > 22/255 or the polygon eroded ~30 px; flood the outside in; pull back σ 4 > .78; above y .205 kept inside the polygon, the burst is as sharp as the cap). Stem and skirt keep their polygons (the spine and roots beside them are sharp too). Captured: the ribbon is gone.
+- ★ An in-focus subject on bokeh: trace its outline by where detail stops (local |L − blur| energy), not by colour or hand polygon.
+- texture rounds (mushroom only, every other layer byte-equal):
+
+  | round | mushroom language | mushroom L / S / \|Δ\| | note |
+  |---|---|---|---|
+  | p22 | p20 pearl prism swing (mask fix only) | 103.3 / .495 / 23.0 | surround 90.3 / .632 / 20.9 |
+  | p23 | palette contour echoes on its own inside distance (pearl bands) | 121.2 / .419 / 14.7 | **KILLED** "버섯 텍스쳐 최악이야" — banded outline echoes + dark glow troughs at the rim |
+  | p24 | r383 v10d texture verbatim (prism s20 c7 ps3 r3, phaseMix 1 on luma σ 4, glow .35@17/.22@29, clamp .22, sat 1.8) | 109.3 / .599 / 14.7 | the smooth cap flips as one block |
+  | **p25** | p24 on luma σ 4 equalised over the mushroom (`phase-mush-luma-s4-eq`) | **109.2 / .576 / 15.0** | the cap's shading bands split it |
+
+- §5 row: palette contour echoes (inside-distance bands) on a subject — killed (Isaac "최악").
+- **p25** measured: whole frame local|Δ| 5.57 (p20 6.20) · pumpShare .076 · neon 0% · hueEnt 3.42 · hueDom .18 · olive .084 · hueJump95 66.0 ≤ 74.6 · seam 1.09 · QA PASS · session-grade ok. The mushroom moves less than its surround (|Δ| 15.0 vs 20.6): r383's own tempo.
+- preview: `out/layered/2026-11-03_r409-mushroom-spine-profile-p25-5415b7a5/r409-mushroom-spine-profile-p25-preview.mp4`
+- status: shown, with one question (which approved texture; two mushroom-texture misses in a row → STOP and ask, `00` §4).
+- Isaac "b,c도 내가 느낌만 볼수있게 빠르게 뽑아줘": sketch grid (816 · 12 fps · 6 s) `out/manual-runs/r409-mushroom-spine-profile/sketch-grid-mushroom-abc.mp4`. Mushroom layer only; every other layer is byte-equal to p25.
+  - A = p25 (r383)
+  - B = p26: r385 figure-hold layers[2] verbatim, s12 ps1.2 on phase-edge / phase-luminance, sat 1.4
+  - C = p27: r405 L0 verbatim, s26 c3 ps4.5 flow 14, sat 1.9, source advection off on the masked layer
+  - status: waiting for Isaac's pick.
+
+#### CASE-2026-11-03-r409-p28 | mushroom-spine-profile — "가운데가 좋아 근데 컬러만 좀 다르게 해줘 너무 주변이랑 비슷해서 눈에 잘 안띄어 그리고 좀 더 빨라도돼 순환이" (on the A/B/C grid)
+
+- pick: B, the r385 xray-mushroom hold texture.
+- cause: B's mushroom took the same hues as its surround. Its 30° hue histogram sat within ±3 % of the surround in every bin, so it read as more of the same rainbow.
+- p28 = p26 plus:
+  - a ±50° pendulum (`surfaceSwingDeg`) around its own lavender: blue ↔ violet ↔ magenta, one colour family;
+  - sat 1.4 → 1.8;
+  - surfaceCycles 12 → 24.
+  - Every other layer is byte-equal.
+- ★ "주변이랑 비슷해" against an all-hue surround: there is no free hue. Separate it as one colour family that moves together (a pendulum), not as a different wheel.
+- measured: whole frame hueEnt 3.43 · hueDom .18 · neon 0.1% · olive .084 · hueJump95 64.7 ≤ 73.1 · seam 1.11 · QA PASS.
+- preview: `out/layered/2026-11-03_r409-mushroom-spine-profile-p28-ccf85498/r409-mushroom-spine-profile-p28-preview.mp4`
+- status: shown, waiting for Isaac.
+
+#### CASE-2026-11-03-r409-p29 | mushroom-spine-profile — "좀 붉은 느낌이었으면 좋겠어 버섯이" (on p28)
+
+- p28's pendulum swings around the source hue, so there was no lever to move it into another family.
+- New optional prism key `sourcePrism.surfaceSwingCenterDeg`, −180–180, default 0. It changes nothing in existing scenes or locks.
+  - The swing runs around source hue + centre.
+  - Wired through the schema, the renderer uniform and `layer.frag`, with tests.
+- p29 = p28 with:
+  - centre +77°: the mushroom's mean OKLCH hue −52° goes to ~25°, red;
+  - swing ±50 → ±35, so it covers pink-red ↔ red-orange (338°–60°) and never reaches the olive arc.
+- What it does: the cap and stem cycle coral ↔ red ↔ hot pink, and the gills stay their own dark teal. Every other layer is byte-equal.
+- measured: whole frame hueEnt 3.44 · hueDom .10 · neon 0% · olive .087 · hueJump95 65.0 ≤ 71.8 · seam 1.11 · QA PASS.
+- preview: `out/layered/2026-11-03_r409-mushroom-spine-profile-p29-8efbb1af/r409-mushroom-spine-profile-p29-preview.mp4`
+- status: shown, waiting for Isaac.
+
+#### CASE-2026-11-03-r409-p30/p31 | mushroom-spine-profile — "더 붉은 느낌이어도 돼" (on p29)
+
+- p30 = swing ±35 → ±20, centre +77 → +80, saturationBoost 1.8 → 2.4. On frames it was barely redder, and the cap-mask OKLCH bins agreed: red 0–60° went from 33% to 32% and C from .134 to .146.
+- Cause: the r385 figure-hold clamp `sourceColorClamp.maxDrift .3` pulls the rotated, boosted colour back toward the pale-purple source. Raising saturation behind that clamp is a no-op (see the param-sensitivity rule).
+- p31 = p30 + `maxDrift .3 → .5` (mushroom-core only). The cap reads salmon → scarlet/red-orange with a hot-pink rim. Bins: red 0–60° 36%, C .153. The 240–270° bin (12%) is the navy gills, not the clamp.
+- p31 QA: PASS · olive .0897 · seam 1.110 · hueJump95 64.4 ≤ 70.4. Taste: hueEnt 3.43 · hueDom .07 · neon 0.6% · sat .467±.006.
+- Open: the cap apex under the burst still turns yellow-green, because the source's orange apex is rotated by +80.
+- Rule: when a held figure's colour will not move, check `sourceColorClamp.maxDrift` before turning saturation or hue further.
+
+#### CASE-2026-11-03-r409-p32–p36 | mushroom-spine-profile — "버섯만 혼자 확 튀는 붉은 계통으로 혼자만의 템포로 숨쉬는듯한 느낌을 원해" → "스티커처럼 붙어있는거 같아 최대한 다듬어줘" + "텍스쳐도 좀 바꿔도돼" → "다 메끄럽게 다듬어 아직도 스티커같애. 그리고 버섯만 너무 정적이야 … 더 속도감"
+
+All changes are on the mushroom-core layer only.
+
+**Red family**
+- A rotation keeps the source's hue spread: the purple body went red, but the orange apex went green.
+- New optional `sourcePrism.surfaceHueAnchorDeg` / `surfaceHuePull`, default 0. After the swing, each hue is pulled toward one absolute OKLCH hue (anchor ± swing).
+- p32 combined pull .75 with centre +80, which gave hard yellow blotches. The centre had carried the source greens to ~208°, opposite the anchor, so the pull split both ways.
+- p33 fix: centre 0 · anchor 20 · pull .85. The mushroom is 99% in 330–60°.
+- Rule: use pull *instead of* centre, and check that the source has no hue near anchor + 180°.
+
+**Breath**
+- glowWave: 5 per loop = one 4 s swell, sharpness 0. Mushroom L ranges .49 ↔ .60, autocorrelation period 4.0 s.
+- p34: phaseField `phase-mush-depth` (rim 0 → core 1), fc .5, so the swell starts at the core and spreads outward.
+
+**Sticker (p34/p35)**
+- Texture: the hue swing rides the mushroom's own fibres (phaseField2 `phase-mush-luma-s4-eq`, ps 3). This replaces r385's edge plate, which made the blobby apex patches.
+- Rim: file `mushroom-core-soft`, with colour fading in over the outer 8 px *inside* the silhouette.
+- p34's 24 px fade showed a teal halo. The under holds carry the mushroom *inpainted* (a smeared lavender fill), so an inward fade wider than a few px exposes the inpaint.
+
+**Speed (p36)**
+- p32 slowed the hue to the breath (5 per loop) and dropped the shimmer. Against the field's 26/27 the mushroom read frozen, i.e. pasted on: Isaac's "sticker" and "정적" were the same defect.
+- Hue now runs at 32 per loop, with a fibre shimmer (glowWave2 .2 @ 30, fc 1.85) and the breath under it.
+- Mushroom |ΔRGB| per frame: p31 6.61 · p35 3.23 · p36 9.26 (field 17.9).
+
+**p36 QA**
+- PASS · olive .0816 · seam 1.109 · hueJump95 64.3 ≤ 70.2. Taste: neon 0.2% · white 0 · sat .464±.006.
+
+**Rule**
+- Breathing is a slow swell layered *under* fast inner motion, never a replacement for it. A hero slower than its field reads as a sticker.
+
+#### CASE-2026-11-03-r409-p37 | mushroom-spine-profile — "버섯 레이어의 경계들 좀 다듬어줘 지금 너무 경계들이 뚜렷해서 버섯만 이질적이야" (on p36)
+
+- Change: the mushroom edge is blended wide without exposing the inpaint.
+  - The hold plate is now `figure-hold-under-rim`: the true source over the mushroom's outer 48 px, eased into the inpaint by 72 px.
+  - The mushroom-core file is now `mushroom-core-blend`: colour fades in over the outer 40 px inside the silhouette, smoothstep^1.5.
+  - The hold is in place (env ≈ 1 over the mushroom, no pixel displacement), so the real rim cannot ghost. `source-under` stays inpainted.
+  - Plates: `r409-build-plates.mjs`. The old plates are byte-identical.
+- Builder trap: the `pn >= 15` block sets `hold.file` *after* the mushroom blocks, so a hold file swap must go inside it. The first p37 render missed this, and only the cmp/diff caught it.
+- Result: red crosses into the hold's in-place colouring of the real rim, teal/blue like the surround, over ~10 preview px. The die-cut is gone from the cap, gills and stem.
+- Mushroom |ΔRGB| per frame: 13.4 (p36 9.26, field 17.9), because the rim now also carries the hold's motion.
+- QA: PASS · olive .0828 · seam 1.108 · hueJump95 66.0 ≤ 73.1. Taste: neon 0.2% · white 0.
+- Open: the rim colour comes from the hold's inpainted (smooth) phase plates, so it reads as one teal band rather than the field's varied colours.
+
+#### CASE-2026-11-03-r409-final | mushroom-spine-profile — "이제 최종 프로덕션 레디 리뷰해줘 최종적으로 다듬어줘 완결지어" + "'…/Altruism - Limbic Resonance.wav' 이거 2분 40초~41초 사이에 사운드 비는 구간부터 넣어줘"
+
+- Review: three full frames of p37 (t 0 / 6.6 / 13.3). No new defect. Seam 1.108, so no further polish.
+- Pick: `isaac-pick.ts`, permit "최종", with audio. The full render reproduces p37's scene byte for byte (`cmp`).
+- Final: 1632×2912 · 600 frames · 30 fps · h264. QA PASS, with the macroMotion warning that the preview also has.
+- Audio gap, measured by RMS:
+  - −21 dB until 160.58 s, then −30 dB from **160.59** to ~161.55. The build-up follows, and the drop lands at 162.2 s, 1.6 s into the video.
+  - Mux: `-ss 160.59` · aac 320k · `-shortest`.
+- Close: `close-lock.ts --plates "node scripts/locks/r409-build-plates.mjs"`. `rebuild-closed-lock` reports the scene sha matches the gate.
