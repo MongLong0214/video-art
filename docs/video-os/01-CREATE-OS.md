@@ -4283,3 +4283,8 @@ All changes are on the mushroom-core layer only.
   - `plateSha256` comes from the final's export dir (`export-layered` copies `layers/` next to the MP4). For r404, r405, r406 and r409, that dir matched the work dir 8/8, 7/7, 11/11 and 15/15.
   - r398 and r399 have no final on this machine, so they get the presence check only.
   - `close-lock` now records the shas automatically (with `--final`).
+- Render drift found by the same clone. r404 and r406 previews came out at 65.9 dB and 78.9 dB, not inf. In r404, 265 of 300 frames matched; the rest had isolated pixels off by up to 35 levels.
+  - Cause: the r409 swing-centre term `+ radians(centre)`. With centre 0 it adds nothing, but it changes float rounding (a fused multiply-add), and that flips pixels at branch edges.
+  - Fix: `layer.frag` applies the term only when a centre or a hue pull is set.
+  - Fresh renders against the approved picks: r404 p25, r405 b8, r406 v16 and r409 p37b all PSNR inf.
+  - Rule: a new optional shader key must leave the old arithmetic untouched when the key is unset. Gate it, don't add a zero; then re-render every lock that uses the touched path.

@@ -728,12 +728,19 @@ describe("layer.frag — in-place source prism", () => {
 
   it("swings the surface hue ±deg around the source when surfaceSwing is set, full turn otherwise", () => {
     expect(fragSrc).toContain("uniform float uSourcePrismSurfaceSwing;");
-    expect(fragSrc).toMatch(/if\s*\(uSourcePrismSurfaceSwing\s*>\s*0\.0001\)\s*surfaceAngle\s*=\s*radians\(uSourcePrismSurfaceSwing\)\s*\*\s*sin\(surfaceAngle\)/);
+    expect(fragSrc).toMatch(/if\s*\(uSourcePrismSurfaceSwing\s*>\s*0\.0001\)\s*\{/);
+    expect(fragSrc).toMatch(/else\s+surfaceAngle\s*=\s*radians\(uSourcePrismSurfaceSwing\)\s*\*\s*sin\(surfaceAngle\);/);
   });
 
   it("offsets the swing's centre by surfaceSwingCenter (0 = around the source hue)", () => {
     expect(fragSrc).toContain("uniform float uSourcePrismSurfaceSwingCenter;");
     expect(fragSrc).toMatch(/radians\(uSourcePrismSurfaceSwing\)\s*\*\s*sin\(surfaceAngle\)\s*\+\s*radians\(uSourcePrismSurfaceSwingCenter\)/);
+  });
+
+  it("keeps the centre term out of swing-only locks, so r404 / r406 render byte for byte as approved", () => {
+    expect(fragSrc).toMatch(
+      /if\s*\(abs\(uSourcePrismSurfaceSwingCenter\)\s*>\s*0\.0001\s*\|\|\s*uSourcePrismSurfaceHuePull\s*>\s*0\.0001\)\s*surfaceAngle\s*=\s*radians\(uSourcePrismSurfaceSwing\)\s*\*\s*sin\(surfaceAngle\)\s*\+\s*radians\(uSourcePrismSurfaceSwingCenter\);/,
+    );
   });
 
   it("pulls the swung hue toward an absolute anchor ± swing only when surfaceHuePull is set", () => {

@@ -1672,7 +1672,12 @@ void main() {
     float surfaceAngle = TAU * (uTime * uSourcePrismSurfaceCycles + sourcePrismPhase);
     // swing: a pendulum of ±deg around the source hue, so a rainbow never passes through green or white
     // centre: the pendulum swings around source hue + centre, so a part can sit in another colour family (r409 p29)
-    if (uSourcePrismSurfaceSwing > 0.0001) surfaceAngle = radians(uSourcePrismSurfaceSwing) * sin(surfaceAngle) + radians(uSourcePrismSurfaceSwingCenter);
+    // the centre term changes float rounding (a fused multiply-add): r404 / r406 were approved without it and r409 with it,
+    // so it applies only when a centre or a hue pull (both r409-era keys) is set — every swing lock renders byte for byte
+    if (uSourcePrismSurfaceSwing > 0.0001) {
+      if (abs(uSourcePrismSurfaceSwingCenter) > 0.0001 || uSourcePrismSurfaceHuePull > 0.0001) surfaceAngle = radians(uSourcePrismSurfaceSwing) * sin(surfaceAngle) + radians(uSourcePrismSurfaceSwingCenter);
+      else surfaceAngle = radians(uSourcePrismSurfaceSwing) * sin(surfaceAngle);
+    }
     mat2 surfaceRotation = mat2(cos(surfaceAngle), sin(surfaceAngle), -sin(surfaceAngle), cos(surfaceAngle));
     if (abs(uSourcePrismSurfaceCycles) > 0.5) {
       sourceLab.yz = surfaceRotation * sourceLab.yz * max(0.0, uSaturationBoost);
