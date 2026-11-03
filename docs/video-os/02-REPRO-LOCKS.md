@@ -290,7 +290,7 @@ npx tsx scripts/rebuild-closed-lock.ts --slug <slug>    # verify it reproduces
 
 It performs E–H below (copies, shas, manifest upsert), refuses a gate without permit or a scene/gate sha mismatch, and prints the `git add` list. Boxes A–D and I–M remain yours. The manual steps below are the equivalent for reference.
 
-**Always pass `--final`** so `plateSha256` comes from the plates the final was rendered with. If the verify rebuild then says `plates the scene reads were not rebuilt` (typical: a `prepare` session plate such as `flow-halo-counter.png` / `phase-halo.png` / `figure-hold.png` that no plate script writes), either make a `scripts/locks/*.mjs` write it, or copy the final's exact file to `recipes/locks/assets/<slug>/` and prefix `plates` with `cp recipes/locks/assets/<slug>/<f>.png out/manual-runs/<slug>/layers/<f>.png && …`. The lock is not closed until rebuild prints `plates N/N byte-identical to the final's`.
+**Always pass `--final`** so `plateSha256` comes from the plates the final was rendered with. If the verify rebuild then says `plates the scene reads were not rebuilt` (typical: a `prepare` session plate such as `flow-halo-counter.png` / `phase-halo.png` / `phase-beam.png` / `figure-hold.png` that no plate script writes), either make a `scripts/locks/*.mjs` write it, or copy the final's exact file to `recipes/locks/assets/<slug>/` and prefix `plates` with `cp recipes/locks/assets/<slug>/<f>.png out/manual-runs/<slug>/layers/<f>.png && …`. The lock is not closed until rebuild prints `plates N/N byte-identical to the final's`.
 
 Work from the successful local work dir, e.g. `out/manual-runs/<slug>/`.
 

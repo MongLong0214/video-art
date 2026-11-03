@@ -295,9 +295,9 @@
       "audio": "Hyperflow - Namah Shiva @0:00",
       "finalLocal": "out/layered/2026-10-20_r399-hand-buddha-mudra-final-891507af/r399-hand-buddha-mudra-final.mp4",
       "scaffold": "npx tsx scripts/scaffold-layered-run.ts --source sources/approved/r399-hand-buddha-mudra.png --slug r399-hand-buddha-mudra --recipe recipes/locks/r399-hand-buddha-mudra.json --work-dir out/manual-runs/r399-hand-buddha-mudra",
-      "plates": "node scripts/locks/r399-build-plates.mjs",
+      "plates": "cp recipes/locks/assets/r399-hand-buddha-mudra/phase-beam.png out/manual-runs/r399-hand-buddha-mudra/layers/phase-beam.png && node scripts/locks/r399-build-plates.mjs",
       "exportFull": "npx tsx scripts/export-layered.ts --title r399-hand-buddha-mudra-final --work-dir out/manual-runs/r399-hand-buddha-mudra --full-res --gate-report recipes/locks/r399-hand-buddha-mudra.gate.json",
-      "notes": "v8: marbled sky (domain-warped fbm + row stripes) with r398 v13 palette; figure held with its own violet/magenta/rose palette (hues 255-330, excluded from the sky), colorCycle 7; needs the doubled-angle desync shader fix Gate REJECT + humanOverride: ㅇㅇ 맘에들어 풀렌더로 뽑아 Hyperflow - Namah Shiva 이거 합쳐. After scaffold: run plates then cp lock→scene.json.",
+      "notes": "v8: marbled sky (domain-warped fbm + row stripes) with r398 v13 palette; figure held with its own violet/magenta/rose palette (hues 255-330, excluded from the sky), colorCycle 7; needs the doubled-angle desync shader fix Gate REJECT + humanOverride: ㅇㅇ 맘에들어 풀렌더로 뽑아 Hyperflow - Namah Shiva 이거 합쳐. After scaffold: run plates then cp lock→scene.json. layers/phase-beam.png was a prepare session plate (--hero beam@0.493,0.416:40/1500) no plate script writes; asset regenerated 2026-11-03 by prepare from the identical source (session-plates code unchanged since r399), not compared to the final (absent from this machine).",
       "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3"
     },
     {
