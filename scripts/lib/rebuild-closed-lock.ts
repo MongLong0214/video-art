@@ -14,6 +14,8 @@ export type ClosedLockEntry = {
   readonly plates?: string;
   readonly scaffold?: string;
   readonly exportFull?: string;
+  /** sha256 of every `layers/*.png` the scene reads, taken from the plates the final was rendered with */
+  readonly plateSha256?: Readonly<Record<string, string>>;
 };
 
 export type ClosedLockManifest = {
@@ -40,8 +42,9 @@ export function splitPlateCommands(plates: string | undefined): string[] {
 }
 
 const NODE_PLATE = /^node\s+scripts\/locks\/[A-Za-z0-9._-]+\.mjs$/;
+// a plate the scripts cannot regenerate (its input is gone) is committed under recipes/locks/assets/<slug>/ and copied in
 const CP_WORKDIR =
-  /^cp\s+out\/manual-runs\/[A-Za-z0-9._\/-]+\s+out\/manual-runs\/[A-Za-z0-9._\/-]+$/;
+  /^cp\s+(?:out\/manual-runs|recipes\/locks\/assets)\/[A-Za-z0-9._\/-]+\s+out\/manual-runs\/[A-Za-z0-9._\/-]+$/;
 
 export function assertSafePlateCommand(command: string): void {
   if (command.includes("|") || command.includes(";") || command.includes("`") || command.includes("$(")) {
@@ -60,4 +63,31 @@ export function resolveLockPaths(entry: ClosedLockEntry, cwd = process.cwd()) {
     gate: path.resolve(cwd, entry.gate),
     workDir: path.resolve(cwd, "out/manual-runs", entry.slug),
   };
+}
+
+/** Every `layers/*.png` a scene reads, sorted and unique. */
+export function scenePlateFiles(scene: unknown): string[] {
+  const hits = JSON.stringify(scene).match(/layers\/[A-Za-z0-9._-]+\.png/g) ?? [];
+  return [...new Set(hits)].sort();
+}
+
+export type PlateCheck = { readonly missing: readonly string[]; readonly mismatched: readonly string[] };
+
+/**
+ * A rebuild is only the product when every plate the scene reads exists and, when the lock recorded them, matches the
+ * final's plate shas byte for byte (r404 / r406: a flow plate written by `prepare` from a since-replaced source).
+ */
+export function checkPlates(
+  files: readonly string[],
+  shaOf: (file: string) => string | undefined,
+  expected?: Readonly<Record<string, string>>,
+): PlateCheck {
+  const missing: string[] = [];
+  const mismatched: string[] = [];
+  for (const file of files) {
+    const sha = shaOf(file);
+    if (sha === undefined) missing.push(file);
+    else if (expected && expected[file] !== undefined && expected[file] !== sha) mismatched.push(file);
+  }
+  return { missing, mismatched };
 }

@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import {
   assertSafePlateCommand,
+  checkPlates,
   findClosedLock,
+  scenePlateFiles,
   splitPlateCommands,
 } from "./rebuild-closed-lock.js";
 
@@ -51,5 +53,42 @@ describe("splitPlateCommands", () => {
 
   it("rejects a shell pipe", () => {
     expect(() => assertSafePlateCommand("node scripts/locks/x.mjs | rm -rf /")).toThrow(/unsafe/);
+  });
+});
+
+describe("assertSafePlateCommand — committed plate assets", () => {
+  it("allows copying a committed lock asset into the work dir", () => {
+    expect(() =>
+      assertSafePlateCommand(
+        "cp recipes/locks/assets/r404-ganesha-om-cosmos/flow-halo-counter.png out/manual-runs/r404-ganesha-om-cosmos/layers/flow-halo-counter.png",
+      ),
+    ).not.toThrow();
+  });
+  it("still refuses a copy out of anywhere else", () => {
+    expect(() => assertSafePlateCommand("cp /etc/passwd out/manual-runs/x/layers/a.png")).toThrow();
+  });
+});
+
+describe("scenePlateFiles", () => {
+  it("lists each layers/*.png once, sorted", () => {
+    const scene = { layers: [{ file: "layers/b.png", animation: { phaseField: "layers/a.png", flowField: "layers/b.png" } }] };
+    expect(scenePlateFiles(scene)).toEqual(["layers/a.png", "layers/b.png"]);
+  });
+});
+
+describe("checkPlates", () => {
+  const shas: Record<string, string> = { "layers/a.png": "aa", "layers/b.png": "bb" };
+  const shaOf = (f: string) => shas[f];
+  it("reports a plate the scene reads but the rebuild did not write", () => {
+    expect(checkPlates(["layers/a.png", "layers/c.png"], shaOf)).toEqual({ missing: ["layers/c.png"], mismatched: [] });
+  });
+  it("reports a plate whose bytes differ from the final's", () => {
+    expect(checkPlates(["layers/a.png", "layers/b.png"], shaOf, { "layers/a.png": "aa", "layers/b.png": "xx" })).toEqual({
+      missing: [],
+      mismatched: ["layers/b.png"],
+    });
+  });
+  it("passes when every plate exists and matches", () => {
+    expect(checkPlates(["layers/a.png"], shaOf, { "layers/a.png": "aa" })).toEqual({ missing: [], mismatched: [] });
   });
 });

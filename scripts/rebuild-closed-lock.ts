@@ -5,7 +5,8 @@
  *   npx tsx scripts/rebuild-closed-lock.ts --slug r342 --preview
  *   npx tsx scripts/rebuild-closed-lock.ts --slug r325 --full
  *
- * Always: verify shas → scaffold → plates (if any) → cp lock → verify scene/gate.
+ * Always: verify shas → scaffold → plates (if any) → cp lock → verify scene/gate → every plate the scene reads exists
+ * (and matches the lock's plateSha256, when recorded).
  * Export only with --preview or --full (full still needs Isaac for new work;
  * here it is a closed product so --full is allowed when the gate permits).
  */
@@ -16,8 +17,10 @@ import path from "node:path";
 import { z } from "zod";
 import {
   assertSafePlateCommand,
+  checkPlates,
   findClosedLock,
   resolveLockPaths,
+  scenePlateFiles,
   splitPlateCommands,
   type ClosedLockManifest,
 } from "./lib/rebuild-closed-lock.js";
@@ -114,6 +117,20 @@ function main(): void {
     (gate.status === "REJECT" && gate.humanOverride?.approvedBy === "isaac");
   if (!permitted) throw new Error(`gate does not permit full: ${gate.status}`);
   console.log("scene sha matches gate; permit", gate.status);
+
+  const plateFiles = scenePlateFiles(JSON.parse(fs.readFileSync(path.join(paths.workDir, "scene.json"), "utf8")));
+  const shaOf = (file: string) => {
+    const p = path.join(paths.workDir, file);
+    return fs.existsSync(p) ? sha256File(p) : undefined;
+  };
+  const plateCheck = checkPlates(plateFiles, shaOf, entry.plateSha256);
+  if (plateCheck.missing.length > 0) throw new Error(`plates the scene reads were not rebuilt: ${plateCheck.missing.join(", ")}`);
+  if (plateCheck.mismatched.length > 0) throw new Error(`plates differ from the final's: ${plateCheck.mismatched.join(", ")}`);
+  console.log(
+    entry.plateSha256
+      ? `plates ${plateFiles.length}/${plateFiles.length} byte-identical to the final's`
+      : `plates ${plateFiles.length}/${plateFiles.length} present (lock records no plate shas)`,
+  );
 
   if (preview) {
     execFileSync(

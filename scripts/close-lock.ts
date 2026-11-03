@@ -13,7 +13,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { buildLockEntry, gatePermits, upsertLockEntry } from "./lib/close-lock.js";
-import { assertSafePlateCommand, splitPlateCommands, type ClosedLockManifest } from "./lib/rebuild-closed-lock.js";
+import { assertSafePlateCommand, scenePlateFiles, splitPlateCommands, type ClosedLockManifest } from "./lib/rebuild-closed-lock.js";
 
 const arg = z.string().trim().min(1);
 
@@ -101,10 +101,21 @@ function main(): void {
   copyChecked(scenePath, path.join(cwd, entryDraft.lock));
   copyChecked(gatePath, path.join(cwd, entryDraft.gate));
 
+  // export-layered copies the plates it rendered with next to the final; the work dir can be rebuilt after the final
+  const finalDir = args.final ? path.dirname(path.resolve(cwd, args.final)) : undefined;
+  const plateRoot = finalDir && fs.existsSync(path.join(finalDir, "layers")) ? finalDir : workDir;
   const entry = {
     ...entryDraft,
     sourceSha256: sha256File(path.join(cwd, entryDraft.source)),
     sceneSha256: sha256File(path.join(cwd, entryDraft.lock)),
+    // the final's plates, so a rebuild on another machine is checked byte for byte (rebuild-closed-lock.ts)
+    plateSha256: Object.fromEntries(
+      scenePlateFiles(JSON.parse(fs.readFileSync(scenePath, "utf8"))).map((file) => {
+        const p = path.join(plateRoot, file);
+        if (!fs.existsSync(p)) throw new Error(`scene reads ${file}, missing from ${plateRoot}`);
+        return [file, sha256File(p)];
+      }),
+    ),
   };
   const manifestPath = path.join(cwd, "recipes/locks/manifest.json");
   const manifest = fs.existsSync(manifestPath)

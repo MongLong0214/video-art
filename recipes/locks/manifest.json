@@ -310,10 +310,20 @@
       "audio": "none",
       "finalLocal": "out/layered/2026-10-28_r404-ganesha-om-cosmos-final-5d20794d/r404-ganesha-om-cosmos-final.mp4",
       "scaffold": "npx tsx scripts/scaffold-layered-run.ts --source sources/approved/r404-ganesha-om-cosmos.png --slug r404-ganesha-om-cosmos --recipe recipes/locks/r404-ganesha-om-cosmos.json --work-dir out/manual-runs/r404-ganesha-om-cosmos",
-      "plates": "node scripts/locks/r404-build-plates.mjs",
+      "plates": "cp recipes/locks/assets/r404-ganesha-om-cosmos/flow-halo-counter.png out/manual-runs/r404-ganesha-om-cosmos/layers/flow-halo-counter.png && node scripts/locks/r404-build-plates.mjs",
       "exportFull": "npx tsx scripts/export-layered.ts --title r404-ganesha-om-cosmos-final --work-dir out/manual-runs/r404-ganesha-om-cosmos --full-res --gate-report recipes/locks/r404-ganesha-om-cosmos.gate.json",
       "notes": "p25: star-core layer + eq-phase-halo + grade/feedback off Gate REJECT + humanOverride: 최종본을 가져와. After scaffold: run plates then cp lock→scene.json.",
-      "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3"
+      "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3",
+      "plateSha256": {
+        "layers/deity-hold.png": "b69c782b8dadfe5c8660e22a2d3f91191cfdc43e1a47c8d22d62394b4e3a7a77",
+        "layers/eq-phase-halo.png": "38867315d5e0754f23b48ee7707e31e81c5301da0ce7da2a80f6b41ebc3048f5",
+        "layers/flow-field.png": "787fdc2ee334090cfa696af1c4e7575457fc61720a7445f62388b988c499efab",
+        "layers/flow-halo-counter.png": "43f3ffbbdeaf98f9376836dac6ad8f93c7d9d68dc4dd55d8b3c9efe50b13ff9f",
+        "layers/phase-deity.png": "8fa72c52777d500e260a9ed45d78605a42541baf21cfd66721cb0fcd9bbb1042",
+        "layers/phase-mix-soft.png": "250df063ba4130e419b059c000fe505cd4641e91ba175baf8a545ec912fdff61",
+        "layers/source.png": "91d8b9aa7f3e84eb98df0294017c241bbeb7695687415475978fe1c3642dcb93",
+        "layers/star-core.png": "81c6532dbe392a888d7b0855bb8daf4b7b30f661432db45f7b9f7a724d910acd"
+      }
     },
     {
       "slug": "r405-multi-eye-cats",
@@ -328,7 +338,16 @@
       "plates": "node scripts/locks/r405-build-plates.mjs",
       "exportFull": "npx tsx scripts/export-layered.ts --title r405-multi-eye-cats-final --work-dir out/manual-runs/r405-multi-eye-cats --full-res --gate-report recipes/locks/r405-multi-eye-cats.gate.json",
       "notes": "Isaac: ㅇㅇ 합격 풀렌더 돌리고 '/Users/isaac/Downloads/Acid Track (KiNK Remix).wav' 이거 합쳐 Gate REJECT + humanOverride: ㅇㅇ 합격 풀렌더 돌리고 '/Users/isaac/Downloads/Acid Track (KiNK Remix).wav' 이거 합쳐. After scaffold: run plates then cp lock→scene.json.",
-      "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3"
+      "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3",
+      "plateSha256": {
+        "layers/field-layer.png": "86570b4475d7a61fd5ec0b3235341d4f187040b51a7b7e1c1b444526c190b8e5",
+        "layers/flow-beam.png": "5ee6abceee86888e10ecf675db78e771c4d920241894c98763ce41c2fecad2b0",
+        "layers/flow-field.png": "923ce24b4db12988eec73e66dfb4fd6d0e8ff17c95cb09e5815ea7a5784fd695",
+        "layers/phase-field.png": "c1f5e4cf2b872f8792c576dc24e7d478ec279843344d5b7b0d904d489a23bb2d",
+        "layers/phase-luma-s4.png": "7b3adcebab15efbcda30c368afbf48827058f0b3d006f9481ecf161e85ae20f7",
+        "layers/phase-mix-eq.png": "a729cc801a05ab006701032fbf77ec177555a3426febe2750ae70b4f859ad88b",
+        "layers/source.png": "9188948d0b9c5c4139b74f39049b742124f71f76a0265414d9f5182a1e28a727"
+      }
     },
     {
       "slug": "r406-open-skull-third-eye",
@@ -340,10 +359,23 @@
       "audio": "Mind Opened @0:00",
       "finalLocal": "out/layered/2026-11-02_r406-open-skull-third-eye-final-460cabbd/r406-open-skull-third-eye-final.mp4",
       "scaffold": "npx tsx scripts/scaffold-layered-run.ts --source sources/approved/r406-open-skull-third-eye.png --slug r406-open-skull-third-eye --recipe recipes/locks/r406-open-skull-third-eye.json --work-dir out/manual-runs/r406-open-skull-third-eye",
-      "plates": "node scripts/locks/r406-build-plates.mjs",
+      "plates": "cp recipes/locks/assets/r406-open-skull-third-eye/flow-halo-counter.png out/manual-runs/r406-open-skull-third-eye/layers/flow-halo-counter.png && node scripts/locks/r406-build-plates.mjs",
       "exportFull": "npx tsx scripts/export-layered.ts --title r406-open-skull-third-eye-final --work-dir out/manual-runs/r406-open-skull-third-eye --full-res --gate-report recipes/locks/r406-open-skull-third-eye.gate.json",
       "notes": "source = sources/incoming/r406-open-skull-raw.png + node scripts/locks/r406-build-third-eye-source.mjs <raw> <out> (painted third eye); v16 polish: hold greenCompress 0 Gate REJECT + humanOverride: 이게 최선이야 ? 너가 스스로 최선이라도 판단되었다면 풀렌더 돌려. After scaffold: run plates then cp lock→scene.json.",
-      "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3"
+      "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3",
+      "plateSha256": {
+        "layers/eq-phase-halo.png": "30baa13e41402eb73f76ef7f106858cea3f91bfad4addb9c1ed9aea359b5b2b9",
+        "layers/field-layer.png": "1aae16dd4a02771c7d3c9e938935b559582371d5c67e7f00ae0c1827a244efa5",
+        "layers/figure-hold.png": "d6c2e831a561148ad78e35597dec5b82653f769738cce2d0ae61d4fc83aa0609",
+        "layers/flow-beam.png": "f6df534b798b92ed79be6a75df97ce01ff2b5d2024643d71e0e53e5e44952518",
+        "layers/flow-field.png": "ce21535035e6e7158686c02856b82f78e68bdd6adb01c661a2975a5ed5a359c2",
+        "layers/flow-halo-counter.png": "0fdbb17644836904069b5368e3635b31ee129240f875cd53bd3c82aacf171f40",
+        "layers/phase-field.png": "e8674485139c31a3e7966055f9f8a5aedfd826a05e7c2dfd5e03d083eb1d8b3a",
+        "layers/phase-figure.png": "0342fc383d3fc9c3d69e3b6c226cfe2be0f4875cc720d3318bc36771f41bc39f",
+        "layers/phase-luma-s8.png": "36672125d18b498d183ae8796a609e03b9121344557a3de10a2ba2d29b929097",
+        "layers/phase-mix-soft.png": "87215b54445b46ecce4ce47c42ba0ca67378931334a837f77372d8a07d2435f2",
+        "layers/source.png": "78e46b7a70fb394804a43f8378811af44c99570929a4ecefb05b37a650e45877"
+      }
     },
     {
       "slug": "r409-mushroom-spine-profile",
@@ -358,7 +390,24 @@
       "plates": "node scripts/locks/r409-build-plates.mjs",
       "exportFull": "npx tsx scripts/export-layered.ts --title r409-mushroom-spine-profile-final --work-dir out/manual-runs/r409-mushroom-spine-profile --full-res --gate-report recipes/locks/r409-mushroom-spine-profile.gate.json",
       "notes": "Isaac: 이제 최종 프로덕션 레디 리뷰해줘 최종적으로 다듬어줘 완결지어 + '/Users/isaac/Downloads/Altruism - Limbic Resonance.wav' 이거 2분 40초~41초 사이에 사운드 비는 구간부터 넣어줘 Gate REJECT + humanOverride: 이제 최종 프로덕션 레디 리뷰해줘 최종적으로 다듬어줘 완결지어 + '/Users/isaac/Downloads/Altruism - Limbic Resonance.wav' 이거 2분 40초~41초 사이에 사운드 비는 구간부터 넣어줘. After scaffold: run plates then cp lock→scene.json.",
-      "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3"
+      "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3",
+      "plateSha256": {
+        "layers/field-layer.png": "2c9c6d8c5dbdd0b40eb15631e8fcdc7e9b1353e2195b19572841fc1098c32c4c",
+        "layers/figure-hold-under-rim.png": "58857df6fd74ba2028dd00c5144c31783fbc8bd56f489d32f5910e7582b698a3",
+        "layers/flow-beam.png": "f263455417d4e65b67eb4ea1ce102db44f6b4fa38c792f3a7a2e5b7cb22960d8",
+        "layers/flow-field-under.png": "b9470c292dfed0becaa9a92efbd2d164c3380a4139ff9f171ecb2cc81d718a8d",
+        "layers/flow-field.png": "f6eef1eb886944cb3c38e7a22b8243af3ef12ac256552be5e819d42ba3ebc4be",
+        "layers/mushroom-core-blend.png": "2d082f0fb26cb07c235f9fff092e76fc9d55b31222a5cf8110dbd6104519c85e",
+        "layers/phase-beam.png": "d03c655a20e9d937a6be24cfad63e6ba6201a638d5899d14e4be7194018e6c6a",
+        "layers/phase-edge-under.png": "16906761c5b9f5b2091262ae8c5495612ff0097fa9f6e9ba423aab8bec2c9429",
+        "layers/phase-field.png": "7046b2139d54b6e0b81f887d925b329130f5a56e59210f5b96ee81a9b5ccd1f1",
+        "layers/phase-luma-hybrid-under-soft.png": "56c3065e6382ac07f70c892d1f77d3d4be14cf7066261a898df7c51fe084556f",
+        "layers/phase-mix-under-soft.png": "56c3065e6382ac07f70c892d1f77d3d4be14cf7066261a898df7c51fe084556f",
+        "layers/phase-mush-depth.png": "7f7941a17434e7ba378028fd538783854d8832eae2b0c4739875741e5d47381e",
+        "layers/phase-mush-luma-s4-eq.png": "5ece3ec3c59134ee1930430ce29fb75b65305aa926aa6a395fad7cfe32286215",
+        "layers/source-under.png": "bcdb11130156345bd3bd4f2617355cf727f975a84cf8eec5668b565c83819317",
+        "layers/source.png": "6354b833131b4c3599e3bbd08cd9e8ea9e40bd0d192aa7aa58945273019f59d4"
+      }
     }
   ],
   "playbook": "docs/video-os/02-REPRO-LOCKS.md",

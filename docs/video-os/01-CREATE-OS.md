@@ -4270,3 +4270,15 @@ All changes are on the mushroom-core layer only.
   - −21 dB until 160.58 s, then −30 dB from **160.59** to ~161.55. The build-up follows, and the drop lands at 162.2 s, 1.6 s into the video.
   - Mux: `-ss 160.59` · aac 320k · `-shortest`.
 - Close: `close-lock.ts --plates "node scripts/locks/r409-build-plates.mjs"`. `rebuild-closed-lock` reports the scene sha matches the gate.
+
+#### CASE-2026-11-03-repo-cleanup | "changed 싹 다 정리해서 필요없는거 지우고 유효한거만 정리해서 최종적으로 main반영하자. 아예 다른 로컬 pc에서 클론해서 작업해도 동일한 퀄리티가 보장되는 시스템을 원해"
+
+- Kept: lock packs r398 / r399 / r404 / r405 / r406 / r409, the optional `sourcePrism` swing-centre and hue-pull keys (default 0), and the three new taste rows in 00 §4.
+- Dropped from the repo: nine plate scripts with no lock, final or approved source (r393–r396, which is the rejected folder-33 redo, plus r400, r401, r403, r407 and r408). They were never committed and now sit in the ignored `out/attic/scripts-locks-unclosed/`. Also dropped: the r409 plate writes the final never reads.
+- Gap found by a fresh clone: r404 and r406 read `layers/flow-halo-counter.png`, which only `prepare` writes. Rebuild never produced it.
+  - Regenerating it from `hero.json` gave ~47% different pixels, because both sources were rewritten after `prepare` ran (r406 got its painted third eye).
+  - Fix: the final's exact file is committed in `recipes/locks/assets/<slug>/`, and the first `plates` step copies it in.
+- Guarantee: `rebuild-closed-lock` fails when a plate the scene reads is missing, or when it differs from `manifest.plateSha256`.
+  - `plateSha256` comes from the final's export dir (`export-layered` copies `layers/` next to the MP4). For r404, r405, r406 and r409, that dir matched the work dir 8/8, 7/7, 11/11 and 15/15.
+  - r398 and r399 have no final on this machine, so they get the presence check only.
+  - `close-lock` now records the shas automatically (with `--final`).
