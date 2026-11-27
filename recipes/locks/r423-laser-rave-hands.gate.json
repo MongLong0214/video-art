@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "b5e18ee5a1e3394d401418a4a5d84c80d591c825c7898f05a5d9bf314be78db3"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "ㅇㅇ 그리고 '/Users/isaac/Downloads/Astrix - Sahara.wav' 이거 2분 22초정도부터 여자 목소리부터 넣어줘",
+    "at": "2026-11-27T01:08:22.837Z"
+  }
+}

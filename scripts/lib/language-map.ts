@@ -122,7 +122,7 @@ export function measureLanguages(scene: LooseScene): LanguageMap {
  *       marches along the image's own edges. Travel heroes already ride their plates.
  *   L3  chromaCycles 3 — hues actually sweep along the contours (golden r221 has 0 = static hues; r346 v11 ✓ used 3).
  *   L4  two luma waves 9:14 + phaseWarp 0.2 — light bands travel and interfere.
- *   L6  cameraDrift 0.01 × 1 cycle + feedback zoom 1.006 — whole-frame vection (Isaac 2026-07-03: 벡션).
+ *   L6  feedback zoom 1.006 only. cameraDrift is banned (Isaac 2026-11-26 r423: "카메라 드리프트 절대 쓰지마").
  *   L8  dissolve / spectral / chroma flow — mid-scale material.
  *   L10 breath 0.032 × 2.
  * Untouched: phaseFlowPx / surfaceCycles (R-063 melt drivers), colorCycle 0 (R-018), plates, hold, rotate 0 (R-060).
@@ -175,7 +175,7 @@ export function composeLanguageMap(scene: LooseScene, hero?: HeroDetect): LooseS
   const effects = { ...(scene.effects ?? {}) } as Record<string, unknown>;
   const mp = obj(effects.multipassFeedback);
   effects.multipassFeedback = { ...mp, strength: Math.max(0.18, num(mp.strength)), warp: 0.012, decay: 0.88, zoom: 1.006, rotate: 0 };
-  effects.cameraDrift = { radius: 0.01, cycles: 1, pivot: 0.5 };
+  effects.cameraDrift = { radius: 0, cycles: 1, pivot: 0.5 };
   return { ...scene, layers, effects: effects as LooseScene["effects"] };
 }
 

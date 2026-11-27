@@ -82,6 +82,7 @@
 | multi-eye-cats | **r405 b8** | git: `sources/approved/r405-multi-eye-cats.png` + `recipes/locks/r405-multi-eye-cats.{json,gate.json}` · plates = `node scripts/locks/r405-build-plates.mjs` · L0 = v6 in-place prism on the cats (phase-mix-eq / phase-luma-s4, surface 26, phaseScale 4.5, sat 1.9) · L1 = **night-field marble** (§3.2, Isaac “지금 배경 맘에 들어 필수적으로 기록해놔”) · local final `out/layered/2026-10-29_r405-multi-eye-cats-final-08472832/r405-multi-eye-cats-final.mp4` · `…-final-with-acid-track-kink.mp4` | Acid Track (KiNK Remix) :00 |
 | open-skull-third-eye | **r406 v16** | git: `sources/approved/r406-open-skull-third-eye.png` (raw + `node scripts/locks/r406-build-third-eye-source.mjs`, painted third eye) + `recipes/locks/r406-open-skull-third-eye.{json,gate.json}` · plates = `node scripts/locks/r406-build-plates.mjs` · L0 = r404 rings out of the eye (eq-phase-halo) · L1 = figure-hold, swing 24, **greenCompress 0** · L2 = night-field marble with nebula palette · local final `out/layered/2026-11-02_r406-open-skull-third-eye-final-460cabbd/r406-open-skull-third-eye-final.mp4` · `…-final-with-mind-opened.mp4` | Mind Opened :00 |
 | mushroom-spine-profile | **r409 p37** | git: `sources/approved/r409-mushroom-spine-profile.png` + `recipes/locks/r409-mushroom-spine-profile.{json,gate.json}` · plates = `node scripts/locks/r409-build-plates.mjs` · mushroom-core = its own in-place layer: red family by **hue pull** (anchor 20° · pull .85 · swing ±20 · centre 0), hue 32/loop on its fibres (phase-mush-luma-s4-eq ps 3) + fibre shimmer 30/loop + **4 s breath** from the core out (glowWave 5/loop on phase-mush-depth) · edge = 40 px inward fade over the hold's **real rim** (figure-hold-under-rim) · local final `out/layered/2026-11-03_r409-mushroom-spine-profile-final-3d16098d/r409-mushroom-spine-profile-final.mp4` · `…-final-with-limbic-resonance.mp4` | Limbic Resonance @2:40.59 (mux **-ss 160.59**, start of the gap) |
+| laser-rave-hands | **r423 v35b** | git: `sources/approved/r423-laser-rave-hands.png` + `recipes/locks/r423-laser-rave-hands.{json,gate.json}` · plates = `node scripts/locks/r423-build-plates.mjs` · room + laser lines = r405 full prism turn (surface 26 · chroma 3 · phaseScale 4.5 · clamp .26 on phase-room3 / phase-luma-s4) + r404 band morph (48 px × 5) + r399 advection 56 px × 6 · crowd held (prism .5 · swing 25) · hands held with their exact outline: **phase-hand-jag** (irregular noise × luma) × in-place prism (phaseScale 8 · swing ±55 · clamp .5 · sat 1.55) + luminance `colorMotionMask` · layer RGB median-destippled · glow / bloom / feedback / cameraDrift 0 · local final `out/layered/2026-11-27_r423-laser-rave-hands-final-e70fb7fb/r423-laser-rave-hands-final.mp4` · `…-final-with-astrix-sahara.mp4` | Astrix - Sahara @2:22.3 (mux **-ss 142.3**, RMS-measured start of the voice section) |
 
 
 ### Approved previews (Isaac visual OK — full only after gate PASS §7.1; do not re-open without new defect)
@@ -171,6 +172,7 @@ npx tsx scripts/analyze-source.ts <source.png> --out out/manual-runs/<slug>/anal
 | `pastel-greenrisk` | clamp; low hueKey | full-field hue “for energy” |
 | `figure-vivid` on a dark smoke field (r385 · r386, both “간만에 아주 맘에들어”) | figure held in source colour (hold layer; prism ≤ s12 only where it does not repaint skin). Field lifted (CLAHE × gain) and coloured **only** by a palette layer (`layers[1]`, alpha = soft lifted luma away from the figure): cosine path anchored on the source bg hue, never 35–135°, integer `paletteC` bands for pattern, phase plate histogram-equalised over the field, colour loop ≈ 3 s. Hero light = glowWave on a clone of `layers[0]` whose alpha is the source’s own glow path, one band (`fieldCycles` 2, strength ≈ 0.7). Plates: `scripts/locks/r385-build-*.mjs`, `r386-build-*.mjs` | glowWave on `layers[0]` (rings cross the faces) · prism on the dark field · palette without the source hue · CA / feedback |
 | **Night-field marble (r405 B, Isaac “지금 배경 맘에 들어 필수적으로 기록해놔”, 2026-10-29)** · any figure on a dark night field (foliage / gravel) | Plates (`node scripts/locks/r405-build-plates.mjs`): `field-layer` = source V-lift (0.5 + 0.5 V), RGB filled under the figure rim by a mask-weighted blur (lifted × (1 − env) / (1 − env), σ 16), blur 4, alpha = 1 − smoothstep(.55, .9, envelope blurred σ 14). `phase-field` = 1 − (0.5 · distance from the hero / far corner + 0.5 · domain-warped fbm marble (iq, 3 octaves, warp 2.5, plate w/8 → cubic up)), blur 10, **equalised over the field alpha**, blur 6. `flow-beam` = radial out of the hero. Field layer `layers[1]` (normal, opacity 1) = r398 mixed palette: OKLCH · colorCycle 6 · desync .25/3 · paletteAmount 1 · A [.37,.43,.33] · B [.36,.19,.18] · **C [4,6,4]** · D [.32,.49,.71] · valueFloor .12 · satFloor .6 · greenCompress .3 · sat 1.6 · satInj .01 · clamp .4 · glow .6/13/sharp .65/fc 1.3 + .35/21/.4/1.9 · phaseWarp .2 · pf = pf2 = phase-field · advection 56 px / 2 cycles / phaseScale 1.2 on flow-beam · prism amount 1, surface 0, phaseScale 5.8. Effects: bloom .3/.5/.68 · CA 0 · feedback 0 (zoom 1.006) · grade off · cameraDrift 0. Measured: field per-frame \|Δ\| ≈ 10–13 (15 fps) · olive ≈ source × 1.1. | Re-tuning the palette or the marble when Isaac names the background as liked. A blur of the whole frame for field-layer RGB (it carries a lifted copy of the figure's rim = ghost ears). Pure distance rings as the field phase (r399 v1 “너무 인위적이고 단순해”). |
+| **UV room photo with held hands (r423 v35b, Isaac “ㅇㅇ 승인”, 2026-11-27)** · a phone photo of a lit room: painted surfaces everywhere, foreground hands, a dark crowd | Plates (`node scripts/locks/r423-build-plates.mjs`). Room (`source-under`: held parts filled by their nearest pixel) = r405 full prism turn (swing 0 · surface 26 · chroma 3 · phaseScale 4.5 · clamp .26 · sat 1.3) on `phase-room3` (luma σ 24, midpoint-equalised) + `phase-luma-s4`, r404 band morph (phaseFlowPx 48 × 5 · phaseMix .82), r399 advection 56 px × 6. Hands = hold with the traced outline; phase = `phase-hand-jag` (3-octave value noise, cells 36 / 18 / 9 px, × .65 + luma × .35) at phaseScale 8 · phaseMix 1 · chroma 0 · swing ±55 centre 0 · clamp .5 · sat 1.55 · gc 1, `colorMotionMask` floor 0 · luminanceWeight 1 · power .5 (no speckle on the dark wrists). Crowd = hold, prism .5, swing 25. Every layer's RGB median-filtered, alpha untouched (room 9 px · crowd / lasers 5 px · hands 13 + 7 px): sensor stipple turns into white speckle on the band edges. glow / bloom / feedback / cameraDrift 0, one shared breath .012 | a radial phase or flow converging on the stage (v15 “빛이 중앙으로 모이는듯한 효과가 너무 인위적이야”) · thick palette bands on the hands (v30–v32 “손의 형태가 아예 안보이잖아”) · regular ring bands on the hands (v33) · blur to hide the stipple · cameraDrift |
 
 ---
 
@@ -275,6 +277,8 @@ Append to §9 using the template. No case = work incomplete.
 | **phase-angular / multipass.rotate spin “for Ganesha/mandala”** | R-062 · §0 item 9 |
 | **Palette contour echoes (inside-distance bands) on a subject** | r409 p23 · Isaac "버섯 텍스쳐 최악이야" |
 | **Axis-aligned hold box (`nx/ny` clip) around a figure** | r325 knee wall · r342 sky rectangle — Isaac always sees it |
+| **Palette bands / regular ring bands wider than a finger on a held hand (photo source)** | r423 v30–v33 · Isaac "손의 형태가 아예 안보이잖아 패턴이 너무 굵어서" · "규칙적인 링 패턴이 아니라 좀 불규칙하게 자글자글해야돼" |
+| **Radial phase / flow converging on the stage in a room photo** | r423 v15 · Isaac "빛이 중앙으로 모이는듯한 효과가 너무 인위적이야" |
 
 ---
 
@@ -4288,3 +4292,160 @@ All changes are on the mushroom-core layer only.
   - Fix: `layer.frag` applies the term only when a centre or a hue pull is set.
   - Fresh renders against the approved picks: r404 p25, r405 b8, r406 v16 and r409 p37b all PSNR inf.
   - Rule: a new optional shader key must leave the old arithmetic untouched when the key is unset. Gate it, don't add a zero; then re-render every lock that uses the touched path.
+
+#### CASE-2026-11-26-r423 | laser-rave-hands — image + "이거 우리가 주로 작업하는 해상도로 재가공해서 완성해줘"
+
+- request: chat image `IMG_0738.JPG` 1199×1184 JPEG (UV rave POV: two UV-painted hands, a crowd of silhouettes, white/cyan laser X out of the stage, UV swirls everywhere). Rework to 1632×2912 and finish as a loop (r420 precedent).
+- source processing: ffmpeg nlmeans before upscaling (s 22 in the sky y < 540 src, 110 px blend, s 14 elsewhere; this removed the JPEG block mosaic in the laser haze) → Upscayl Real-ESRGAN `upscayl-standard-4x` (ultramix = crackle, digital-art = scribbles) → crop x 247..947 (both hands kept), full height → lanczos 1632×2912 (5.5 % vertical anisotropy). The diagonal zebra hatch on the palms is in the source; a dezebra pass did nothing and was dropped. `sources/incoming/r423-laser-rave-hands.png` sha 1c0c6589b159.
+- analyze: dark 10 % · sat .67 · hues 245/255/235 · conc .80 · greenRisk → pastel-greenrisk (§3.1 row 4), golden r221. hero override `beam@0.42,0.37:40/1500` (the laser nexus). prepare's auto plates (oval hold, trapezoid beam, diagonal water stripes) were not used.
+- plates (`tools/build.mjs`): hands-hold (traced envelopes × warm/dark key, closed σ14, holes filled, feather σ3) · crowd-hold (band y .375–.74 × not-bright, closed σ12) · beams-hold (laser ridge lines y < .40, cleared 70–140 px around the hero) · figure-hold = union (alpha 0 at the hero) · source-under (nearest-visible fill σ6 under the figure) · flow-beam (radial out of the nexus) · phase-beam (log r) · phase-room2 (0.3 eq luma σ24 + 0.7 log r) · phase-hands (eq luma).
+- layers (`scene.cjs`): L0 room = source-under, advection 96 px × 3 on flow-beam (fieldAlign 1, forwardBias .45), prism swing 55 centre +10 ps 1.5 on phase-room2, clamp .45, sat 1.25, micro terms off · crowd hold (prism .6, swing 25, clamp .15) · beams hold (swing 60 centre +10, clamp .5) · hands hold (own tempo, swing 35 centre −15 ps 2.5 on phase-hands, clamp .5, no mimed motion). glow 0 on every layer · bloom .15 · r405 effects · cameraDrift .01 · breath .012 on all layers.
+- language-map: room = L1 + L3 swing + L4 (phaseWarp .2) · crowd / beams = held swing · hands = own-tempo swing · L6 (zoom 1.006 + cameraDrift) · L10 → composed L1+L4+L6+L10. session-grade OK.
+- v1 (not shown): σ8 luma bands, ps 2.5, swing 60/−20 → topographic teal/magenta contour repaint, contour lines across the crowd (killed axis). macro .0075.
+- v2 (not shown): phase-room2, ps 1.5, adv 72 → contours gone; the lavender ceiling haze swung into teal blobs (centre −20 left the UV family). macro .0108.
+- v3 (not shown): centre +10, sc −7, adv 96 → colour stays in blue/violet/magenta/red-orange. QA PASS WARN macro .0074 · drift95 .128 · localDrift95 .274 · seam 1.09. Taste: |Δsrc| 29.2 · meanL 98.3 (src 104.0) · sat .727 ±.005 · hueDom .75 · hueSpd 57°/s · lumSpd 5.4 · local|Δ| 1.16 · neon 1.3 % · pump .124 · period 8.6 s (too slow for 04 §4).
+- v4a/v4b (not shown): v3 + masked multipassFeedback on the room only (`feedback-mask.png` = 1 − blur8 figure; strength .25/.4, decay .85/.8, zoom .985/.98) → macro only .011/.015, neon 10/16 %, localDrift95 .306/.328 FAIL, and the laser beams melted into neon blobs and orange shards (the feedback shader is additive + forces saturation). Masked feedback is not vection on a bright haze.
+- v5 = v3 + colour tempo: room / crowd / beams sc −19, hands 29. QA PASS WARN macro .0149 · drift95 .128 · localDrift95 .275 · seam .98 · hueJump95 22.7 (≤ 27.4). Taste: |Δsrc| 29.2 · meanL 98.2 (src 104.0) · sat .726 ±.005 · hueDom .75 · hueSpd 151°/s · lumSpd 11.4 · local|Δ| 2.42 · neon 1.3 % · pump .040 · period 4.2 s.
+- preview: v5 `out/layered/2026-11-26_r423-laser-rave-hands-v5-d168b44d/r423-laser-rave-hands-v5-preview.mp4` (scene-v5.json; scene.json = v5)
+- open: macro .015 is half the approved median (.030); teal patches stay top right. Without glowWave, neither advection throw nor masked feedback adds spatial motion here.
+- status: **REJECTED v5** — "원본 느낌이 하나도 안살잖아 그리고 너무 다 블러처럼 보여".
+- diagnosis (crops of the original JPEG vs the processed source vs v5): the blur was already in the source. nlmeans + ESRGAN flattened the photo's sparkly laser haze, the jacket graffiti and the palm texture into watercolour blobs. On top of that, the v5 prism (swing 55, clamp .45, sat 1.25) on the smooth phase-room2 repainted the haze in orange/teal blobs, and advection 96 px smeared it.
+- source v2: no denoise, ESRGAN `upscayl-standard-4x` straight on the crop (x 247..947) → lanczos 1632×2912 (`src/r423-src-1632-esr-nodn.png`; the old source is backed up in scratch). Re-prepared with the same hero; `tools/build.mjs` re-run (beams share .026 → .051, the sharper source has more ridges).
+- v6 (preserve-first, r421 "원본 훼손하지마" class): L0 advection 24 px (the floor for the beam hero), phaseWarp .05, sat 1.0, swing 25, clamp .2 · crowd swing 15 · beams swing 20 sat 1.0 clamp .2 · hands swing 25 sat 1.0 clamp .3 · tempo room −19 / hands 29 · bloom .08. QA PASS WARN macro .0067 · drift95 .096 · localDrift95 .189 · seam 1.08. Taste: |Δsrc| 19.5 · sharp 1.01 · meanL 102.1 (src 104.8) · sat .677 ±.003 (src .685) · hueDom .84 · hueSpd 69°/s · lumSpd 5.1 · neon .6 % · pump .030. session-grade OK.
+- preview: v6 `out/layered/2026-11-26_r423-laser-rave-hands-v6-218e6c63/r423-laser-rave-hands-v6-preview.mp4` (scene-v6.json; scene.json = v6)
+- status: **REJECTED v6** — "이번엔 너무 정적이잖아 ㅡㅡ".
+- v7a (not shown): v6 + breath .025 freq 1 period 4 on every layer + cameraDrift .02 + advection 48 → macro .0094. v7b (not shown): + room swing 40 clamp .3, crowd 20, beams 30 → macro .0117, |Δsrc| 26.0, still faithful.
+- v8a (not shown): v7b + breath .05 freq 3 period 4 (ripple rolling out of the centre) → macro .0162.
+- v8b = v7b + breath .045 freq 1 period 2: the whole frame pumps on a 2 s beat. The same breath runs on every layer, so there are no double outlines, and no edge-clamp streaks appear at the extremes. QA PASS WARN macro .0235 · drift95 .129 · localDrift95 .242 · seam 1.09 · hueJump95 17.7 (≤ 21.0). Taste: |Δsrc| 30.1 · sharp 1.01 · meanL 102.1 (src 104.8) · sat .679 ±.005 · hueDom .80 · hueSpd 115°/s · lumSpd 18.8 · local|Δ| 4.22 · neon .5 % · pump .060. Census-level motion with no blur: the motion comes from the camera breath, not from repaint or advection.
+- preview: v8b `out/layered/2026-11-26_r423-laser-rave-hands-v8b-3ea9d668/r423-laser-rave-hands-v8b-preview.mp4` (scene-v8b.json; scene.json = v8b)
+- status: **REJECTED v8b** — "카메라 드리프트 절대 쓰지마 ㅡㅡ 장난쳐 ?" → cameraDrift banned (composer `language-map.ts` now writes radius 0; 00 L6 row).
+- v9a (not shown) = v8b − cameraDrift: macro .0235 · lumSpd 18.8 · local|Δ| 4.22, the same as v8b to 3 digits. The motion Isaac saw came from the 2 s breath zoom pump, so it is the same whole-frame camera move and is not offered as a fix.
+- v9b (not shown) = v7b − drift, breath .012 / 20 s: macro .0091 · |Δsrc| 23.4 · local|Δ| 1.49 · lumSpd 7.0. Faithful but static (the v6 class).
+- self-diagnosis: on this source every motion lever has hit a wall. Advection throw = blur, large prism swing = repaint ("원본 느낌"), feedback = laser melt, breath pump / drift = camera move (banned), glowWave = banned. 4 rejects → stopped, asked Isaac one direction question.
+- Isaac on the question: "아니 내가 지금까지 만족했던 사례들을 참고해 ㅡㅡ" + "그리고 더 스피디 해야돼".
+- references: r383 mushroom-hand v10d (closest approved source: colourful hand; colour = prism s20 c7 ps3, phaseMix 1 / phaseFlowCycles 5 / phaseFlowPx 0, detail bands `phase-luma-s4` via `scripts/locks/r383-build-luma-phase.mjs <wd> 4`, clamp .22) + r399 hand-buddha-mudra L0 (the same beam hero, glow 0: advection 56 px × 6 on flow-beam, forwardBias .4, phaseWarp .2). r383's glow .35/.22 was dropped (r418 ban).
+- v10a/v10b (not shown): r383 colour on every layer, full turn, sat 1.4, adv 24×3 / 56×6 → hueSpd 153, but the full turn on a blue source pulled the frame through teal/olive. sat .607 (src .685) ±.019, |Δsrc| 37.8, crowd went dark teal. Same loss as r384: r383's full turn is not portable.
+- v11 (not shown): r383 bands + swing 45 / centre +10 → in the family, but luma-s4 on the room drew cyan rims around the crowd heads (contour echo on a subject, killed axis); hueSpd 106.
+- v12 = v7b colour (phase-room2 swing 40, clamp .3) − drift − pump + r383 tempo pieces: room / crowd / beams sc −29, hands 43; room + beams phaseMix 1 / phaseFlowCycles 5 (irregular per-region tempo); hands pf2 phase-luma-s4 + detailBoost .7 (r383 bands only inside the palms); L0 advection 56 px × 6 (r399). QA PASS WARN macro .0119 · drift95 .116 · localDrift95 .231 · seam 1.12 · hueJump95 26.6 (≤ 32.6). Taste: |Δsrc| 23.4 · sharp 1.01 · meanL 102.0 (src 104.8) · sat .680 ±.006 · hueDom .80 · hueSpd 160°/s (hue-led census 130–215) · lumSpd 9.4 · local|Δ| 2.02 · neon .5 % · pump .145. session-grade OK.
+- preview: v12 `out/layered/2026-11-26_r423-laser-rave-hands-v12-e422ccc8/r423-laser-rave-hands-v12-preview.mp4` (scene-v12.json; scene.json = v12)
+- Isaac on v12's report ("most approved macro came from glow / drift"): "승인작들에 흐르는 빛 사용한거 거의 없거든 ㅡㅡ". The locks carry glowWave on 21/23 (standard .55/.32 @ 9/14 on phase-beam/halo, or .6/.35 @ 13/21), and Isaac does not read those as "flowing light". The r418 rejection was that source's glow (vertical ramp, then luma bands on water, bloom), not the approved config. My "glow 0 everywhere" generalisation was wrong.
+- v13 (not shown): v12 + the r372 config (same beam hero): L0 + beams .55/9 + .32/14 (sharpness .5/.4, fc 1.3/1.9), crowd + hands figure-hold .22/12 + .14/22 → macro .0389, lumSpd 24.1. The laser lines went grey in the glow troughs. v14 (not shown): beams on the hold glow → still grey.
+- v15 = v13 with beams glow 0 and L0 on the r405 L0 config (.46/13 + .30/21): the lasers stay white. QA PASS (no warnings) macro .044 · drift95 .134 · localDrift95 .246 · seam 1.07. Taste: |Δsrc| 27.6 · sharp 1.05 · meanL 101.3 (src 104.8) · sat .668 ±.008 (src .685) · hueDom .80 · hueSpd 155°/s · lumSpd 27.2 · local|Δ| 5.15 · neon 1.0 % · white 2.1 % (src 1.8) · pump .154. Inside the census envelope on every axis (macro ≈ Isaac finals .044). drift 0 · bloom .15. session-grade OK.
+- preview: v15 `out/layered/2026-11-26_r423-laser-rave-hands-v15-826f2d63/r423-laser-rave-hands-v15-preview.mp4` (scene-v15.json; scene.json = v15)
+- status: **REJECTED v15** — "빛이 중앙으로 모이는듯한 효과가 너무 인위적이야 ㅡㅡ". Cause: L0 glow, the L0/beams prism phase (phase-beam = log r) and phase-room2 (0.7 log r) were all radial about the laser nexus, so the light and colour rings ran in and out of the stage.
+- re-prepare with hero override `form@0.88,0.28:40/1500` (reason: the living part is the UV swirl paint on every surface, not the nexus). A beam hero forces phaseField = phase-beam on L0, which is why the hero changed. `tools/build.mjs` re-run; `scripts/locks/r366-build-phase-eq.mjs <wd>` → phase-mix-eq; new `phase-room3` = source luma σ24, equalised, blur 6 (no radial term).
+- v16 (not shown): L0 / beams pf phase-mix-eq, pf2 phase-room3, flow-field (structure) → glow in place, but phase-mix's strong edge along the crowd tops lit a wavy orange rim. v17 (not shown): advection 28×5 → no visible change.
+- v18 = v17 with L0 / beams phaseField phase-room3: no radial term anywhere, glow r405 L0 config in place on the haze's own luma, beams glow 0, holds r372 figure glow. QA PASS (no warnings) macro .042 · drift95 .126 · localDrift95 .242 · seam 1.08 · lumFlicker .003. Taste: |Δsrc| 27.6 · sharp 1.08 · meanL 101.3 (src 104.8) · sat .668 ±.009 · hueDom .80 · hueSpd 155°/s · lumSpd 27.0 · local|Δ| 5.14 · neon 1.0 % · pump .152 · period 4.8 s. drift 0 · bloom .15. session-grade OK (hero=form).
+- preview: v18 `out/layered/2026-11-26_r423-laser-rave-hands-v18-218d54e7/r423-laser-rave-hands-v18-preview.mp4` (scene-v18.json; scene.json = v18)
+- status: **REJECTED v18** — "제발 흰색 빛 번쩍번쩍 단조롭게 움직이는거좀 최소화해 너무 인위적이야". Cause: `rgb *= 1 + glowWaveDelta` on the lavender haze pushes the crests to white. Top-half flash, measured as the per-frame share of near-white pixels (Y > 225) over time: v18 white 6.9 % ±4.71, sdY 6.09.
+- v19 = v18 with L0 glow .20/13 + .12/21 (from .46/.30), sharpness .15, bloom .08 → flash ±1.89 (−60 %), sdY 3.22. QA PASS WARN macro .0246 · localDrift95 .231. Taste: |Δsrc| 25.1 · sharp 1.03 · meanL 101.9 (src 104.8) · sat .675 ±.006 · hueSpd 159°/s · lumSpd 16.5 · local|Δ| 3.28 · neon .8 % · white 1.65 % (src 1.77) · pump .131. session-grade OK.
+- v19b = v19 with L0 glow 0 → flash ±0.11, sdY 0.99; macro .0153 · lumSpd 11.5 · local|Δ| 2.40.
+- preview: v19 `out/layered/2026-11-26_r423-laser-rave-hands-v19-28fa0842/r423-laser-rave-hands-v19-preview.mp4` (scene.json = v19) · alt v19b `out/layered/2026-11-26_r423-laser-rave-hands-v19b-bccfe46c/r423-laser-rave-hands-v19b-preview.mp4`
+- status: superseded by v20d (v19 + v19b shown).
+- Isaac: "너 내가 지금까지 통과 시켰던 이력들 전수 숙지 한거 확실해 ?" → "ㅇㅇ 전수 숙지하고 다시 만들어와". Census of the 23 approved locks: text digest (quotes, ban scopes, recipes) and visual digest (strips and measures, white-flash std = std of the top-half Y &gt; 225 share). Visual read: the subject is held, the environment carries the motion through in-place colour, and geometry stays still. Flash std median .18, and 15/23 are under .5, so v19 (±1.89) sat at the census max. lumSpd median 22 comes from colour/light turnover on held regions, not from travel.
+- v20a (not shown): r405 L0 full prism turn (surface 26, chroma 3, phaseScale 4.5, phase-luma-s4) on the room and beams, plus the r383 hands lock. The haze turned into pastel camouflage blotches (bleachDwell .060 FAIL), and the red UV palms went pale. A full turn is dead on this source, same as v10.
+- v20b → v20d, built from approved configs only:
+  - The room keeps the v19 prism, with glow 0 on the haze.
+  - New `floor-layer` is an L0 clone with alpha smoothstep y .40→.50, built by scratchpad floor.mjs and switched on by `FLOOR=1 node scene.cjs`. It carries the r398/r399/r405 field glow .6/13 (sharp .65, fc 1.3) + .35/21 (sharp .4, fc 1.9) on phase-room3, on the dark UV floor only.
+  - Crowd: own tempo (surface −13, phaseMix 1, phaseFlowCycles 5, phase-room3), swing 25 centred +20 so the navy goes violet and never teal (v20b's centre 0 went teal), clamp .4 (r413). Glow is the r362/r409 figure-hold pair .58/12 + .36/22.
+  - Hands: v19 bands, swing 40, clamp .4, glow r325 deity-hold .42/9 + .22/17. The r383 chroma-7 turn bleached the red palms (v20b).
+  - Room advection 40×5.
+- v20d results: QA PASS macro .027 · drift95 .136 · localDrift95 .250 · seam 1.07. Taste: |Δsrc| 30.7 · sharp 1.04 · sat .691 ±.007 · hueDom .80 · hueSpd 171°/s · lumSpd 18.5 · local|Δ| 3.70 · neon 1.2 % · white 1.70 % (src 1.77) · pump .133. Top-half flash ±0.12 (v18 4.71, v19 1.89). session-grade OK (L1 L4 L5 L6 L10).
+- preview: v20d `out/layered/2026-11-26_r423-laser-rave-hands-v20d-a3861cee/r423-laser-rave-hands-v20d-preview.mp4` (scene-v20d.json; scene.json = v20d)
+- status: superseded (v20d shown).
+- Isaac: pasted the v20a preview path and wrote "이게 내가 생각하는 방향이야". It was **the self-rejected v20a**, the second time after r400 v0. Lesson: show the full-turn preview too, not only the one the metrics favour.
+- v21 = v20a's look unchanged, with energy added from v20d's approved hold languages:
+  - Room / beams / hands: unchanged from v20a (r405 L0 full prism turn on phase-luma-s4, r383 hands lock).
+  - New floor layer: a v20a L0 clone with the r398 field glow .6/13 + .35/21.
+  - Crowd: own tempo (surface −13, swing 25, centre +20, clamp .4), glow .58/12 + .36/22.
+  - Hands: glow .42/9 + .22/17.
+- v21 results:
+  - QA FAIL bleachDwell .060 (v20a .060, source .017). It is the pastel haze Isaac picked, so a waiver needs his words. macro .0222 WARN · drift95 .155 · localDrift95 .244 · seam 1.09.
+  - Taste: |Δsrc| 38.9 · sharp 1.04 · sat .575 ±.006 · hueDom .76 · hueSpd 147°/s · lumSpd 16.0 (v20a 10.4) · local|Δ| 3.55 (v20a 2.62) · neon .7 % · white 1.64 % · pump .117.
+  - Top-half flash ±0.10. session-grade OK.
+- preview: v21 `out/layered/2026-11-26_r423-laser-rave-hands-v21-a3242819/r423-laser-rave-hands-v21-preview.mp4` (scene-v21.json; scene.json = v21) · v20a `out/layered/2026-11-26_r423-laser-rave-hands-v20a-1e9c69ad/r423-laser-rave-hands-v20a-preview.mp4`
+- status: superseded (v21 shown).
+- Isaac: "v20a 방향으로 다시 만들어 인위적인 빛 번짐 효과 사용하지마 패턴들이 살아야돼". So: no glowWave on any layer, bloom 0, the floor layer dropped, and the patterns themselves carry the motion.
+- v22 = v20a with glow 0 / bloom 0, the crowd on its own tempo (surface −13, swing 25, centre +20, clamp .4), and room / beams phaseFlowPx 27. It was too still: macro .0089, lumSpd 8.2, local|Δ| 2.19. Reading pf2 only (phaseMix 0) leaves the bands nearly fixed.
+- v23 = v22 with r404's band morph on the room / beams (phaseFlowPx 48, phaseFlowCycles 5, phaseMix .82: two plates sliding against each other) and r399's advection 56×6.
+  - Result: the oil-film bands re-form across the haze and floor from frame to frame.
+  - QA PASS WARN macro .0092 · bleachDwell .047 (PASS; v20a .060) · drift95 .154 · localDrift95 .243 · seam 1.04.
+  - Taste: |Δsrc| 38.0 · sharp 1.02 · sat .586 ±.007 · hueDom .74 · hueSpd 154°/s · lumSpd 8.6 · local|Δ| 2.25 · neon .2 % · pump .061. Top-half flash ±0.12.
+  - session-grade OK.
+  - Low lumSpd is structural: OKLab keeps L, so in-place prism moves hue, not luma. Comparable approved locks: r381 lumSpd 9.2 / macro .015, r380 8.2 / .013.
+- preview: v23 `out/layered/2026-11-26_r423-laser-rave-hands-v23-3b6b90e4/r423-laser-rave-hands-v23-preview.mp4` (scene-v23.json; scene.json = v23)
+- status: direction confirmed. Isaac: "ㅇㅇ 이 방향이야 좀 더 다듬어봐".
+- polish (defects only; motion kept: local|Δ| 2.25 → 2.27, hueSpd 154 unchanged):
+  - The palms carried the ESRGAN zebra / fingerprint ripple, which reads as noise.
+  - Fix: hands-hold RGB blur σ2.2 with the alpha kept (scratchpad handsmooth.mjs; original backed up in scratchpad as hands-hold-orig.png).
+  - The hands prism reads phase-luma-s4-b8 (blurred 8 px, r400 rule) with detailBoost .35. Room / beams detailBoost 1.2 → .7.
+- v25: QA PASS WARN macro .0092 · bleachDwell .047 · seam 1.03. |Δsrc| 38.1 · sharp 1.01 · flash ±0.12. session-grade OK.
+- preview: v25 `out/layered/2026-11-26_r423-laser-rave-hands-v25-113d9972/r423-laser-rave-hands-v25-preview.mp4` (scene-v25.json; scene.json = v25)
+- status: superseded (v25 shown). Isaac: "좀 더 다듬어봐 ㅡㅡ".
+- polish 2 (defects only; the motion rises: local|Δ| 2.27 → 2.48, hueSpd 154 → 168°/s):
+  - Correction to polish 1: the haze stipple (8×8-block speckle) and the palm hatching are in the **original JPEG**, not ESRGAN. They turned into white speckle along the haze band edges and a zebra at the right wrist.
+  - Fix: an edge-preserving median on the layer RGB with the alpha kept and the plates unchanged, so the band shapes stay the same.
+    - room source-under: r4 (`layers/source-under-m9.png`)
+    - beams / crowd holds: r2 (`layers/beams-hold-m5.png`, `layers/crowd-hold-m5.png`)
+    - hands, from the unblurred original: r6 then r3 (`layers/hands-hold-m13.png`). The source hands are motion-blurred anyway.
+  - The milky pale-lavender palm was the clamp pulling rotated colours through grey (r383 colour-pump rule). Hands clamp .22 → .4 (≥ .4 on held layers, the no-noise rule). Room / beams saturationBoost 1.2 → 1.3.
+  - Tried and dropped: v26b with the room on the destippled source instead of the inpainted under-plate. Visually the same, but bleachDwell .060 FAIL.
+- v27b result:
+  - QA PASS WARN macro .0100 · bleachDwell PASS
+  - |Δsrc| 40.4 · sharp 1.01 · sat .588 · hueDom .73 · lumSpd 9.4 · neon .2 % · pump .058
+  - Regions: hands sat .700 (v25 .678 / src .742) · haze sat .482 (v25 .475)
+  - Flash ±0.13 (v25 ±0.12). session-grade OK.
+- preview: v27b `out/layered/2026-11-26_r423-laser-rave-hands-v27b-e0850101/r423-laser-rave-hands-v27b-preview.mp4` (scene-v27b.json; scene.json = v27b)
+- status: v27b full-rendered on "내가 100% 만족하게 최종본" (isaac-pick; `out/layered/2026-11-27_r423-laser-rave-hands-final-a9dcb871/`), then **rejected mid-check**: "손하고 사람들 형태가 너무 잘 안보여 다른 버전 시안 뽑아봐". The final is superseded.
+- Cause: the hands' full turn with fine bands (phaseScale 3, chroma 7) cut the hands into contour blobs the same as the floor; the crowd at amount 1 / clamp .4 washed into the purple floor.
+- drafts (room / beams unchanged):
+  - v28a: hands swing ±40 about the source hue (stay warm against the cool room), phaseScale 1.5, chroma 2, clamp .3 · crowd amount .5, clamp .2 (navy silhouettes).
+  - v28b: hands keep the full turn but coarse bands (phaseScale 1.2, chroma 0) · crowd as v28a.
+  - v28c: most source-like. Hands amount .5, swing ±40, clamp .25 · crowd amount .3, clamp .15.
+- previews: `out/layered/2026-11-27_r423-laser-rave-hands-v28{a,b,c}-*/` (scene.json = v28a)
+- v29 (Isaac "손은 좀 다른 톤, 패턴으로 눈에 확 띄었으면 좋겠어"; base v28a): hands phaseField = new `phase-hand-rings.png` (chamfer distance from hand alpha edge 0.8 + luma 0.2, blur 6) → concentric rings following the hand outline; hands phaseMix 1, sat 1.5. Room/beams/crowd = v28a.
+  - v29a warm swing ±45 centre 0, phaseScale 4, chroma 2, clamp .4 → orange/pink/yellow. hands local|Δ| 2.35 sat .768; QA PASS WARN (hueJump95, macro .0095).
+  - v29b gold: swing ±35 centre +45, clamp .5 → most distinct tone vs violet room. hands local|Δ| 2.07 sat .786; QA PASS WARN (macro .0092).
+  - v29c fine outline rings: phaseScale 8, chroma 0, swing ±60 centre +15, cycles 26, clamp .5 → most distinct pattern. hands local|Δ| 2.57 sat .755; QA PASS WARN (macro .0091). Flash ±0.13 all.
+  - previews: `out/layered/2026-11-27_r423-laser-rave-hands-v29{a-b857b457,b-cf26f971,c-61361a5d}/`; scene.json = v29c. session-grade OK.
+- v30/v31 (Isaac "손이 더 돋보이게 패턴 더 튀게 줘도돼 내가 만족했던걸로"; base v29c): hands = palette contour bands on `phase-hand-rings.png` (r398 mixed-palette paletteC 4/6/4 + r385 contour-band idea), colorCycle speed 6, paletteAmount 1, greenCompress .3, sat 1.6.
+  - v30a/b r398 palette as-is, phaseAmount 4, floors .12/.6 → rings too fine, hands read dull olive. Self-rejected.
+  - v30c/d wider bands (phaseAmount 1.2/2, floors .5/.8) → hands pop, but gold band sits in olive: oliveDwell .087/.116 **FAIL**. v30e (paletteAmount .65 over prism) PASS, hands local|Δ| 4.71.
+  - v31 olive-free palettes (same C 4/6/4): P1 coral/orange+azure A[.51,.46,.54] B[.41,.16,.37] D[.17,.77,.67]; hot orange/magenta A[.85,.32,.45] B[.15,.18,.42] D[0,.25,.5].
+  - v31a P1, prism 0, phaseAmount 1.2 → orange/blue contour bands; hands local|Δ| 7.09 (v29c 2.57), sat .706, olive .002, QA PASS WARN (hueJump95, macro .0119).
+  - v31b hot palette → orange/magenta bands; hands local|Δ| 4.46, sat .758, QA PASS WARN (macro .0110).
+  - v31c P1 at .65 over v29c prism, phaseAmount 1.5 → bands with hand shading kept; hands local|Δ| 4.92, QA PASS WARN (macro .0099). Flash ±0.13 all.
+  - previews: `out/layered/2026-11-27_r423-laser-rave-hands-v31{a-bc7c013f,b-d0082219,c-c206032e}/`; scene.json = v31a. session-grade OK.
+- v31 REJECTED: Isaac "손의 형태가 아예 안보이잖아 패턴이 너무 굵어서 ㅡㅡ" → cause: phaseAmount 1.2 (4–7 bands per hand) + paletteValueFloor .5 flattened the hand's own shading.
+- v32 (thin bands, hand luma kept; palette P1): valueFloor .5 → .2/.25 so fingers/palm shading show through.
+  - v32a paletteAmount 1, prism 0, phaseAmount 3, vf .2 → thin orange/blue rings, fingers + palm shading readable. hands local|Δ| 5.15, sat .610; QA PASS WARN (hueJump95, macro .0090).
+  - v32b paletteAmount .75 over prism, phaseAmount 4, vf .25 → finest rings, most source texture. hands local|Δ| 3.75; QA PASS WARN (macro .0087).
+  - v32c paletteAmount .8, phaseAmount 2.2, vf .2 → medium rings. hands local|Δ| 4.86; QA PASS WARN (macro .0092). Flash ±0.13 all.
+  - previews: `out/layered/2026-11-27_r423-laser-rave-hands-v32{a-a4ce10b3,b-c8cb7ae9,c-c745ee64}/`; scene.json = v32a. session-grade OK.
+- v32 REJECTED: Isaac "안돼. 손 윤곽 정확히 보여야돼 ㅡㅡ  패턴은 은은하게" → palette bands as the dominant hand look dropped (2 misses: v31, v32).
+- v33 (base v28a hands = source-following in-place prism, exact contour; rings only as a faint overlay: P1 palette on `phase-hand-rings.png`, phaseAmount 3, vf .15, sf .7; prism phaseMix 0 → reads luma plate; valueLift .05):
+  - v33a warm swing ±40, paletteAmount .22. hands |Δsrc| 32.1, local|Δ| 2.47; QA PASS WARN (macro .0096).
+  - v33b gold tone: swing ±30 centre +40, clamp .45, sat 1.5, paletteAmount .18. hands |Δsrc| 36.4, sat .742 (= src), local|Δ| 2.23; QA PASS WARN (hueJump95, macro .0096).
+  - v33c faintest: swing ±25, paletteAmount .12, phaseAmount 2.2. hands |Δsrc| 29.6, local|Δ| 2.10; QA PASS WARN. Flash ±0.13 all.
+  - previews: `out/layered/2026-11-27_r423-laser-rave-hands-v33{a-a1be592d,b-2948f010,c-de729968}/`; scene.json = v33b. session-grade OK.
+- v33 REJECTED: Isaac "내가 원하는 패턴이아니야 ㅡㅡ 규칙적인 링 패턴이 아니라 좀 불규칙하게 자글자글해야돼" → ring plate + palette dropped.
+- v34 (r400 자글자글 = fine irregular phase plate × in-place prism, hands only; contour = source alpha; base v28a hands, paletteAmount 0, valueLift .05, sat 1.5, phaseMix 1, gold swing ±35 centre +40, clamp .45):
+  - new plate `layers/phase-hand-jag.png` = 3-octave value noise (cells 36/18/9 px at full res) × .65 + phase-luma-s4 × .35, blur 2. (First two builds had horizontal stripes from the sharp-resize noise path → rebuilt procedurally.)
+  - v34a plate = phase-luma-s4 (source texture only), phaseScale 6 → gold hands, blotchy rather than 자글자글. hands local|Δ| 2.04.
+  - v34b jag plate, phaseScale 5 → gold hands with fine irregular red/orange squiggles (subtle). hands |Δsrc| 37.4, sat .778, local|Δ| 2.03; QA PASS WARN (hueJump95, macro .0089).
+  - v34c jag plate, phaseScale 8, swing ±60 centre +20, cycles 26, clamp .5 → denser pink/orange squiggles. hands local|Δ| 2.37; QA PASS WARN (macro .0089). Flash ±0.12–0.13.
+  - previews: `out/layered/2026-11-27_r423-laser-rave-hands-v34{a-64d3b099,b-0b097696,c-29124c1a}/`; scene.json = v34b. session-grade OK.
+- Isaac "34c 방향 좋아 마지막으로 한번만 더 다듬어줘" → v35 polish (defects only; base v34c):
+  - defect 1: dark wrists/arms carried red/blue squiggle speckle on black → hands colorMotionMask floor 0, luminanceWeight 1 (pattern only on the lit paint).
+  - defect 2: mustard/olive patches on the palms (swing ±60 centre +20 reaches yellow-green) → swing ±55 centre 0, greenCompress 1.
+  - v35a (mask power 1, swing ±50 centre +5, gc .8): hands local|Δ| 2.32. v35b (mask power .5, sat 1.55): hands local|Δ| 2.40 (v34c 2.37 — energy kept), sat .742 (= src), olive .002; QA PASS WARN (hueJump95, macro .0089); flash ±0.13.
+  - previews: `out/layered/2026-11-27_r423-laser-rave-hands-v35{a-f72d649f,b-dd5580ee}/`; scene.json = v35b. session-grade OK.
+- pick: Isaac "ㅇㅇ" on v35b (isaac-pick.ts, audio Astrix - Sahara @2:22) → full render exit 0
+- final: out/layered/2026-11-27_r423-laser-rave-hands-final-e70fb7fb/r423-laser-rave-hands-final.mp4 — 1632x2912, 600f, 20s · QA PASS with warnings hueJump95 14.5, macroMotion .0078 · olive .002 bleach .045 · hands sat .754 (src .742) local|Δ| 1.98 · flash std .14
+- audio: Astrix - Sahara -ss 142.3 (RMS-measured: bass out 137–142 s, voice section 142.8–145.6, drop 145.7 — not listened) → …-final-with-astrix-sahara.mp4 (aac 320k, 20 s)
+- accept: Isaac "ㅇㅇ 승인" (final + audio).
+- close: `npx tsx scripts/close-lock.ts --slug r423-laser-rave-hands --audio "Astrix - Sahara @2:22.3" --plates "node scripts/locks/r423-build-plates.mjs" --final …/r423-laser-rave-hands-final.mp4` → `sources/approved/r423-laser-rave-hands.png` + `recipes/locks/r423-laser-rave-hands.{json,gate.json}` + manifest.
+  - `scripts/locks/r423-build-plates.mjs` = the work dir's `tools/build.mjs` (holds, source-under) + the session's phase plates (phase-luma-s4 / -b8, phase-room3, phase-hand-jag) + the medians. `flow-field.png` is the scaffold's own (byte-identical without the hero override).
+  - The session ran the four medians with ffmpeg (`median=radius=4` / `2` / `6` then `3`, `planes=7`). The lock script runs them with sharp (`median(9)` / `(5)` / `(13)` then `(7)` on RGB, alpha re-attached): 0 differing values on all four plates, PNG bytes differ. The sharp encodes replaced the four files in the final's `layers/` (ffmpeg encodes kept in `layers-ffmpeg-encoded/`), so `plateSha256` does not depend on the ffmpeg build.
+  - verify: `npx tsx scripts/rebuild-closed-lock.ts --slug r423-laser-rave-hands` → "plates 10/10 byte-identical to the final's"; scene sha matches gate (REJECT + Isaac override).
+- status: **approved — lock closed 2026-11-27**

@@ -408,6 +408,33 @@
         "layers/source-under.png": "bcdb11130156345bd3bd4f2617355cf727f975a84cf8eec5668b565c83819317",
         "layers/source.png": "6354b833131b4c3599e3bbd08cd9e8ea9e40bd0d192aa7aa58945273019f59d4"
       }
+    },
+    {
+      "slug": "r423-laser-rave-hands",
+      "source": "sources/approved/r423-laser-rave-hands.png",
+      "sourceSha256": "c3f44f425718eecc24a7a9d76a0ba0b9676d1094017a46e814b5356adfc2de99",
+      "lock": "recipes/locks/r423-laser-rave-hands.json",
+      "sceneSha256": "b5e18ee5a1e3394d401418a4a5d84c80d591c825c7898f05a5d9bf314be78db3",
+      "gate": "recipes/locks/r423-laser-rave-hands.gate.json",
+      "audio": "Astrix - Sahara @2:22.3",
+      "finalLocal": "out/layered/2026-11-27_r423-laser-rave-hands-final-e70fb7fb/r423-laser-rave-hands-final.mp4",
+      "scaffold": "npx tsx scripts/scaffold-layered-run.ts --source sources/approved/r423-laser-rave-hands.png --slug r423-laser-rave-hands --recipe recipes/locks/r423-laser-rave-hands.json --work-dir out/manual-runs/r423-laser-rave-hands",
+      "plates": "node scripts/locks/r423-build-plates.mjs",
+      "exportFull": "npx tsx scripts/export-layered.ts --title r423-laser-rave-hands-final --work-dir out/manual-runs/r423-laser-rave-hands --full-res --gate-report recipes/locks/r423-laser-rave-hands.gate.json",
+      "notes": "Isaac: ㅇㅇ 승인 (v35b final + audio). The final rendered the four median plates as ffmpeg-encoded PNGs; r423-build-plates.mjs writes the same pixels with sharp (pixel-identical, checked at close), and plateSha256 records the sharp encodes so the rebuild does not depend on the ffmpeg build. Gate REJECT + humanOverride: ㅇㅇ 그리고 '/Users/isaac/Downloads/Astrix - Sahara.wav' 이거 2분 22초정도부터 여자 목소리부터 넣어줘. After scaffold: run plates then cp lock→scene.json.",
+      "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3",
+      "plateSha256": {
+        "layers/beams-hold-m5.png": "ae8bc1e4e63aca8b905d08417a7787a9e861f11bb761cdb3a1a30159fb42ff22",
+        "layers/crowd-hold-m5.png": "0433ce4d645267c069392d948b5f700be41df3caa108902491a4abc28dc2b920",
+        "layers/flow-field.png": "0c4e6937b6ebf2ebc5997d47f0915b4703989818352120bf809e091eb090b382",
+        "layers/hands-hold-m13.png": "e122ba6e84bc936875b5f4494af28642826cde4f9904ccd0f672ff1d7797f83b",
+        "layers/phase-hand-jag.png": "88a07fd220d0defcfe8b9d0b6dec1cac19e83502aedcc5db455545c964e03dbb",
+        "layers/phase-luma-s4-b8.png": "0a6fcdaa275ca8221f8f6e01c2b5289c6ecc7b7a744666c1b60ff9ac787cfd3c",
+        "layers/phase-luma-s4.png": "01158d4c69137c8bcef59570729a0e390bf9af04010c50c75fde222c6259d562",
+        "layers/phase-room3.png": "d53f934a6b6a88a41da79e1255524d3327c1828141226cef6ee6bfbea2f28492",
+        "layers/source-under-m9.png": "7e1c0cc818fdfafd6478bf8d365ad0ea98f80b9631c196c050af08eb435b598f",
+        "layers/source.png": "c3f44f425718eecc24a7a9d76a0ba0b9676d1094017a46e814b5356adfc2de99"
+      }
     }
   ],
   "playbook": "docs/video-os/02-REPRO-LOCKS.md",
