@@ -435,6 +435,42 @@
         "layers/source-under-m9.png": "7e1c0cc818fdfafd6478bf8d365ad0ea98f80b9631c196c050af08eb435b598f",
         "layers/source.png": "c3f44f425718eecc24a7a9d76a0ba0b9676d1094017a46e814b5356adfc2de99"
       }
+    },
+    {
+      "slug": "r425-finger-brain-profile",
+      "source": "sources/approved/r425-finger-brain-profile.png",
+      "sourceSha256": "cff1ccd96ec2c258ee06ad55290cfee498ad49642c84e160c5a85319fc449bde",
+      "lock": "recipes/locks/r425-finger-brain-profile.json",
+      "sceneSha256": "744b65e8a7dad18f90d46fa461bf5173cf912f81f7f176554a31e766bc2a2c99",
+      "gate": "recipes/locks/r425-finger-brain-profile.gate.json",
+      "audio": "none",
+      "finalLocal": "out/layered/2026-11-30_r425-finger-brain-profile-final-25302306/r425-finger-brain-profile-final.mp4",
+      "scaffold": "npx tsx scripts/scaffold-layered-run.ts --source sources/approved/r425-finger-brain-profile.png --slug r425-finger-brain-profile --recipe recipes/locks/r425-finger-brain-profile.json --work-dir out/manual-runs/r425-finger-brain-profile",
+      "plates": "node scripts/locks/r425-build-plates.mjs",
+      "exportFull": "npx tsx scripts/export-layered.ts --title r425-finger-brain-profile-final --work-dir out/manual-runs/r425-finger-brain-profile --full-res --gate-report recipes/locks/r425-finger-brain-profile.gate.json",
+      "notes": "Isaac: 합격 v6가 지금까지 만들었던 모든 결과물들중 압도적으로 가장 만족스러워. 기계적으로 명백하게 기록해줘. sonnet 급도 이 느낌 안정적으로 재현할수있게 · top reference; recipe = 01 §3.2 r425 row Gate REJECT + humanOverride: 합격 v6가 지금까지 만들었던 모든 결과물들중 압도적으로 가장 만족스러워. 기계적으로 명백하게 기록해줘. sonnet 급도 이 느낌 안정적으로 재현할수있게. After scaffold: run plates then cp lock→scene.json.",
+      "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3",
+      "plateSha256": {
+        "layers/aurora-under.png": "3395839f22239e5f45813e9a38ba189845a545a10cd9dd42527f9eb5fbe9bb37",
+        "layers/brain-touch.png": "c684de40e5983be1c267f311e4e90969c4ae8eac5c4461e2e63d34cba560b72e",
+        "layers/eq-phase-halo.png": "ea928e348fb5f71a2fa0c370c635373d90a3c0bd2a2350bda9d7b1e5023a6359",
+        "layers/field-layer.png": "54b1ee3b533fbafdc72cdf1cd5b0dab894df4af92fd97fea8b1bb141f7c1086e",
+        "layers/figure-hold.png": "4b3a62f6b75e6e40e7c2b823557d114fa2821f11efad5bf03873a88fa9e747ae",
+        "layers/flow-beam.png": "b7368ee1afe34842a75a54389210e90ee7a1188e69506bd24623923399530e88",
+        "layers/flow-field.png": "e2f4a81da65e4e37768d67ed698049c72e0a242b3d8f4fd62b45e5ed61fd96b1",
+        "layers/flow-halo-counter-smooth.png": "83f8350c5d2c10d6f4e20b2b1caf2056f600bff25f7095b0c8c48569d237e58b",
+        "layers/hand-hold.png": "054621b2e13750e404988cc9e5d453380fde9fb8cc4be1d5a7d309d5790333b5",
+        "layers/phase-aurora.png": "6f5334def48081ac1d11c28ed6a8d4e15532b1f4ba60a00bd84a3371bfbc797f",
+        "layers/phase-brain.png": "98f16e5c36fcc288dacf3817fa1502d48e561143ea6a3ad4a785ed60c953e2a9",
+        "layers/phase-field.png": "17829fd2e0c33ec2c7e043f2edf25925d4247cd53335521ba6e9e198fa1862b3",
+        "layers/phase-figure.png": "8ca103850d7426fe078b1acaf3727b41414474ef0f83a4057585135b1ff333a3",
+        "layers/phase-hand-luma.png": "86293a6d459d2974189828db1946ca7b9cf0324c8aeeda5b597c207560098e3e",
+        "layers/phase-hand.png": "fe7417d18238ee7b309db620d8ac8e2a2e59e480ae7d81a01005d3a39cbb1dd5",
+        "layers/phase-ring.png": "4d548cd62e8be5c91029b2ebf27a91481e05062ffd4527bd12c4d55c3a57ca12",
+        "layers/phase-woman.png": "9851ae34143783592b48efbb37148624276f62b5a8742fefafa52c2ead273230",
+        "layers/ring-frame.png": "16074a526bfa1a0d5130206c0e65415fcfbaa9d84fbbe0af8d5742172ee53d99",
+        "layers/source.png": "cff1ccd96ec2c258ee06ad55290cfee498ad49642c84e160c5a85319fc449bde"
+      }
     }
   ],
   "playbook": "docs/video-os/02-REPRO-LOCKS.md",

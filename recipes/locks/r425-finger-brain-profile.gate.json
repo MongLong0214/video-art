@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "744b65e8a7dad18f90d46fa461bf5173cf912f81f7f176554a31e766bc2a2c99"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "합격 v6가 지금까지 만들었던 모든 결과물들중 압도적으로 가장 만족스러워. 기계적으로 명백하게 기록해줘. sonnet 급도 이 느낌 안정적으로 재현할수있게",
+    "at": "2026-11-30T04:46:10.580Z"
+  }
+}
