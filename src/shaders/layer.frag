@@ -45,6 +45,9 @@ uniform float uSourceFlowAdvectionEdgePreserve;
 uniform float uSourceFlowAdvectionDetailGain;
 uniform float uSourceFlowAdvectionForwardBias;
 uniform float uSourceFlowAdvectionFieldAlign;
+#ifdef SOURCE_FLOW_SILHOUETTE_MIX
+uniform float uSourceFlowAdvectionSilhouetteMix;
+#endif
 uniform float uSourceFlowTransportAmount;
 uniform float uSourceFlowTransportMacroDisplacementPx;
 uniform float uSourceFlowTransportMacroCycles;
@@ -1021,6 +1024,11 @@ void main() {
           sourceFlowNormal * uSourceFlowAdvectionNormalMix * sourceFlowTravelB;
         vec2 sourceFlowDirection = sourceFlowDirectionRaw / max(1.0, length(sourceFlowDirectionRaw));
         float sourceFlowDetail = sourceInteriorDetailWeight(sourceFlowUv);
+#ifdef SOURCE_FLOW_SILHOUETTE_MIX
+        // compiled in only for a layer that sets silhouetteMix: as a runtime uniform the term is a no-op at 0 on paper, but
+        // it changed float rounding even behind an if (r409 / r406 / r404 previews 39.7 / 46.3 / 44.5 dB on their worst frame)
+        sourceFlowDetail = mix(sourceFlowDetail, 1.0, uSourceFlowAdvectionSilhouetteMix);
+#endif
         float sourceFlowSupport = min(1.0, sourceFlowDetail * uSourceFlowAdvectionDetailGain);
         float sourceFlowConfidence = mix(0.45, 1.0, smoothstep(0.0, 0.65, sourceFlowField.b));
         vec2 sourceFlowDelta = sourceFlowDirection * sourceFlowStepPx *

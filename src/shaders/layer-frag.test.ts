@@ -434,6 +434,8 @@ describe("layer.frag — iterative source-flow advection", () => {
     expect(fragSrc).toMatch(/vec2\s+sourceDetailTangent\s*=\s*vec2\(-sourceDetailGradient\.y,\s*sourceDetailGradient\.x\)/);
     expect(fragSrc).toMatch(/mix\(sourceFlowFieldTangent,\s*sourceDetailTangent,\s*sourceDetailTangentWeight\)/);
     expect(fragSrc).toMatch(/float\s+sourceFlowDetail\s*=\s*sourceInteriorDetailWeight\(sourceFlowUv\)/);
+    expect(fragSrc).toMatch(/#ifdef SOURCE_FLOW_SILHOUETTE_MIX\s+uniform float uSourceFlowAdvectionSilhouetteMix;\s+#endif/);
+    expect(fragSrc).toMatch(/#ifdef SOURCE_FLOW_SILHOUETTE_MIX\s+(\/\/[^\n]*\s+)*sourceFlowDetail\s*=\s*mix\(sourceFlowDetail,\s*1\.0,\s*uSourceFlowAdvectionSilhouetteMix\);\s+#endif/);
     expect(fragSrc).toMatch(/float\s+sourceFlowSupport\s*=\s*min\(\s*1\.0\s*,\s*sourceFlowDetail\s*\*\s*uSourceFlowAdvectionDetailGain\s*\)/);
   });
 

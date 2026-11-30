@@ -119,6 +119,9 @@ const animationSchema = z.object({
       forwardBias: z.number().min(0).max(1).default(0),
       // 0 = legacy edge-tangent mix. 1 = pure flowField direction.
       fieldAlign: z.number().min(0).max(1).default(0),
+      // shuttle mode: 0 = silhouettes and flat areas stay still (legacy). 1 = the whole layer moves with the field, outline
+      // included (r418: a held goldfish's body wave; the interior-detail weight froze its outline, so the wave never showed).
+      silhouetteMix: z.number().min(0).max(1).default(0),
     })
     .default({
       amount: 0,
@@ -130,6 +133,7 @@ const animationSchema = z.object({
       detailGain: 1,
       forwardBias: 0,
       fieldAlign: 0,
+      silhouetteMix: 0,
     }),
   sourceFlowTransport: z
     .object({

@@ -253,6 +253,7 @@ describe("sceneSchema", () => {
       detailGain: 1,
       forwardBias: 0,
       fieldAlign: 0,
+      silhouetteMix: 0,
     });
     expect(result.layers[0].animation.sourceFlowTransport).toEqual({
       amount: 0,

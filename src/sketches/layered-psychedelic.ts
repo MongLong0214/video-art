@@ -89,6 +89,9 @@ export async function createLayeredPsychedelic(
     const material = new THREE.ShaderMaterial({
       vertexShader,
       fragmentShader,
+      // compile-time, not a uniform at 0: an unused term in layer.frag still changes float rounding, and closed locks must
+      // render bit for bit
+      defines: anim.sourceFlowAdvection.silhouetteMix > 0 ? { SOURCE_FLOW_SILHOUETTE_MIX: 1 } : {},
       uniforms: {
         uTexture: { value: texture },
         uTime: { value: 0 },
@@ -127,6 +130,7 @@ export async function createLayeredPsychedelic(
         uSourceFlowAdvectionDetailGain: { value: anim.sourceFlowAdvection.detailGain },
         uSourceFlowAdvectionForwardBias: { value: anim.sourceFlowAdvection.forwardBias },
         uSourceFlowAdvectionFieldAlign: { value: anim.sourceFlowAdvection.fieldAlign },
+        uSourceFlowAdvectionSilhouetteMix: { value: anim.sourceFlowAdvection.silhouetteMix },
         uSourceFlowTransportAmount: { value: anim.flowField === undefined ? 0 : anim.sourceFlowTransport.amount },
         uSourceFlowTransportMacroDisplacementPx: { value: anim.sourceFlowTransport.macroDisplacementPx },
         uSourceFlowTransportMacroCycles: { value: anim.sourceFlowTransport.macroCycles },
