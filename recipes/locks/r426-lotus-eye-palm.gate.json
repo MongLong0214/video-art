@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "2b972a61e57195d6ffcaf9c5efb5631288404c036174cefdabd88dff92e8d558"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "최종본 뽑고 '/Users/isaac/Downloads/Astrix - He.art.wav' 이거 4분30초 부분 나레이션 시작될때부터 합쳐",
+    "at": "2026-12-01T02:48:17.089Z"
+  }
+}
