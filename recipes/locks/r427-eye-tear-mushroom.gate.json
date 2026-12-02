@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "a1203882efebb04e76297475ae9f6a24e6dba9739206b8b7e08ef4b3ba0e0a1b"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "최종본 뽑고 '/Users/isaac/Downloads/Astrix & Ace Ventura - Valley of Stevie.wav' 이거 처음부터 합챠ㅕ줘",
+    "at": "2026-12-02T03:17:43.437Z"
+  }
+}
