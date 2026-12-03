@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "2ad81c7ba300afb243934aa5465fda921c9af6f2a9231e627e8f83c5f6c83067"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "최종본으로 찍어 '/Users/isaac/Downloads/Ravin, Ensaime - Indianness Summer [George V].wav' 이거 첨부터 합쳐",
+    "at": "2026-12-03T08:15:10.757Z"
+  }
+}
