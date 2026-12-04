@@ -594,6 +594,42 @@
         "layers/source.png": "b6b0567cecbad0d6ea3adb7fb77974d0ed75788977ba47bdbd3f8a1c51f5e60f",
         "layers/void-touch.png": "8c043be4d381e437a149e589d392cfe38144ed4f32a893e86bded23cf59c4951"
       }
+    },
+    {
+      "slug": "r429-buddha-tongue-kiss",
+      "source": "sources/approved/r429-buddha-tongue-kiss.png",
+      "sourceSha256": "2ae236deee61888968a50a39c30d034eae62759f92c28e46b705155c51bd8926",
+      "lock": "recipes/locks/r429-buddha-tongue-kiss.json",
+      "sceneSha256": "92b84713c3fbaf157ab9593e8ca811459dd9c66eded96922ead3a506900f9c60",
+      "gate": "recipes/locks/r429-buddha-tongue-kiss.gate.json",
+      "audio": "Indianness Summer @1:43.75",
+      "finalLocal": "out/layered/2026-12-04_r429-buddha-tongue-kiss-final-e72a04e1/r429-buddha-tongue-kiss-final.mp4",
+      "scaffold": "npx tsx scripts/scaffold-layered-run.ts --source sources/approved/r429-buddha-tongue-kiss.png --slug r429-buddha-tongue-kiss --recipe recipes/locks/r429-buddha-tongue-kiss.json --work-dir out/manual-runs/r429-buddha-tongue-kiss",
+      "plates": "node scripts/locks/r429-build-plates.mjs",
+      "exportFull": "npx tsx scripts/export-layered.ts --title r429-buddha-tongue-kiss-final --work-dir out/manual-runs/r429-buddha-tongue-kiss --full-res --gate-report recipes/locks/r429-buddha-tongue-kiss.gate.json",
+      "notes": "Isaac: 최종본 뽑아 '/Users/isaac/Downloads/Ravin, Ensaime - Indianness Summer [George V].wav' 이거 1분 45초 여자 음성 나올때부터 합쳐 Gate REJECT + humanOverride: 최종본 뽑아 '/Users/isaac/Downloads/Ravin, Ensaime - Indianness Summer [George V].wav' 이거 1분 45초 여자 음성 나올때부터 합쳐. After scaffold: run plates then cp lock→scene.json.",
+      "playbookSection": "docs/video-os/02-REPRO-LOCKS.md §3",
+      "plateSha256": {
+        "layers/bg-under.png": "67028493fa6c1dfef03f4456e7e45305b947dd94df9926244d13a962bf23fb42",
+        "layers/bg-warm.png": "f8f6004dbd75cf18c978195a403af277a9ece4bd25de8356ad697948cf4f90b2",
+        "layers/buddha-hold.png": "c8068d136c34d7f225a4a0c60f9918190d26f085d1a31d79223b9e7c2430f4d1",
+        "layers/buddha-rim.png": "a18680c4c16460fc86027869384dcdf7b3fa842194739045947ef671e926511b",
+        "layers/eq-phase-halo.png": "df94914fd34e8b48b1ba11526aefcf5cf318c2fe769af5ba6b66c47565bd8be3",
+        "layers/field-layer-bright.png": "cecd300bdf00d272ca3c41180eb4c799f408263e803a1111c8d73fbb5a567e27",
+        "layers/flow-beam.png": "dec4e1aa0077cc84b5b4d024cb38884d6f613415f738a087c3bc98acb4bb6a57",
+        "layers/flow-field.png": "e5c515e93ccb370129f690de617ff87788f19425736fd7df1b21b7b2731982b1",
+        "layers/flow-halo-counter-smooth.png": "6c83465fdbb625dad467e231c835adcfae720f7de206c6326fcdd6abc9efa57b",
+        "layers/phase-bg.png": "4cf29072c4bcb0c423a95b5a3de855b27d08a40441e8ea45f68d326ca9b70a89",
+        "layers/phase-buddha-luma.png": "a89b669391acc81f080720a32aee6c9edf4ae2ac46094cd938acdd06f4730f93",
+        "layers/phase-buddha.png": "5ae1cf9d06d300fc80afe41aaafa29a9cb65c7577776584f6706f10490c4257b",
+        "layers/phase-field.png": "41bb25f4bf9d44d9bbe35f730a5c85a68a523771f58040c98640c08eff0f1ddb",
+        "layers/phase-touch.png": "6bf97ce6aa20cdc19c09da7f27406eac8c0ac58b966b779136860cf35fefce3b",
+        "layers/phase-woman-luma.png": "0d326952371033013b9351b439a661c8ff60b39670e5062714560f98635d60c5",
+        "layers/phase-woman.png": "2327c211fd282712ca60496d56d93832592c0389c0973feaa6b38fd20aa71ec6",
+        "layers/source.png": "2ae236deee61888968a50a39c30d034eae62759f92c28e46b705155c51bd8926",
+        "layers/tongue-touch.png": "f3fa2755389cb194fd55395cba5bcd99c2086cdbdfea8497f42da31cbdef28a7",
+        "layers/woman-hold.png": "e1f50814bc718ec34bf94c02fa75164a52308988dd94c00147ec24875e7c6fb0"
+      }
     }
   ],
   "playbook": "docs/video-os/02-REPRO-LOCKS.md",

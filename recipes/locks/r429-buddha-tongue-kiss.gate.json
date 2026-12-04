@@ -1,0 +1,12 @@
+{
+  "status": "REJECT",
+  "scene": {
+    "sha256": "92b84713c3fbaf157ab9593e8ca811459dd9c66eded96922ead3a506900f9c60"
+  },
+  "note": "no gate for this scene sha; Isaac pick is the permit (00 §2)",
+  "humanOverride": {
+    "approvedBy": "isaac",
+    "reason": "최종본 뽑아 '/Users/isaac/Downloads/Ravin, Ensaime - Indianness Summer [George V].wav' 이거 1분 45초 여자 음성 나올때부터 합쳐",
+    "at": "2026-12-04T05:41:16.922Z"
+  }
+}
